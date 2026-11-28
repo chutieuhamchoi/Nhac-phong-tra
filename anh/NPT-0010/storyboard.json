@@ -5,12 +5,13 @@
   "thoiLuongMp3": 216.72,
   "mp3Md5": "f025849d2ce3410c3c203286e16b1c3f",
   "sunoId": "c853cc01-2143-49a9-8c09-fb10daaf4e88",
-  "ghiChu": "Mốc dựng nháp đã khớp tổng thời lượng MP3. Điểm vào theo lời đang là ước lượng và cần đối chiếu bản thu.",
+  "ghiChu": "Tèo khóa mốc 29/11/2026 theo bản thu (nhận dạng giọng hát, khớp 36/36 câu lời V3). Giọng vào 26,8 s; nhạc dạo giữa bài 91–123,7 s nên thêm cảnh 08B (cắt khung phải canh-01, mưa trên kính). Cảnh 08 vào đúng «Về đến nhà em mới khóc» (84,4 s), giữ qua «Em mất anh thật rồi».",
   "canh": [
     {
       "so": 1,
+      "ma": "01",
       "batDau": 0,
-      "ketThuc": 11.82,
+      "ketThuc": 25.0,
       "doanLoi": "Nhạc dạo",
       "anh": "canh-01.png",
       "hieuUng": "slow zoom in",
@@ -19,9 +20,10 @@
     },
     {
       "so": 2,
-      "batDau": 11.82,
-      "ketThuc": 24.63,
-      "doanLoi": "Chiều ấy bên ô cửa sổ",
+      "ma": "02",
+      "batDau": 25.0,
+      "ketThuc": 37.6,
+      "doanLoi": "Chiều ấy bên ô cửa sổ (26,8)",
       "anh": "canh-02.png",
       "hieuUng": "slow zoom in",
       "lopPhu": "film grain",
@@ -29,9 +31,10 @@
     },
     {
       "so": 3,
-      "batDau": 24.63,
-      "ketThuc": 38.42,
-      "doanLoi": "Anh nghiêng ô, chậm chân chờ",
+      "ma": "03",
+      "batDau": 37.6,
+      "ketThuc": 43.0,
+      "doanLoi": "Anh nghiêng ô, chậm chân chờ (38,1)",
       "anh": "canh-03.png",
       "hieuUng": "slow pan right",
       "lopPhu": "film grain",
@@ -39,9 +42,10 @@
     },
     {
       "so": 4,
-      "batDau": 38.42,
-      "ketThuc": 55.17,
-      "doanLoi": "Ngày mình đi chung dưới mưa",
+      "ma": "04",
+      "batDau": 43.0,
+      "ketThuc": 59.4,
+      "doanLoi": "Ngày mình đi chung dưới mưa (43,6)",
       "anh": "canh-04.png",
       "hieuUng": "slow zoom in",
       "lopPhu": "film grain",
@@ -49,9 +53,10 @@
     },
     {
       "so": 5,
-      "batDau": 55.17,
-      "ketThuc": 71.91,
-      "doanLoi": "Mưa qua ô cửa sổ",
+      "ma": "05",
+      "batDau": 59.4,
+      "ketThuc": 70.3,
+      "doanLoi": "Mưa qua ô cửa sổ (60,3)",
       "anh": "canh-05.png",
       "hieuUng": "slow zoom out",
       "lopPhu": "film grain",
@@ -59,9 +64,10 @@
     },
     {
       "so": 6,
-      "batDau": 71.91,
-      "ketThuc": 87.67,
-      "doanLoi": "Đi qua trong tay người khác",
+      "ma": "06",
+      "batDau": 70.3,
+      "ketThuc": 76.2,
+      "doanLoi": "Đi qua trong tay người khác (70,9)",
       "anh": "canh-06.png",
       "hieuUng": "slow zoom in",
       "lopPhu": "film grain",
@@ -69,9 +75,10 @@
     },
     {
       "so": 7,
-      "batDau": 87.67,
-      "ketThuc": 103.43,
-      "doanLoi": "Em qua con phố cũ",
+      "ma": "07",
+      "batDau": 76.2,
+      "ketThuc": 83.8,
+      "doanLoi": "Em qua con phố cũ (76,8)",
       "anh": "canh-07.png",
       "hieuUng": "slow zoom out",
       "lopPhu": "film grain",
@@ -79,9 +86,10 @@
     },
     {
       "so": 8,
-      "batDau": 103.43,
-      "ketThuc": 119.2,
-      "doanLoi": "Về đến nhà em mới khóc",
+      "ma": "08",
+      "batDau": 83.8,
+      "ketThuc": 106.0,
+      "doanLoi": "Về đến nhà em mới khóc (84,4) → Em mất anh thật rồi",
       "anh": "canh-08.png",
       "hieuUng": "slow zoom in",
       "lopPhu": "film grain",
@@ -89,53 +97,314 @@
     },
     {
       "so": 9,
-      "batDau": 119.2,
-      "ketThuc": 140.87,
-      "doanLoi": "Mấy hôm trời trong đến lạ",
+      "ma": "08B",
+      "batDau": 106.0,
+      "ketThuc": 122.8,
+      "doanLoi": "Nhạc dạo giữa bài",
+      "anh": "canh-01.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve",
+      "khung": [
+        0.35,
+        0.0,
+        0.65
+      ]
+    },
+    {
+      "so": 10,
+      "ma": "09",
+      "batDau": 122.8,
+      "ketThuc": 138.4,
+      "doanLoi": "Mấy hôm trời trong đến lạ (123,7)",
       "anh": "canh-09.png",
       "hieuUng": "slow pan right",
       "lopPhu": "film grain",
       "chuyenCanh": "cross dissolve"
     },
     {
-      "so": 10,
-      "batDau": 140.87,
-      "ketThuc": 159.58,
-      "doanLoi": "Bao lần anh về muộn",
+      "so": 11,
+      "ma": "10",
+      "batDau": 138.4,
+      "ketThuc": 155.2,
+      "doanLoi": "Bao lần anh về muộn (139,0)",
       "anh": "canh-10.png",
       "hieuUng": "slow zoom in",
       "lopPhu": "film grain",
       "chuyenCanh": "cross dissolve"
     },
     {
-      "so": 11,
-      "batDau": 159.58,
-      "ketThuc": 178.3,
-      "doanLoi": "Mưa qua ô cửa sổ",
+      "so": 12,
+      "ma": "11",
+      "batDau": 155.2,
+      "ketThuc": 172.8,
+      "doanLoi": "Mưa qua ô cửa sổ (156,1)",
       "anh": "canh-11.png",
       "hieuUng": "slow zoom in",
       "lopPhu": "film grain",
       "chuyenCanh": "cross dissolve"
     },
     {
-      "so": 12,
-      "batDau": 178.3,
-      "ketThuc": 200.96,
-      "doanLoi": "Em qua con phố cũ",
+      "so": 13,
+      "ma": "12",
+      "batDau": 172.8,
+      "ketThuc": 191.72,
+      "doanLoi": "Em qua con phố cũ (173,6) → Em mất anh thật rồi",
       "anh": "canh-12.png",
       "hieuUng": "slow zoom out",
       "lopPhu": "film grain",
       "chuyenCanh": "cross dissolve"
     },
     {
-      "so": 13,
-      "batDau": 200.96,
+      "so": 14,
+      "ma": "13",
+      "batDau": 191.72,
       "ketThuc": 216.72,
-      "doanLoi": "Ngoài kia trời đã tạnh",
+      "doanLoi": "Ngoài kia trời đã tạnh (191,8)",
       "anh": "canh-13.png",
       "hieuUng": "slow zoom out",
       "lopPhu": "film grain",
-      "chuyenCanh": "cross dissolve"
+      "chuyenCanh": "fade to black"
+    }
+  ],
+  "mocLoi": [
+    {
+      "doan": "Verse 1",
+      "cau": "Chiều ấy bên ô cửa sổ",
+      "tu": 26.8,
+      "den": 29.82,
+      "khop": "5/6"
+    },
+    {
+      "doan": "Verse 1",
+      "cau": "Em thấy anh qua bên đường",
+      "tu": 30.56,
+      "den": 33.62,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Verse 1",
+      "cau": "Người đi cùng anh bước vội",
+      "tu": 34.96,
+      "den": 37.58,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Verse 1",
+      "cau": "Anh nghiêng ô, chậm chân chờ",
+      "tu": 38.08,
+      "den": 41.62,
+      "khop": "4/6"
+    },
+    {
+      "doan": "Verse 1",
+      "cau": "Ngày mình đi chung dưới mưa",
+      "tu": 43.64,
+      "den": 46.1,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Verse 1",
+      "cau": "Em cũng hay bước trước anh",
+      "tu": 46.72,
+      "den": 49.34,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Verse 1",
+      "cau": "Anh gọi em đi chậm lại",
+      "tu": 51.6,
+      "den": 53.46,
+      "khop": "5/6"
+    },
+    {
+      "doan": "Verse 1",
+      "cau": "Rồi kéo em vào dưới ô",
+      "tu": 53.68,
+      "den": 56.06,
+      "khop": "5/6"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Mưa qua ô cửa sổ",
+      "tu": 60.32,
+      "den": 62.02,
+      "khop": "3/5"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Giá như em chỉ thấy mưa",
+      "tu": 63.6,
+      "den": 66.14,
+      "khop": "5/6"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Em thấy ngày xưa của mình",
+      "tu": 68.4,
+      "den": 70.78,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Đi qua trong tay người khác",
+      "tu": 70.88,
+      "den": 73.54,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Em qua con phố cũ",
+      "tu": 76.76,
+      "den": 79.14,
+      "khop": "5/5"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Một mình dưới cơn mưa",
+      "tu": 80.0,
+      "den": 83.14,
+      "khop": "5/5"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Về đến nhà em mới khóc",
+      "tu": 84.4,
+      "den": 87.1,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Chorus",
+      "cau": "Em mất anh thật rồi",
+      "tu": 87.88,
+      "den": 90.58,
+      "khop": "3/5"
+    },
+    {
+      "doan": "Verse 2",
+      "cau": "Mấy hôm trời trong đến lạ",
+      "tu": 123.68,
+      "den": 126.18,
+      "khop": "4/6"
+    },
+    {
+      "doan": "Verse 2",
+      "cau": "Em đi qua phố như thường",
+      "tu": 126.84,
+      "den": 129.94,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Verse 2",
+      "cau": "Tới chỗ mình hay sang đường",
+      "tu": 130.96,
+      "den": 133.78,
+      "khop": "5/6"
+    },
+    {
+      "doan": "Verse 2",
+      "cau": "Em chậm chân thêm một nhịp",
+      "tu": 136.08,
+      "den": 137.5,
+      "khop": "3/6"
+    },
+    {
+      "doan": "Bridge",
+      "cau": "Bao lần anh về muộn",
+      "tu": 139.0,
+      "den": 141.26,
+      "khop": "5/5"
+    },
+    {
+      "doan": "Bridge",
+      "cau": "Em cứ nghĩ anh bận",
+      "tu": 142.68,
+      "den": 144.74,
+      "khop": "4/5"
+    },
+    {
+      "doan": "Bridge",
+      "cau": "Chiều ấy em mới hiểu",
+      "tu": 146.72,
+      "den": 148.86,
+      "khop": "4/5"
+    },
+    {
+      "doan": "Bridge",
+      "cau": "Anh vẫn có thời gian",
+      "tu": 149.36,
+      "den": 152.86,
+      "khop": "5/5"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Mưa qua ô cửa sổ",
+      "tu": 156.08,
+      "den": 158.26,
+      "khop": "4/5"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Giá như em chỉ thấy mưa",
+      "tu": 160.76,
+      "den": 162.34,
+      "khop": "3/6"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Em thấy ngày xưa của mình",
+      "tu": 164.68,
+      "den": 167.02,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Đi qua trong tay người khác",
+      "tu": 167.12,
+      "den": 169.66,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Em qua con phố cũ",
+      "tu": 173.56,
+      "den": 175.38,
+      "khop": "4/5"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Một mình dưới cơn mưa",
+      "tu": 176.08,
+      "den": 179.38,
+      "khop": "5/5"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Về đến nhà em mới khóc",
+      "tu": 180.76,
+      "den": 183.42,
+      "khop": "6/6"
+    },
+    {
+      "doan": "Final Chorus",
+      "cau": "Em mất anh thật rồi",
+      "tu": 184.12,
+      "den": 186.86,
+      "khop": "3/5"
+    },
+    {
+      "doan": "Outro",
+      "cau": "Ngoài kia trời đã tạnh",
+      "tu": 191.76,
+      "den": 194.38,
+      "khop": "4/5"
+    },
+    {
+      "doan": "Outro",
+      "cau": "Chiều ấy còn mưa trong em",
+      "tu": 200.84,
+      "den": 201.34,
+      "khop": "1/6"
     }
   ]
 }
