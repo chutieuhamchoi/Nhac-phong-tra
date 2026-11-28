@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-28T17:40:25.147Z",
+  "capNhat": "2026-11-28T18:05:00.000Z",
   "nextId": 33,
   "bai": [
     {
@@ -1218,7 +1218,7 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:40:25.147Z",
+      "ngayCapNhat": "2026-11-28T18:05:00.000Z",
       "trangThai": 4,
       "lichSu": [
         {
@@ -1244,6 +1244,12 @@
           "den": 4,
           "luc": "2026-11-28T17:40:25.147Z",
           "ghiChu": "Ông chủ gửi MP3 để làm tiếp. Tí lưu nhạc chính và chuyển đánh giá."
+        },
+        {
+          "tu": 4,
+          "den": 4,
+          "luc": "2026-11-28T18:05:00.000Z",
+          "ghiChu": "Tèo dựng bản xem trước phiên bản 1 theo issue #1 (thủ công, vì quy trình tự động chưa có quyền Drive): khóa mốc 36/36 câu theo bản thu, thêm cảnh 08B cho nhạc dạo giữa bài, cảnh 08 vào «Về đến nhà em mới khóc» 84,4 s. Drive NPT-0010/video/preview-v1.mp4 (216,7 s). Chờ Ông chủ duyệt."
         }
       ],
       "loiVersions": [
