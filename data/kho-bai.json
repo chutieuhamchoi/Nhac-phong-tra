@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-28T17:07:52.385Z",
+  "capNhat": "2026-11-28T17:40:25.147Z",
   "nextId": 33,
   "bai": [
     {
@@ -1218,8 +1218,8 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:07:52.385Z",
-      "trangThai": 2,
+      "ngayCapNhat": "2026-11-28T17:40:25.147Z",
+      "trangThai": 4,
       "lichSu": [
         {
           "tu": null,
@@ -1238,6 +1238,12 @@
           "den": 2,
           "luc": "2026-11-28T17:07:52.385Z",
           "ghiChu": "Tí cập nhật lời V3 và Style V3 theo điều chỉnh của Ông chủ."
+        },
+        {
+          "tu": 2,
+          "den": 4,
+          "luc": "2026-11-28T17:40:25.147Z",
+          "ghiChu": "Ông chủ gửi MP3 để làm tiếp. Tí lưu nhạc chính và chuyển đánh giá."
         }
       ],
       "loiVersions": [
@@ -1289,8 +1295,17 @@
       ],
       "styleChon": 3,
       "promptSuno": "Vietnamese piano pop ballad with subtle jazz harmony, 68 BPM, 4/4. Solo female mezzo, intimate close vocal, natural Vietnamese tones and clear diction. Open with sparse felt piano and a conversational low verse, then lift straight into the chorus. Warm piano voicings, soft bass and brushed drums. Pull percussion and bass away at “Về đến nhà em mới khóc”. Leave a brief breath before “Em mất anh thật rồi”, then sustain “rồi” over spare piano. Keep verse two and bridge restrained. Let the final chorus open with soft cello, then pull back to voice and piano at the final admission. End the outro quietly with a short piano tail. Follow all labeled lyric sections in order, around 3:40.",
-      "nhacVersions": [],
-      "nhacChon": null,
+      "nhacVersions": [
+        {
+          "v": 1,
+          "link": "https://suno.com/song/c853cc01-2143-49a9-8c09-fb10daaf4e88",
+          "ghiChu": "MP3 Ông chủ gửi, 216,72 giây, MD5 f025849d2ce3410c3c203286e16b1c3f. Metadata khớp lời V3. Style và cấu hình thực tế chưa xác nhận. Drive: https://drive.google.com/file/d/19Dm8N5FlfmMl2vwT-iAu7veuM1XceD9b/view?usp=drivesdk",
+          "luc": "2026-11-28T17:40:25.147Z",
+          "loiV": 3,
+          "styleV": null
+        }
+      ],
+      "nhacChon": 1,
       "diem": {
         "cauChuyen": null,
         "diemCham": null,
