@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-28T18:02:28.120Z",
+  "capNhat": "2026-11-28T18:09:27.532Z",
   "nextId": 33,
   "bai": [
     {
@@ -959,7 +959,7 @@
       "series": "tinh-yeu",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -989,9 +989,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nEm đưa anh xem dòng tin ấy\nTay che đi nửa màn hình\nEm sợ người ta biết sớm\nRằng em đã thích lâu rồi\nAnh sửa cho em vài chữ\nChừa nguyên câu cuối dịu dàng\nRồi em bấm gửi, mắt sáng\nAnh nghe lòng mình lặng đi\n\n[Chorus]\nEm có biết đâu\nCâu anh vừa sửa hộ em\nLà câu anh tập bao đêm\nMà chưa một lần dám gửi\nEm có biết đâu\nAnh mong người ấy trả lời\nVì em đang vui đến thế\nAnh cười, em chẳng nhìn anh\n\n[Verse 2]\nEm hỏi anh từng như thế\nMới hiểu được em phải không\nAnh nói ừ, từng như thế\nNgười ấy đang ngồi trước anh\nEm lo nhìn vào điện thoại\nNên chẳng nghe anh nói gì\nAnh gọi thêm hai ly nước\nĐể còn ngồi lại với em\n\n[Final Chorus]\nEm có biết đâu\nCâu anh vừa sửa hộ em\nLà câu anh tập bao đêm\nMà chưa một lần dám gửi\nEm có biết đâu\nAnh mong người ấy trả lời\nVì em đang vui đến thế\nAnh cười, em chẳng nhìn anh\n\n[Outro]\nCâu của em đã đến nơi\nCâu của anh còn ở đây",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1207,7 +1214,7 @@
       "series": "tinh-yeu",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1237,9 +1244,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nAnh nói nếu sang kiếp khác\nMình sẽ gặp sớm hơn\nEm nhìn cuốn lịch trước mặt\nThứ Bảy còn nguyên một ô\n\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nEm muốn nghe anh nói thật\nCòn mong gặp em nữa không?\nĐừng hẹn em kiếp sau\nChuyện trăm năm để rồi tính\nEm hỏi anh một buổi tối\nAnh có dành cho em không?\n\n[Verse 2]\nAnh bảo để anh nghĩ đã\nEm gấp cuốn lịch lại thôi\nTối ấy em vẫn ra phố\nGọi món em thích từ lâu\nCó lúc em nghe cửa mở\nRồi cứ ăn chậm như thường\nMón nóng vừa mang ra tới\nEm thôi nhìn sang bên đường\n\n[Final Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nEm muốn nghe anh nói thật\nCòn mong gặp em nữa không?\nĐừng hẹn em kiếp sau\nChuyện trăm năm để rồi tính\nEm hỏi anh một buổi tối\nAnh có dành cho em không?\n\n[Outro]\nĐừng hẹn em kiếp sau\nTối thứ Bảy em đã có hẹn\nEm hẹn mình ăn một bữa\nThật ngon, rồi về thật khuya",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -1268,7 +1282,7 @@
       "series": "truong-thanh",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1298,9 +1312,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nBa quay lưng bên cửa\nBảo có bụi bay vào\nCon ôm quả bóng đứng đợi\nNhà mình vừa lau xong mà\nCon kéo ghế ngồi xuống\nBóng lăn về chân bàn\nBa cứ nhìn qua cửa\nCon ngồi sát lại gần\n\n[Chorus]\nBa ơi, khóc cũng được\nHồi con đau ba ngồi thật lâu\nBa nhìn con rồi bảo\nĐau thì cứ khóc một hồi\nBa ơi, khóc cũng được\nHôm nay đến lượt con rồi\nQuả bóng còn ngoài sân đó\nBa cứ ngồi đây với con\n\n[Verse 2]\nBa bảo bà vừa gọi\nKể chuyện ba hồi bé\nNgày ba đi học xa nhà\nBà ngồi ngoài hiên chờ cửa\nCon hỏi mai mình đến nhé\nCon muốn nghe bà kể thêm\nBa vỗ vai con thật khẽ\nRồi bảo hai ba con đi\n\n[Final Chorus]\nBa ơi, khóc cũng được\nHồi con đau ba ngồi thật lâu\nBa nhìn con rồi bảo\nĐau thì cứ khóc một hồi\nBa ơi, khóc cũng được\nHôm nay đến lượt con rồi\nQuả bóng còn ngoài sân đó\nBa cứ ngồi đây với con\n\n[Outro]\nHồi con buồn ba đợi\nGiờ con ngồi với ba",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1337,7 +1358,7 @@
       "series": "do-thi",
       "tuan": 5,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1367,9 +1388,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nĐêm nay trên sóng nhỏ\nCó người xin một bài\nAnh vừa qua Xuân Thủy\nCòn phải lái đường dài\nChị ở tầng năm nhắn\nĐèn phòng trực còn xanh\nNếu anh sắp phát nhạc\nCho tôi nghe cùng anh\n\n[Chorus]\nĐêm nay còn ai thức?\nTôi gửi bạn bài này\nCho người chưa về tới\nCho người sắp đổi ca\nMở vừa đủ nghe thôi\nNgày mai giữa phố đông\nCó khi ta đi qua nhau\nMà đêm nay nghe cùng một bài\n\n[Verse 2]\nAnh ghé mua ổ bánh\nTiệm vừa mở đèn lên\nCô bán hàng khe khẽ\nNgân câu anh vừa nghe\nAnh đứng nghe một lúc\nMới nhớ mình phải đi\nTrời gần lên màu sáng\nTôi đọc lời chào sớm\n\n[Final Chorus]\nĐêm nay còn ai thức?\nTôi gửi bạn bài này\nCho người chưa về tới\nCho người sắp đổi ca\nMở vừa đủ nghe thôi\nNgày mai giữa phố đông\nCó khi ta đi qua nhau\nMà đêm nay nghe cùng một bài\n\n[Outro]\nĐêm nay còn ai thức?\nBài này nghe hết rồi về",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1406,7 +1434,7 @@
       "series": "mua",
       "tuan": 5,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T18:02:28.120Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1436,9 +1464,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nNoel năm ấy anh bảo\nCứ chọn một chỗ em thích\nAnh sẽ tìm em giữa phố\nDù người chen kín lối đi\nNăm nay em đi ngang đó\nTừng nhà đã giăng đèn lên\nEm nhìn qua bao gương mặt\nRồi cười vì mình vẫn quen\n\n[Chorus]\nNoel này anh bên ai?\nAi đang nghe anh cười vậy?\nAi đi cạnh anh chiều nay\nChậm chân khi phố lên đèn?\nNoel này anh bên ai?\nCâu hỏi em mang qua phố\nĐến khi chuông nhà thờ đổ\nEm vẫn để đó trong lòng\n\n[Verse 2]\nEm mua hai ly nước nóng\nNhư bao năm vẫn mua về\nĐưa một ly cho cô bạn\nThấy bàn tay bạn đang run\nBạn kể một chuyện buồn cười\nEm cười từ lúc nào rồi\nĐi thêm một quãng mới nhớ\nMình vừa thôi nghĩ về anh\n\n[Final Chorus]\nNoel này anh bên ai?\nAi đang nghe anh cười vậy?\nAi đi cạnh anh chiều nay\nChậm chân khi phố lên đèn?\nNoel này anh bên ai?\nCâu hỏi em mang qua phố\nĐến khi chuông nhà thờ đổ\nEm vẫn để đó trong lòng\n\n[Outro]\nNoel này anh bên ai?\nEm bước theo người bên em\nPhố còn sáng thêm một lúc\nEm đi cho hết đêm nay",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1475,7 +1510,7 @@
       "series": "mua",
       "tuan": 6,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1505,9 +1540,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\n[Nam] Anh chọn bàn ngoài hiên\nCho yên một đêm cuối năm\nChân nghe theo tiếng trống\nMà tay vẫn giữ ly đầy\n[Nữ] Em đã đi ngang hai lượt\nĐợi anh nhìn lên một lần\nCòn một bài trước mười hai\nNếu anh muốn, mình ra sân\n\n[Chorus]\n[Nam] Còn kịp yêu nhau\nAnh tưởng tim mình đã quen yên\n[Nữ] Còn kịp yêu nhau\nEm cũng tưởng mình thôi ngóng\n[Cả hai] Nhạc còn một bài\nMình cứ bắt đầu từ đây\nNgoài kia người ta đếm ngược\nỞ đây mình đếm từ một\n\n[Verse 2]\n[Nam] Em cười khi anh lỡ bước\nAnh nghe mình cười theo em\n[Nữ] Đồng hồ vừa sang năm mới\nMà tay anh còn trong tay em\n[Cả hai] Mai gặp nhau vào ban sáng\nĐể biết tối nay có thật\n\n[Final Chorus]\n[Nam] Còn kịp yêu nhau\nAnh tưởng tim mình đã quen yên\n[Nữ] Còn kịp yêu nhau\nEm cũng tưởng mình thôi ngóng\n[Cả hai] Nhạc còn một bài\nMình cứ bắt đầu từ đây\nNgoài kia người ta đếm ngược\nỞ đây mình đếm từ một\n\n[Outro]\nCòn kịp yêu nhau\nMình bắt đầu từ một",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1544,7 +1586,7 @@
       "series": "truong-thanh",
       "tuan": 6,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1574,9 +1616,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nBạn hỏi tôi muốn kể\nHay cứ ngồi thế này\nTôi kéo ghế gần bạn\nMột lúc mới thở ra\nCả ngày ai cũng hỏi\nDạo này có vui không\nTôi trả lời rất nhanh\nNhư câu đã thuộc lòng\n\n[Chorus]\nCho tôi buồn một lát\nBạn cứ ngồi đây thôi\nĐể tôi thôi gắng cười\nCho hết một buổi tối\nCho tôi buồn một lát\nCâu nào nghẹn thì thôi\nKhi nào tôi nói được\nBạn nghe tôi nói sau\n\n[Verse 2]\nTôi kể đến nửa câu\nRồi quên mất phần còn lại\nBạn khép cuốn sách xuống\nĐể yên bàn tay gần tôi\nNước trong bình nguội bớt\nTôi rót thêm một ly\nLát sau tôi nói tiếp\nBạn vẫn ngồi cùng tôi\n\n[Final Chorus]\nCho tôi buồn một lát\nBạn cứ ngồi đây thôi\nĐể tôi thôi gắng cười\nCho hết một buổi tối\nCho tôi buồn một lát\nCâu nào nghẹn thì thôi\nKhi nào tôi nói được\nBạn nghe tôi nói sau\n\n[Outro]\nCho tôi buồn một lát\nBạn ở đây là được",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1613,7 +1662,7 @@
       "series": "tinh-yeu",
       "tuan": 7,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1656,9 +1705,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-25T16:58:09.304Z",
           "ghiChu": "Hook nháp cho Đi Thêm Một Đoạn."
+        },
+        {
+          "v": 4,
+          "loi": "[Verse 1]\nVừa đến đầu ngõ nhà em\nAnh đã nghĩ xong câu chào\nEm đứng bên hàng hoa giấy\nHỏi đường anh về phía nào\nAnh chỉ về đầu phố ấy\nEm nhìn sang phía bờ sông\nBảo bên này đèn còn sáng\nRồi bước chậm để anh theo\n\n[Chorus]\nHay mình đi thêm một đoạn\nAnh còn muốn nghe em cười\nĐoạn đường này về nhà em\nĐi vòng một chút được không?\nHay mình đi thêm một đoạn\nEm kể nốt chuyện ban chiều\nLúc nãy tới chỗ hay nhất\nThì mình đã đến đầu ngõ\n\n[Verse 2]\nQua hàng cây cuối bờ sông\nEm thôi kể chuyện ban chiều\nHỏi mai anh qua đây chứ\nAnh giả vờ chưa nghe rõ\nEm chỉ vào hàng hoa giấy\nBảo cứ đứng đợi chỗ này\nĐêm ấy về tới nhà rồi\nAnh vẫn còn đi rất chậm\n\n[Final Chorus]\nHay mình đi thêm một đoạn\nAnh còn muốn nghe em cười\nĐoạn đường này về nhà em\nĐi vòng một chút được không?\nHay mình đi thêm một đoạn\nEm kể nốt chuyện ban chiều\nLúc nãy tới chỗ hay nhất\nThì mình đã đến đầu ngõ\n\n[Outro]\nMai mình đi thêm một đoạn\nTừ chỗ mình chào hôm nay",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 3,
+      "loiChon": 4,
       "styleVersions": [
         {
           "v": 1,
@@ -1695,7 +1751,7 @@
       "series": "ca-phe-sang",
       "tuan": 7,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1725,9 +1781,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nEm gọi một ly đen đá\nAnh nhìn rồi gọi ly đen\nHai đứa nhấp môi cùng lúc\nCùng quay mặt đi, rồi cười\nEm đẩy gói đường sang đây\nAnh xé ra chia làm hai\nĐá tan hơn nửa ly rồi\nAnh vẫn mong em ngồi thêm\n\n[Chorus]\nCà phê đắng, em ngọt\nThôi, mình cứ để nguyên\nAnh còn chưa uống hết\nĐã muốn hẹn ngày mai\nCà phê đắng, em ngọt\nAnh hỏi em thật khẽ\nNếu mai quán này nghỉ\nMình gặp nhau ở đâu?\n\n[Verse 2]\nThứ Hai quán treo bảng nghỉ\nAnh đứng bên cửa một mình\nVừa quay ra đầu phố ấy\nĐã thấy em cầm hai ly\nEm kéo anh sang ghế đá\nBảo lần này em gọi nâu\nAnh hỏi mai gặp đâu nữa\nEm bảo mai anh tự chọn\n\n[Final Chorus]\nCà phê đắng, em ngọt\nThôi, mình cứ để nguyên\nAnh còn chưa uống hết\nĐã muốn hẹn ngày mai\nCà phê đắng, em ngọt\nAnh hỏi em thật khẽ\nNếu mai quán này nghỉ\nMình gặp nhau ở đâu?\n\n[Outro]\nCà phê đắng, em ngọt\nMai anh mời em ly nâu",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1764,7 +1827,7 @@
       "series": "tinh-yeu",
       "tuan": 8,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1781,9 +1844,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 07. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nAnh thay xong bóng đèn bếp\nRồi hỏi em có mệt không\nEm hỏi lại anh thì sao\nAnh cười, bảo vẫn bình thường\nTiếng nước trong bếp chảy lâu\nEm đứng ngoài nghe một lúc\nĐến khi anh trở ra bàn\nEm thấy mắt anh còn đỏ\n\n[Chorus]\nEm không cần một người hoàn hảo\nAnh cứ nói hôm nay anh buồn\nMình còn ngồi đây với nhau mà\nCơm nguội rồi mình hâm lại sau\nEm nghe anh, anh nói chậm thôi\nChuyện ngày mai để mai mình tính\nTối nay anh mệt đến thế rồi\nNgồi gần em thêm một chút thôi\n\n[Verse 2]\nAnh nói hôm nay mất việc\nEm với tay tắt bếp đi\nĐể nghe câu anh nói tiếp\nAnh nói đến đâu, em nghe\nEm kéo ghế ngồi sát lại\nBảo anh cứ ngồi vậy thôi\nTrong bếp đèn anh vừa thay\nSáng lên trên mâm cơm nguội\n\n[Final Chorus]\nEm không cần một người hoàn hảo\nAnh cứ nói hôm nay anh buồn\nMình còn ngồi đây với nhau mà\nCơm nguội rồi mình hâm lại sau\nEm nghe anh, anh nói chậm thôi\nChuyện ngày mai để mai mình tính\nTối nay anh mệt đến thế rồi\nNgồi gần em thêm một chút thôi\n\n[Outro]\nCơm nguội rồi mình hâm lại\nAnh nói tiếp đi, em nghe",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [
         {
           "v": 1,
@@ -1820,7 +1890,7 @@
       "series": "do-thi",
       "tuan": 8,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1850,9 +1920,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nTôi quẹt thẻ ra cổng\nTrời chưa sáng hẳn đâu\nChị quét đường vừa tới\nTôi mua hai ổ bánh\nChị hỏi sao về muộn\nTôi cười, nay về sớm\nRồi chia chị một ổ\nLò bánh thơm đầu đường\n\n[Chorus]\nTôi về, phố đi làm\nĐèn ngoài ngõ vừa tắt\nMột người khép cửa đêm\nMột người bật lửa sáng\nThành phố thức cùng tôi\nQua ô kính xe buýt\nMặt trời vừa lên cao\nTôi tựa đầu ngủ một lát\n\n[Verse 2]\nXe vừa qua chân cầu\nNgười chen lên trạm mới\nTôi nghe ai gọi mẹ\nBảo con sắp đến rồi\nTôi xuống nơi ngõ nhỏ\nThằng bé chạy tới trường\nCái bóng nó qua nhanh\nQua ô cửa tôi vừa ngồi\n\n[Final Chorus]\nTôi về, phố đi làm\nĐèn ngoài ngõ vừa tắt\nMột người khép cửa đêm\nMột người bật lửa sáng\nThành phố thức cùng tôi\nQua ô kính xe buýt\nMặt trời vừa lên cao\nTôi tựa đầu ngủ một lát\n\n[Outro]\nTôi về, phố đi làm\nHẹn nhau vào sáng mai",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -1889,7 +1966,7 @@
       "series": "truong-thanh",
       "tuan": 9,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1906,9 +1983,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 16. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nEm từng kê bàn sát vách\nSợ lối ai đi chật nhà\nPhòng mới còn trơ vệt đinh\nEm kê bàn ra sát kính\nNắng rọi trên trang sách mở\nEm cứ để nguyên cả ngày\nLần đầu một căn phòng nhỏ\nĐủ chỗ cho em ở đây\n\n[Chorus]\nMột căn phòng có nắng\nEm chọn chỗ mình ngồi\nChọn giờ về mở cửa\nChọn bài nhạc nghe thôi\nMột căn phòng có nắng\nEm để nắng đầy bàn\nEm pha thêm một tách\nCho em ngồi thật lâu\n\n[Verse 2]\nCó hôm bạn ghé chơi hỏi\nSao em kê bàn chỗ này\nEm kéo ghế sang phía nắng\nBảo ngồi đây đi, sẽ hay\nBạn về, căn phòng lại vắng\nEm ngồi đọc hết một trang\nNắng đã đi qua cửa khác\nEm vẫn ngồi nơi em chọn\n\n[Final Chorus]\nMột căn phòng có nắng\nEm chọn chỗ mình ngồi\nChọn giờ về mở cửa\nChọn bài nhạc nghe thôi\nMột căn phòng có nắng\nEm để nắng đầy bàn\nEm pha thêm một tách\nCho em ngồi thật lâu\n\n[Outro]\nMột căn phòng có nắng\nEm về, nắng đã chờ",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [
         {
           "v": 1,
@@ -1945,7 +2029,7 @@
       "series": "tinh-yeu",
       "tuan": 9,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1975,9 +2059,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nTôi tìm tấm bản đồ cũ\nBà khoanh nơi muốn ghé qua\nHồi đó mình vừa mới cưới\nChuyến đi hẹn mãi chưa đi\nSáng nay bà mang giày vải\nTôi đem hai chai nước đầy\nCon cháu hỏi mình đi đâu\nBà cười, đi hẹn hò đây\n\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nTới nơi ngày xưa chưa tới\nBà muốn đi vòng cũng được\nTôi còn cả ngày với bà\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn đến sớm như trước\nBà cứ đứng lại ngắm mây\nTôi cứ đứng nhìn bà cười\n\n[Verse 2]\nQuán cũ đã thành ngã rẽ\nBà bảo thôi cứ men sông\nTới nơi bà giơ máy ảnh\nTôi lấy tay vuốt lại tóc\nBà bảo cứ để gió thổi\nRồi tựa vào bên vai tôi\nLúc xem lại hình mới biết\nHai đứa còn cười như xưa\n\n[Final Chorus]\nHẹn nhau ở tuổi sáu mươi\nTới nơi ngày xưa chưa tới\nBà muốn đi vòng cũng được\nTôi còn cả ngày với bà\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn đến sớm như trước\nBà cứ đứng lại ngắm mây\nTôi cứ đứng nhìn bà cười\n\n[Outro]\nHẹn nhau ở tuổi sáu mươi\nLần sau bà chỉ đường nhé",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2006,7 +2097,7 @@
       "series": "mua",
       "tuan": 10,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2036,9 +2127,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nMẹ hỏi con về hôm mấy\nCon bảo hăm ba tháng Chạp\nQua chợ con vừa xuống xe\nThấy mẹ xách giỏ đi ngang\nCon nắm quai giỏ bên kia\nMẹ quay nhìn con một lát\nRồi bảo khoan về nhà nhé\nCòn phải mua thêm bó hành\n\n[Chorus]\nTết này con về sớm\nĐể đi chợ cùng mẹ\nĐể nghe mẹ mặc cả\nRồi xách giỏ về nhà\nTết này con về sớm\nCơm chiều đừng dọn vội\nCon còn mấy chuyện nhỏ\nChưa kể mẹ nghe mà\n\n[Verse 2]\nMẹ ngồi lau từng lá dong\nChỉ con làm sao gấp góc\nCon buộc sợi lạt lỏng tay\nMẹ cười, làm lại từ đầu\nNăm sau con về thêm bữa\nMẹ chừa phần này cho con\nLúc nào con gói được rồi\nMẹ qua ngồi nghỉ một hôm\n\n[Final Chorus]\nTết này con về sớm\nĐể đi chợ cùng mẹ\nĐể nghe mẹ mặc cả\nRồi xách giỏ về nhà\nTết này con về sớm\nCơm chiều đừng dọn vội\nCon còn mấy chuyện nhỏ\nChưa kể mẹ nghe mà\n\n[Outro]\nTết này con về sớm\nMẹ để con làm với",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -2075,7 +2173,7 @@
       "series": "mua",
       "tuan": 10,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2105,9 +2203,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nPhòng đầu mang bánh tét\nPhòng cuối có dưa hành\nCậu bên kia mới chuyển\nBưng nồi canh qua nhanh\nMấy bàn nhựa ghép lại\nVừa tới chỗ dựng xe\nAi còn đang thay áo\nNghe gọi thì chạy về\n\n[Chorus]\nTết ở phòng trọ\nThêm đôi đũa nữa\nCó người vừa tan ca\nĐang đi qua cổng nhỏ\nTết ở phòng trọ\nMỗi người mang một món\nGắp đi, đừng khách sáo\nCơm nóng còn đầy nồi\n\n[Verse 2]\nBà chủ ra nhắc nhỏ\nKhuya rồi, vặn nhạc thôi\nLát sau bà quay lại\nĐem phần bánh nhà mình\nCậu gọi về cho mẹ\nMẹ hỏi sao đông vui\nCậu xoay máy một vòng\nRồi cả bàn chào mẹ\n\n[Final Chorus]\nTết ở phòng trọ\nThêm đôi đũa nữa\nCó người vừa tan ca\nĐang đi qua cổng nhỏ\nTết ở phòng trọ\nMỗi người mang một món\nGắp đi, đừng khách sáo\nCơm nóng còn đầy nồi\n\n[Outro]\nTết ở phòng trọ\nThêm đôi đũa nữa\nNgười ở nhà qua máy\nCũng ngồi cùng đêm nay",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -2144,7 +2249,7 @@
       "series": "mua",
       "tuan": 11,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2174,9 +2279,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nTết đầu tiên ở xa nhà\nMẹ gọi hỏi có bánh chưng\nCon nhìn hộp cơm đang hâm\nBảo lát nữa con ăn rồi\nNgoài cửa có người gõ nhẹ\nBà nhà bên mời sang ăn\nCon chỉ hiểu được vài tiếng\nBà đã chừa ghế cho con\n\n[Chorus]\nMùa xuân từ bên kia cửa\nBà nói câu gì con chưa hiểu\nBà gắp thêm vào chén con\nCon nhớ tay mẹ ở nhà\nMùa xuân từ bên kia cửa\nBữa cơm lạ, cử chỉ quen\nCon ngồi gần thêm một chút\nĐể nghe tiếng nhà quanh mình\n\n[Verse 2]\nCon chạy về mang hũ mứt\nMẹ gửi qua từ tuần rồi\nBà hỏi tên, con nói chậm\nBà nhắc lại, cả bàn cười\nNgoài hiên tuyết rơi rất nhẹ\nCon để điện thoại lên bàn\nLát nữa mẹ gọi lần nữa\nCon cho mẹ xem mùa xuân\n\n[Final Chorus]\nMùa xuân từ bên kia cửa\nBà nói câu gì con chưa hiểu\nBà gắp thêm vào chén con\nCon nhớ tay mẹ ở nhà\nMùa xuân từ bên kia cửa\nBữa cơm lạ, cử chỉ quen\nCon ngồi gần thêm một chút\nĐể nghe tiếng nhà quanh mình\n\n[Outro]\nMẹ ơi, con ăn Tết rồi",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2205,7 +2317,7 @@
       "series": "truong-thanh",
       "tuan": 11,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2222,9 +2334,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 14. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nMấy mươi năm tôi quen việc\nAi hỏi cũng biết làm ngay\nTối nay đứng trên sàn gỗ\nChân nào đi trước cũng sai\nTôi dừng giữa vòng người ấy\nAnh dừng ngay sát bên tôi\nChờ tôi nhìn lên mới đếm\nLại từ một, hai rồi ba\n\n[Chorus]\nChậm một nhịp thôi\nĐể tôi kịp nghe\nTiếng đàn qua rồi\nMình còn ở đây\nChậm một nhịp thôi\nTôi chưa quen sai\nAnh đừng buông tay\nCho tôi thử lại\n\n[Verse 2]\nTuần sau tôi vào lớp sớm\nĐứng một mình trước gương dài\nMấy lần chân đi sai hướng\nTôi cười rồi đếm lại thôi\nAnh đến đúng câu nhạc ấy\nTôi chìa tay trước một lần\nAnh vừa định quay sang trái\nTôi bảo theo tôi lần này\n\n[Final Chorus]\nChậm một nhịp thôi\nĐể tôi kịp nghe\nTiếng đàn qua rồi\nMình còn ở đây\nChậm một nhịp thôi\nTôi chưa quen sai\nAnh đừng buông tay\nCho tôi thử lại\n\n[Outro]\nChậm một nhịp thôi\nLần này tôi dẫn",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [
         {
           "v": 1,
@@ -2261,7 +2380,7 @@
       "series": "tinh-yeu",
       "tuan": 12,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2291,9 +2410,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nEm hỏi anh còn nhớ\nTiệm bánh sát cầu thang\nAnh nhớ cả chỗ ngồi\nNơi nắng nghiêng ngang bàn\nEm im lặng một lát\nRồi hỏi anh có buồn\nAnh nhìn ly nước cũ\nThấy mình vẫn cười được\n\n[Chorus]\nĐừng đợi anh quên\nMới yên lòng, em nhé\nAnh còn nhớ hôm ấy\nMình đã từng rất vui\nĐừng đợi anh quên\nCứ về theo đường em\nAnh vẫn giữ chiều đó\nAnh cũng có ngày mai\n\n[Verse 2]\nTới ngã tư em đứng\nChờ đèn đổi sang xanh\nAnh hỏi dạo này khỏe\nEm nói em bình yên\nEm đi qua bên ấy\nAnh rẽ về phía sông\nQuán cũ vừa bật sáng\nAnh đi qua như thường\n\n[Final Chorus]\nĐừng đợi anh quên\nMới yên lòng, em nhé\nAnh còn nhớ hôm ấy\nMình đã từng rất vui\nĐừng đợi anh quên\nCứ về theo đường em\nAnh vẫn giữ chiều đó\nAnh cũng có ngày mai\n\n[Outro]\nĐừng đợi anh quên\nEm về cẩn thận nhé",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
@@ -2330,7 +2456,7 @@
       "series": "do-thi",
       "tuan": 12,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2360,9 +2486,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nCó thùng xốp ngoài sân thượng\nMột sáng ai đổ đất vào\nCô phòng bên đi làm muộn\nNhờ tôi tưới hộ luống rau\nBữa sau cô mang cà chua\nĐể trước cửa, mới đi làm\nTôi lên sân chiều hôm ấy\nLần đầu biết tên mấy nhà\n\n[Chorus]\nVườn trên sân thượng\nChia mỗi nhà một ít\nĐể lại vài trái chín\nCho người chưa về nhà\nVườn trên sân thượng\nAi lên thì tưới hộ\nMai tôi về muộn nhé\nCòn chỗ ngồi cho tôi\n\n[Verse 2]\nHôm sốt tôi nằm im mãi\nNghe cô gõ cửa rồi đi\nMở ra thấy tô canh nóng\nCó mấy cọng rau mình trồng\nVài hôm tôi lên sân lại\nChiếc ghế đã kê bên bàn\nCô bảo hôm nay cứ ngồi\nLuống kia tôi tưới rồi mà\n\n[Final Chorus]\nVườn trên sân thượng\nChia mỗi nhà một ít\nĐể lại vài trái chín\nCho người chưa về nhà\nVườn trên sân thượng\nAi lên thì tưới hộ\nMai tôi về muộn nhé\nCòn chỗ ngồi cho tôi\n\n[Outro]\nVườn trên sân thượng\nCòn chỗ ngồi cho tôi\nNgày mai cô về muộn\nCứ để tôi tưới giùm",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2391,7 +2524,7 @@
       "series": "tinh-yeu",
       "tuan": 13,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2408,9 +2541,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 cho bài số 23. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nAnh xếp áo vào trong túi\nEm gỡ khóa nhà khỏi vòng\nMình nói đủ chuyện ai sai\nCòn một câu em giấu mãi\nCó những tối anh ngồi đó\nChỉ cách em một tầm tay\nEm nghe đồng hồ chạy rõ\nMà chẳng biết anh nghĩ gì\n\n[Chorus]\nĐêm nay đừng nói chia tay\nCho em nói điều em sợ\nEm sợ anh ngồi cạnh em\nMà chẳng còn gì để nói\nĐêm nay đừng nói chia tay\nCho em nghe một lần thôi\nĐiều anh từng nuốt vào trong\nMỗi khi em quay lưng lại\n\n[Verse 2]\nAnh đặt chìa khóa xuống ghế\nBảo anh cũng sợ như em\nMỗi lần em buông một tiếng thôi\nAnh nghe như mình hết đường\nEm kéo ghế sang một chút\nAnh bắt đầu từ một câu\nĐêm còn dài, anh nói tiếp\nEm nghe anh nói được rồi\n\n[Final Chorus]\nĐêm nay đừng nói chia tay\nCho em nói điều em sợ\nEm sợ anh ngồi cạnh em\nMà chẳng còn gì để nói\nĐêm nay đừng nói chia tay\nCho em nghe một lần thôi\nĐiều anh từng nuốt vào trong\nMỗi khi em quay lưng lại\n\n[Outro]\nMai mình chọn đường nào\nĐêm nay mình nghe nhau",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2439,7 +2579,7 @@
       "series": "truong-thanh",
       "tuan": 13,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2456,9 +2596,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 cho bài số 25. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nTôi mua một vé xem phim\nLần đầu chọn hàng mình thích\nTới đoạn cả rạp cười vang\nTôi cười mà thôi nhìn cạnh\nRa ngoài trời vừa xuống nắng\nTôi gọi món vẫn thèm lâu\nCô chủ hỏi đợi ai nữa\nTôi bảo dọn cho tôi thôi\n\n[Chorus]\nMột mình nhưng không cô đơn\nHôm nay tôi đi chơi với tôi\nChọn đường về xa thêm một chút\nVì ngoài kia gió đang vui\nMột mình nhưng không cô đơn\nChiều nay tôi còn rủ chính tôi\nMai nghe bài nhạc mình đang thích\nỞ chỗ mình chưa tới bao giờ\n\n[Verse 2]\nBạn gọi rủ đi đâu đó\nTôi bảo hôm nay có hẹn\nBạn hỏi với ai, tôi cười\nVới người tôi hay để đợi\nTối về tôi mở tấm hình\nPhố vừa lên đèn sau mưa\nTôi gửi bạn một tin nhắn\nMai tôi chỉ chỗ này nha\n\n[Final Chorus]\nMột mình nhưng không cô đơn\nHôm nay tôi đi chơi với tôi\nChọn đường về xa thêm một chút\nVì ngoài kia gió đang vui\nMột mình nhưng không cô đơn\nChiều nay tôi còn rủ chính tôi\nMai nghe bài nhạc mình đang thích\nỞ chỗ mình chưa tới bao giờ\n\n[Outro]\nMột mình nhưng không cô đơn\nHôm nay tôi tới đúng giờ",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2487,7 +2634,7 @@
       "series": "sang-tao",
       "tuan": 14,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2504,9 +2651,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 cho bài số 27. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\n[Nữ] Em sáu mươi tuổi rồi anh\nNếu được về thăm một ngày\nEm muốn về căn bếp cũ\nXem mình đang nấu gì đây\n[Nam] Anh sẽ đứng ngoài cửa bếp\nChờ nghe em gọi vào ăn\nHồi đó anh hay nói đợi\nMà có bao lâu nữa đâu\n\n[Chorus]\nMượn một ngày của mai sau\nĐể nghe hôm nay lần nữa\nNghe em gọi anh vào ăn\nNghe anh giành phần rửa chén\nMượn một ngày của mai sau\nCho mình trở về nhà cũ\nChỉ cần nghe tiếng hai đứa\nCùng ngồi ăn hết bữa cơm\n\n[Bridge]\n[Nữ] Hồi ấy em hay than chật\n[Nam] Anh cứ đòi dọn nhà đi\n[Cả hai] Ai ngờ qua bao căn rộng\nMình nhớ căn này nhất\n\n[Final Chorus]\nMượn một ngày của mai sau\nĐể nghe hôm nay lần nữa\nNghe em gọi anh vào ăn\nNghe anh giành phần rửa chén\nMượn một ngày của mai sau\nCho mình trở về nhà cũ\nChỉ cần nghe tiếng hai đứa\nCùng ngồi ăn hết bữa cơm\n\n[Outro]\nNghe em gọi anh vào ăn\nAnh ở đây, anh vào ngay",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2535,7 +2689,7 @@
       "series": "tinh-yeu",
       "tuan": 14,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2552,9 +2706,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 cho bài số 28. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nEm cười trong thang máy\nĐúng lúc người ta đùa\nVề nhà em mở cửa\nThấy tối đen từ ngoài\nEm bật đèn hành lang\nTừ ngày anh đi mất\nĐi ngang qua công tắc\nLần nào cũng quên tắt\n\n[Chorus]\nĐau đến bao giờ?\nĐến hôm nào em về\nThấy nhà mình đang tối\nMà chẳng thấy thiếu ai?\nĐau đến bao giờ?\nEm hỏi khi tắt đèn\nEm vẫn chừa hành lang sáng\nNhư hôm anh còn về\n\n[Verse 2]\nCó tối em về trễ\nNgoài ngõ mưa đã thôi\nEm lên cầu thang chậm\nNghe hàng xóm gọi nhau\nEm tới công tắc cũ\nRồi để đèn ngủ yên\nLần đầu em đi thẳng\nVào căn phòng của em\n\n[Final Chorus]\nĐau đến bao giờ?\nĐến hôm nào em về\nThấy nhà mình đang tối\nMà chẳng thấy thiếu ai?\nĐau đến bao giờ?\nEm hỏi khi tắt đèn\nEm vẫn chừa hành lang sáng\nNhư hôm anh còn về\n\n[Outro]\nĐau đến bao giờ?\nĐêm nay em thôi hỏi\nEm kéo chăn lên vai\nNghe tiếng chổi đầu ngõ",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2583,7 +2744,7 @@
       "series": "tich-cuc",
       "tuan": 15,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2613,9 +2774,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Verse 1]\nTôi may áo cho bạn\nAi cũng bảo nhận đơn\nTôi cứ hẹn tháng tới\nCất áo mẫu vào ngăn\nHôm nay tôi chụp ảnh\nĐăng lên cùng số mình\nĐợi tới chiều mới thấy\nCó người hỏi giá may\n\n[Chorus]\nCứ sai đi, lần này mình chọn\nLệch đường chỉ thì tháo ra thôi\nTay còn run thì may chậm lại\nÁo của mình, mình sửa được mà\nCứ sai đi, lần này mình chọn\nTôi đã chờ một tiếng gật đầu\nTới hôm nay tôi ngồi xuống may\nVà tự tay ấn nút nhận đơn\n\n[Verse 2]\nĐơn đầu tôi may lệch\nMột bên tay áo dài\nTôi tháo từng mũi chỉ\nĐến lúc đường may phẳng\nNgười tới nhận thử áo\nHỏi làm thêm chiếc không\nTôi nhìn cuộn chỉ cũ\nRồi nói ừ, tôi may\n\n[Final Chorus]\nCứ sai đi, lần này mình chọn\nLệch đường chỉ thì tháo ra thôi\nTay còn run thì may chậm lại\nÁo của mình, mình sửa được mà\nCứ sai đi, lần này mình chọn\nTôi đã chờ một tiếng gật đầu\nTới hôm nay tôi ngồi xuống may\nVà tự tay ấn nút nhận đơn\n\n[Outro]\nCứ sai đi, lần này mình chọn\nLệch đường chỉ thì tháo ra thôi",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 2,
+      "loiChon": 3,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
@@ -2644,7 +2812,7 @@
       "series": "tinh-yeu",
       "tuan": 15,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2661,9 +2829,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí lưu lời nháp V1 cho bài số 30. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nĐiện thoại reo lần đầu\nEm tưởng người giao hàng\nĐến hồi chuông thứ hai\nEm nhận ra bốn số\nEm thuộc từ hồi ấy\nDù tên anh xóa rồi\nMàn hình vừa tắt sáng\nEm còn cầm trong tay\n\n[Chorus]\nNếu anh gọi lại\nEm có nghe không?\nEm đã quên bao tiếng\nMà còn nhớ giọng anh\nNếu anh gọi lại\nAnh muốn nói gì?\nEm vừa muốn nghe hết\nVừa muốn đêm nay yên\n\n[Verse 2]\nHồi chuông sau lại tới\nLúc em định đi ngủ\nEm nghe qua mấy nhịp\nRồi chạm tay tắt tiếng\nMở bàn tay ra mới thấy\nVết móng còn trên da\nEm để máy trên bàn\nRồi bước về phía giường\n\n[Final Chorus]\nNếu anh gọi lại\nEm có nghe không?\nEm đã quên bao tiếng\nMà còn nhớ giọng anh\nNếu anh gọi lại\nAnh muốn nói gì?\nEm vừa muốn nghe hết\nVừa muốn đêm nay yên\n\n[Outro]\nNếu anh gọi lại\nCứ để chuông reo\nMai em muốn thức dậy\nThấy mình đã ngủ ngon",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T18:09:27.532Z",
+          "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
         }
       ],
-      "loiChon": 1,
+      "loiChon": 2,
       "styleVersions": [],
       "styleChon": null,
       "promptSuno": "",
