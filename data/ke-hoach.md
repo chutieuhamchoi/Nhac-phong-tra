@@ -1,6 +1,6 @@
 # Chiến dịch xây kênh Nhạc Phòng Trà – Phòng trà đa sắc
 
-Tí cập nhật 22/11/2026 theo kế hoạch Ông chủ duyệt; Tèo cập nhật tiến độ 23/11/2026 · Kênh: [youtube.com/@nhac-phongtra](https://www.youtube.com/@nhac-phongtra) · Giai đoạn sản xuất mới: 23/11/2026 – 07/03/2027 (15 tuần)
+Tí rà lại lịch và lời ngày 29/11/2026 · Kênh: [youtube.com/@nhac-phongtra](https://www.youtube.com/@nhac-phongtra) · Giai đoạn sản xuất mới: 23/11/2026 – 07/03/2027 (15 tuần)
 
 ## 1. Tình hình và mốc quan trọng
 
@@ -53,27 +53,60 @@ Kênh bắt đầu từ tháng 11/2026. Đến 19/11/2026 kênh có 4 người �
 
 ## 4. Lịch sản xuất 15 tuần
 
-Sản xuất **30 bài mới, 2 bài mỗi tuần**. NPT-0001 và NPT-0002 đã phát hành trước giai đoạn này. Số 01–30 dùng để trao đổi về danh sách đã duyệt. Mã NPT được cấp khi bài vào kho.
+Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong giai đoạn 23/11/2026–07/03/2027. Các ngày bên dưới là ngày bắt đầu tuần sản xuất. Thứ tự trong tuần đọc từ trái sang phải. MV chỉ xuất bản sau khi nghe và duyệt bản cuối.
+
+**Ưu tiên:** Mưa Qua Ô Cửa Sổ đã có MP3 lời V3 và 13 ảnh. Sau bài này, gọt Em Có Biết Đâu và Đừng Hẹn Em Kiếp Sau. Đưa nhóm bài Tết vào tuần 10–11. Bốn suất chờ duyệt thay đang hiển thị tên bài gốc và chưa đưa vào sản xuất.
 
 | Tuần sản xuất | Bắt đầu | Bài 1 | Bài 2 |
 |---|---|---|---|
-| 1 | 23/11/2026 | 13 · Lúc Nào Anh Cũng Bận · R&B đối đáp · ✅ đã phát hành 23/11/2026 (NPT-0003) | 29 · Em Đã Thôi Kể Về Anh · Acoustic soul · ✅ đã phát hành 23/11/2026 (NPT-0004) |
-| 2 | 30/11/2026 | 06 · Em Thuộc Về Biển · Acoustic pop ballad (nữ solo, 6/8, 72 BPM) · Lời V5 / Style V3 · ✅ đã phát hành 26/11/2026 (NPT-0008) | 04 · Đi Thêm Một Đoạn · Acoustic pop (nam solo) · hook nháp |
-| 3 | 07/12/2026 | 05 · Em Có Biết Đâu · Indie pop | 03 · Tháng Mười Hai Có Hẹn · Pop jazz ballad (nữ solo) · Lời V3 · ✅ đã phát hành 28/11/2026 (NPT-0005) |
-| 4 | 14/12/2026 | 07 · Em Không Cần Một Người Hoàn Hảo · Indie pop | 08 · Mưa Qua Ô Cửa Sổ · Smooth jazz không lời |
-| 5 | 21/12/2026 | 09 · Đêm Noel Anh Ở Đâu? · Jazz ballad | 10 · Đêm Nay Còn Ai Thức? · Jazz soul |
-| 6 | 28/12/2026 | 11 · Còn Kịp Yêu Nhau · Disco soul song ca | 12 · Cho Tôi Buồn Một Lát · Piano soul |
-| 7 | 04/01/2027 | 01 · Cà Phê Đắng, Em Ngọt · Bossa nova | 14 · Chậm Một Nhịp · Waltz jazz |
-| 8 | 11/01/2027 | 15 · Đừng Đợi Anh Quên · Pop ballad | 16 · Một Căn Phòng Có Nắng · Chamber pop |
-| 9 | 18/01/2027 | 17 · Đàn Ông Cũng Biết Khóc · Soft rock | 18 · Thành Phố Thức Cùng Tôi · City pop |
-| 10 | 25/01/2027 | 19 · Tết Này Con Về Sớm · Pop folk | 20 · Tết Ở Phòng Trọ · Funk dân gian |
-| 11 | 01/02/2027 | 21 · Hẹn Nhau Ở Tuổi Sáu Mươi · Jazz waltz | 22 · Mùa Xuân Từ Bên Kia Cửa · Acoustic soul |
-| 12 | 08/02/2027 | 23 · Đêm Nay Đừng Nói Chia Tay · Blues rock | 24 · Đừng Hẹn Em Kiếp Sau · Tango pop |
-| 13 | 15/02/2027 | 25 · Một Mình Nhưng Không Cô Đơn · Indie soul | 26 · Vườn Trên Sân Thượng · Folk jazz |
-| 14 | 22/02/2027 | 27 · Mượn Một Ngày Của Mai Sau · Dream pop song ca | 28 · Đau Đến Bao Giờ? · Piano ballad |
-| 15 | 01/03/2027 | 02 · Cứ Sai Đi · Pop rock | 30 · Nếu Anh Gọi Lại · Soft rock |
+| 1 | 23/11/2026 | Lúc Nào Anh Cũng Bận (NPT-0003) · Đã phát hành 23/11/2026 | Em Đã Thôi Kể Về Anh (NPT-0004) · Đã phát hành 23/11/2026 |
+| 2 | 30/11/2026 | Em Thuộc Về Biển (NPT-0008) · Đã phát hành 26/11/2026 | Mưa Qua Ô Cửa Sổ (NPT-0010) · MP3 V3, chờ preview |
+| 3 | 07/12/2026 | Tháng Mười Hai Có Hẹn (NPT-0005) · Đã phát hành 28/11/2026 | Em Có Biết Đâu (NPT-0007) · Gọt lời |
+| 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Gọt lời | Đàn Ông Cũng Biết Khóc (NPT-0019) · Gọt lời |
+| 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Gọt lời | Đêm Noel Anh Ở Đâu? (NPT-0011) · Chờ duyệt thay |
+| 6 | 28/12/2026 | Còn Kịp Yêu Nhau (NPT-0013) · Viết lại | Cho Tôi Buồn Một Lát (NPT-0014) · Viết lại |
+| 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Viết lại | Cà Phê Đắng, Em Ngọt (NPT-0015) · Chờ duyệt thay |
+| 8 | 11/01/2027 | Em Không Cần Một Người Hoàn Hảo (NPT-0009) · Viết lại | Thành Phố Thức Cùng Tôi (NPT-0020) · Viết lại |
+| 9 | 18/01/2027 | Một Căn Phòng Có Nắng (NPT-0018) · Viết lại | Hẹn Nhau Ở Tuổi Sáu Mươi (NPT-0023) · Viết lại |
+| 10 | 25/01/2027 | Tết Này Con Về Sớm (NPT-0021) · Gọt lời | Tết Ở Phòng Trọ (NPT-0022) · Gọt lời |
+| 11 | 01/02/2027 | Mùa Xuân Từ Bên Kia Cửa (NPT-0024) · Gọt lời | Chậm Một Nhịp (NPT-0016) · Viết lại |
+| 12 | 08/02/2027 | Đừng Đợi Anh Quên (NPT-0017) · Viết lại | Vườn Trên Sân Thượng (NPT-0028) · Viết lại |
+| 13 | 15/02/2027 | Đêm Nay Đừng Nói Chia Tay (NPT-0025) · Viết lại | Một Mình Nhưng Không Cô Đơn (NPT-0027) · Chờ duyệt thay |
+| 14 | 22/02/2027 | Mượn Một Ngày Của Mai Sau (NPT-0029) · Viết lại | Đau Đến Bao Giờ? (NPT-0030) · Chờ duyệt thay |
+| 15 | 01/03/2027 | Cứ Sai Đi (NPT-0031) · Viết lại | Nếu Anh Gọi Lại (NPT-0032) · Viết lại |
 
-Ý tưởng từng bài nằm trong phần việc của tuần trên tab **Lịch 15 tuần**. Series hiển thị của tuần theo bài đầu tiên. Series riêng của từng bài ghi trong phần việc của tuần.
+### Rà soát lời của 26 bài chưa phát hành
+
+Rà theo bản lời đang chọn trong kho. Kết quả gồm **8 bài giữ hướng hoặc gọt lời, 14 bài cần viết lại và 4 đề xuất thay**. Nhận xét về lời là căn cứ biên tập. Chất lượng giai điệu và điểm rơi cần kiểm tra trên bản thu.
+
+| Thứ tự còn lại | Mã bài | Bài | Hướng xử lý |
+|---:|---|---|---|
+| 1 | NPT-0010 | Mưa Qua Ô Cửa Sổ | Giữ lời V3 · Đã có MP3 và 13 ảnh. Ưu tiên xuất bản khi duyệt xong preview. |
+| 2 | NPT-0007 | Em Có Biết Đâu | Gọt lời · Đưa nghịch lý anh sửa tin nhắn cho em gửi người khác lên đầu điệp khúc. |
+| 3 | NPT-0026 | Đừng Hẹn Em Kiếp Sau | Gọt lời · Giữ câu hỏi Tối thứ Bảy anh có rảnh không? và lựa chọn cô tự có lịch của mình. |
+| 4 | NPT-0019 | Đàn Ông Cũng Biết Khóc | Gọt lời · Cho Ba ơi, khóc cũng được làm hook. Giữ cảnh con kéo ghế ngồi cạnh ba. |
+| 5 | NPT-0012 | Đêm Nay Còn Ai Thức? | Gọt lời · Giữ cảnh cô bán bánh ngân đúng bài người lái xe vừa nghe. Sửa những câu thoại còn cứng. |
+| 6 | NPT-0011 | Đêm Noel Anh Ở Đâu? | Chờ duyệt thay · Mô-típ ngày lễ nhớ chỗ hẹn cũ trùng Tháng Mười Hai Có Hẹn. Đề xuất Mai Chị Về Ca Sáng, jazz swing. |
+| 7 | NPT-0013 | Còn Kịp Yêu Nhau | Viết lại · Làm rõ hai giọng đáp nhau và giữ cảm giác rung động trở lại; giảm phần đếm bước nhảy. |
+| 8 | NPT-0014 | Cho Tôi Buồn Một Lát | Viết lại · Đưa câu hỏi muốn kể hay cứ ngồi cạnh nhau lên sớm, gọt điệp khúc để có chỗ thở. |
+| 9 | NPT-0006 | Đi Thêm Một Đoạn | Viết lại · Hiện chỉ có bốn câu hook. Viết verse từ khoảnh khắc cả hai đã đến chỗ phải chào nhau. |
+| 10 | NPT-0015 | Cà Phê Đắng, Em Ngọt | Chờ duyệt thay · Tựa dễ đoán, cảnh cà phê khó phát triển sau điệp khúc. Đề xuất Hôm Nay Anh Hỏi Tên Em, bossa nova. |
+| 11 | NPT-0009 | Em Không Cần Một Người Hoàn Hảo | Viết lại · Lấy cảnh cô tắt bếp để nghe anh nói mất việc làm trọng tâm điệp khúc. |
+| 12 | NPT-0020 | Thành Phố Thức Cùng Tôi | Viết lại · Nâng Tôi về, phố đi làm thành điểm rơi để tách khỏi câu chuyện trực đài ở Đêm Nay Còn Ai Thức?. |
+| 13 | NPT-0018 | Một Căn Phòng Có Nắng | Viết lại · Chọn một quyết định thật sự thuộc về cô khi sống riêng. Bớt liệt kê đồ đạc. |
+| 14 | NPT-0023 | Hẹn Nhau Ở Tuổi Sáu Mươi | Viết lại · Chọn một người kể xuyên suốt. Giữ tấm bản đồ và lời bà bảo con cháu mình đi hẹn hò. |
+| 15 | NPT-0021 | Tết Này Con Về Sớm | Gọt lời · Giữ chi tiết hai mẹ con cùng nắm quai giỏ và lời hẹn năm sau về sớm thêm một bữa. |
+| 16 | NPT-0022 | Tết Ở Phòng Trọ | Gọt lời · Nhấn Thêm đôi đũa nữa. Giữ cảnh xoay máy cho mẹ thấy cả bàn. |
+| 17 | NPT-0024 | Mùa Xuân Từ Bên Kia Cửa | Gọt lời · Rút điệp khúc, giữ cử chỉ gắp thức ăn và câu Mẹ ơi, con ăn Tết rồi. |
+| 18 | NPT-0016 | Chậm Một Nhịp | Viết lại · Đưa chuyện học lại từ đầu lên sớm. Giữ câu kết Lần này tôi dẫn. |
+| 19 | NPT-0017 | Đừng Đợi Anh Quên | Viết lại · Khắc họa việc còn nhớ mà đã thôi chờ để tách khỏi Em Đã Thôi Kể Về Anh. |
+| 20 | NPT-0028 | Vườn Trên Sân Thượng | Viết lại · Đưa chuyện người từng tưới rau được hàng xóm chăm lúc ốm vào điệp khúc cuối. |
+| 21 | NPT-0025 | Đêm Nay Đừng Nói Chia Tay | Viết lại · Lấy nỗi sợ im lặng khi còn ở bên nhau làm hook. Cho Đêm nay mình nghe nhau rơi ở cuối. |
+| 22 | NPT-0027 | Một Mình Nhưng Không Cô Đơn | Chờ duyệt thay · Cảnh đi chơi một mình lặp ý tựa. Đề xuất Mẹ Đi Chơi Với Bạn, indie soul. |
+| 23 | NPT-0029 | Mượn Một Ngày Của Mai Sau | Viết lại · Đặt rõ điểm nhìn ở tuổi sáu mươi ngay đầu. Lấy chuyện nhớ căn bếp cũ sau khi đã qua nhiều căn rộng làm điểm rơi. |
+| 24 | NPT-0030 | Đau Đến Bao Giờ? | Chờ duyệt thay · Căn phòng tối và tiếng gọi người cũ đã xuất hiện ở các bài khác. Đề xuất Cứ Để Em Giận Thêm, piano soul. |
+| 25 | NPT-0031 | Cứ Sai Đi | Viết lại · Giữ tình huống người thợ may nhận đơn đầu. Dùng đường chỉ phải tháo ra để bớt giọng khẩu hiệu. |
+| 26 | NPT-0032 | Nếu Anh Gọi Lại | Viết lại · Làm rõ lần gọi lại và thay điệp khúc cuối để thể hiện cô đã chọn ngủ yên. |
 
 ## 5. Chiến lược nội dung: ba trụ cột
 
