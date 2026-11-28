@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-28T18:09:27.532Z",
+  "capNhat": "2026-11-28T18:25:00.000Z",
   "nextId": 33,
   "bai": [
     {
@@ -832,8 +832,8 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T18:05:00.000Z",
-      "trangThai": 4,
+      "ngayCapNhat": "2026-11-28T18:25:00.000Z",
+      "trangThai": 5,
       "lichSu": [
         {
           "tu": null,
@@ -864,6 +864,12 @@
           "den": 4,
           "luc": "2026-11-28T18:05:00.000Z",
           "ghiChu": "Tèo dựng bản xem trước phiên bản 1 theo issue #1 (thủ công, vì quy trình tự động chưa có quyền Drive): khóa mốc 36/36 câu theo bản thu, thêm cảnh 08B cho nhạc dạo giữa bài, cảnh 08 vào «Về đến nhà em mới khóc» 84,4 s. Drive NPT-0010/video/preview-v1.mp4 (216,7 s). Chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 4,
+          "den": 5,
+          "luc": "2026-11-28T18:25:00.000Z",
+          "ghiChu": "Ông chủ duyệt bản xem trước v1 (\"Chốt\"), yêu cầu phát hành 9:00 sáng 29/11/2026. Tèo chép thành video/final.mp4, làm thumbnail từ canh-02 (anh/thumbnail.png), soạn tiêu đề, mô tả, 13 thẻ. Danh sách phát: Tình Yêu – Nhạc Phòng Trà."
         }
       ],
       "loiVersions": [
@@ -932,11 +938,11 @@
         "giaiDieu": null,
         "banSac": null
       },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
+      "thumbnail": "Nhac_Phong_Tra/NPT-0010/anh/thumbnail.png",
+      "tieude": "Mưa Qua Ô Cửa Sổ | Piano Pop Ballad – Nhạc Phòng Trà",
+      "mota": "Chiều ấy, qua ô cửa sổ quán quen, cô thấy anh bên kia đường, đang nghiêng ô chậm chân chờ một người khác. Ngày trước anh cũng từng gọi cô đi chậm lại rồi kéo cô vào dưới ô như thế. Cô một mình đi qua con phố cũ, về đến nhà mới khóc. Bao lần anh về muộn, cô cứ nghĩ anh bận. Chiều ấy cô mới hiểu: anh vẫn có thời gian.\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#MuaQuaOCuaSo #NhacPhongTra #PianoBallad #NhacViet",
       "shorts": "",
-      "tag": "",
+      "tag": "Mưa Qua Ô Cửa Sổ, Mua Qua O Cua So, Nhạc Phòng Trà, nhạc phòng trà cà phê chill, piano pop ballad, piano ballad Việt, nhạc Việt, nhạc tâm trạng, nhạc mưa, chia tay, người cũ, nhạc nữ, nhạc buồn nhẹ nhàng",
       "linkYoutube": "",
       "ngayPhatHanh": "",
       "ghiChu": "Bài số 08 · Piano pop ballad, nữ solo. Qua ô cửa, cô gái thấy người yêu nghiêng ô che người khác. Về tới nhà cô mới khóc. Lời V3 · Style V3.",
