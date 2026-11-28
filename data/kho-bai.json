@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-28T17:57:35.599Z",
+  "capNhat": "2026-11-28T18:02:28.120Z",
   "nextId": 33,
   "bai": [
     {
@@ -1402,11 +1402,11 @@
     {
       "id": "NPT-0011",
       "loai": "bai",
-      "ten": "Đêm Noel Anh Ở Đâu?",
+      "ten": "Noel Này Anh Bên Ai?",
       "series": "mua",
       "tuan": 5,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T18:02:28.120Z",
       "trangThai": 1,
       "lichSu": [
         {
