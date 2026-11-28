@@ -1,6 +1,6 @@
 # Chiến dịch xây kênh Nhạc Phòng Trà – Phòng trà đa sắc
 
-Tí rà lại lịch và lời ngày 29/11/2026 · Kênh: [youtube.com/@nhac-phongtra](https://www.youtube.com/@nhac-phongtra) · Giai đoạn sản xuất mới: 23/11/2026 – 07/03/2027 (15 tuần)
+Tí cập nhật lời biên tập và lịch phát dự kiến ngày 29/11/2026 · Kênh: [youtube.com/@nhac-phongtra](https://www.youtube.com/@nhac-phongtra) · Giai đoạn sản xuất mới: 23/11/2026 – 07/03/2027 (15 tuần)
 
 ## 1. Tình hình và mốc quan trọng
 
@@ -53,33 +53,33 @@ Kênh bắt đầu từ tháng 11/2026. Đến 19/11/2026 kênh có 4 người �
 
 ## 4. Lịch sản xuất 15 tuần
 
-Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong giai đoạn 23/11/2026–07/03/2027. Các ngày bên dưới là ngày bắt đầu tuần sản xuất. Thứ tự trong tuần đọc từ trái sang phải. MV chỉ xuất bản sau khi nghe và duyệt bản cuối.
+Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong giai đoạn 23/11/2026–07/03/2027. Cột Bắt đầu là ngày bắt đầu tuần sản xuất. Ngày bên cạnh bài chưa phát hành là mốc đăng dự kiến, tính theo giờ Việt Nam. MV chỉ xuất bản sau khi nghe và duyệt bản cuối, có thể dời nếu bản dựng chưa đạt.
 
-**Ưu tiên:** Mưa Qua Ô Cửa Sổ đã có MP3 lời V3 và 13 ảnh. Sau bài này, gọt Em Có Biết Đâu và Đừng Hẹn Em Kiếp Sau. Đưa nhóm bài Tết vào tuần 10–11. Ông chủ chốt giữ bốn suất này trong lịch và đổi tên bài Noel thành Noel Này Anh Bên Ai?.
+**Ưu tiên:** Mưa Qua Ô Cửa Sổ đã có MP3 lời V3 và 13 ảnh. Hai bài kế tiếp là Em Có Biết Đâu và Đừng Hẹn Em Kiếp Sau, đã có lời biên tập chờ duyệt. Đưa nhóm bài Tết vào tuần 10–11. Ông chủ chốt giữ bốn suất này trong lịch và đổi tên bài Noel thành Noel Này Anh Bên Ai?.
 
 | Tuần sản xuất | Bắt đầu | Bài 1 | Bài 2 |
 |---|---|---|---|
 | 1 | 23/11/2026 | Lúc Nào Anh Cũng Bận (NPT-0003) · Đã phát hành 23/11/2026 | Em Đã Thôi Kể Về Anh (NPT-0004) · Đã phát hành 23/11/2026 |
-| 2 | 30/11/2026 | Em Thuộc Về Biển (NPT-0008) · Đã phát hành 26/11/2026 | Mưa Qua Ô Cửa Sổ (NPT-0010) · MP3 V3, chờ preview |
-| 3 | 07/12/2026 | Tháng Mười Hai Có Hẹn (NPT-0005) · Đã phát hành 28/11/2026 | Em Có Biết Đâu (NPT-0007) · Gọt lời |
-| 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Gọt lời | Đàn Ông Cũng Biết Khóc (NPT-0019) · Gọt lời |
-| 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Gọt lời | Noel Này Anh Bên Ai? (NPT-0011) · Sửa lời |
-| 6 | 28/12/2026 | Còn Kịp Yêu Nhau (NPT-0013) · Viết lại | Cho Tôi Buồn Một Lát (NPT-0014) · Viết lại |
-| 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Viết lại | Cà Phê Đắng, Em Ngọt (NPT-0015) · Sửa lời |
-| 8 | 11/01/2027 | Em Không Cần Một Người Hoàn Hảo (NPT-0009) · Viết lại | Thành Phố Thức Cùng Tôi (NPT-0020) · Viết lại |
-| 9 | 18/01/2027 | Một Căn Phòng Có Nắng (NPT-0018) · Viết lại | Hẹn Nhau Ở Tuổi Sáu Mươi (NPT-0023) · Viết lại |
-| 10 | 25/01/2027 | Tết Này Con Về Sớm (NPT-0021) · Gọt lời | Tết Ở Phòng Trọ (NPT-0022) · Gọt lời |
-| 11 | 01/02/2027 | Mùa Xuân Từ Bên Kia Cửa (NPT-0024) · Gọt lời | Chậm Một Nhịp (NPT-0016) · Viết lại |
-| 12 | 08/02/2027 | Đừng Đợi Anh Quên (NPT-0017) · Viết lại | Vườn Trên Sân Thượng (NPT-0028) · Viết lại |
-| 13 | 15/02/2027 | Đêm Nay Đừng Nói Chia Tay (NPT-0025) · Viết lại | Một Mình Nhưng Không Cô Đơn (NPT-0027) · Sửa lời |
-| 14 | 22/02/2027 | Mượn Một Ngày Của Mai Sau (NPT-0029) · Viết lại | Đau Đến Bao Giờ? (NPT-0030) · Sửa lời |
-| 15 | 01/03/2027 | Cứ Sai Đi (NPT-0031) · Viết lại | Nếu Anh Gọi Lại (NPT-0032) · Viết lại |
+| 2 | 30/11/2026 | Em Thuộc Về Biển (NPT-0008) · Đã phát hành 26/11/2026 | Mưa Qua Ô Cửa Sổ (NPT-0010) · MP3 V3 · chờ duyệt preview · dự kiến 04/12/2026 |
+| 3 | 07/12/2026 | Tháng Mười Hai Có Hẹn (NPT-0005) · Đã phát hành 28/11/2026 | Em Có Biết Đâu (NPT-0007) · Lời V3 · chờ duyệt · dự kiến 11/12/2026 |
+| 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Lời V3 · chờ duyệt · dự kiến 18/12/2026 | Đàn Ông Cũng Biết Khóc (NPT-0019) · Lời V3 · chờ duyệt · dự kiến 20/12/2026 |
+| 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Lời V3 · chờ duyệt · dự kiến 22/12/2026 | Noel Này Anh Bên Ai? (NPT-0011) · Lời V3 · chờ duyệt · dự kiến 24/12/2026 |
+| 6 | 28/12/2026 | Còn Kịp Yêu Nhau (NPT-0013) · Lời V3 · chờ duyệt · dự kiến 31/12/2026 | Cho Tôi Buồn Một Lát (NPT-0014) · Lời V3 · chờ duyệt · dự kiến 03/01/2027 |
+| 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Lời V4 · chờ duyệt · dự kiến 08/01/2027 | Cà Phê Đắng, Em Ngọt (NPT-0015) · Lời V3 · chờ duyệt · dự kiến 10/01/2027 |
+| 8 | 11/01/2027 | Em Không Cần Một Người Hoàn Hảo (NPT-0009) · Lời V2 · chờ duyệt · dự kiến 15/01/2027 | Thành Phố Thức Cùng Tôi (NPT-0020) · Lời V3 · chờ duyệt · dự kiến 17/01/2027 |
+| 9 | 18/01/2027 | Một Căn Phòng Có Nắng (NPT-0018) · Lời V2 · chờ duyệt · dự kiến 22/01/2027 | Hẹn Nhau Ở Tuổi Sáu Mươi (NPT-0023) · Lời V3 · chờ duyệt · dự kiến 24/01/2027 |
+| 10 | 25/01/2027 | Tết Này Con Về Sớm (NPT-0021) · Lời V3 · chờ duyệt · dự kiến 29/01/2027 | Tết Ở Phòng Trọ (NPT-0022) · Lời V3 · chờ duyệt · dự kiến 31/01/2027 |
+| 11 | 01/02/2027 | Mùa Xuân Từ Bên Kia Cửa (NPT-0024) · Lời V3 · chờ duyệt · dự kiến 05/02/2027 | Chậm Một Nhịp (NPT-0016) · Lời V2 · chờ duyệt · dự kiến 07/02/2027 |
+| 12 | 08/02/2027 | Đừng Đợi Anh Quên (NPT-0017) · Lời V3 · chờ duyệt · dự kiến 12/02/2027 | Vườn Trên Sân Thượng (NPT-0028) · Lời V3 · chờ duyệt · dự kiến 14/02/2027 |
+| 13 | 15/02/2027 | Đêm Nay Đừng Nói Chia Tay (NPT-0025) · Lời V2 · chờ duyệt · dự kiến 19/02/2027 | Một Mình Nhưng Không Cô Đơn (NPT-0027) · Lời V2 · chờ duyệt · dự kiến 21/02/2027 |
+| 14 | 22/02/2027 | Mượn Một Ngày Của Mai Sau (NPT-0029) · Lời V2 · chờ duyệt · dự kiến 26/02/2027 | Đau Đến Bao Giờ? (NPT-0030) · Lời V2 · chờ duyệt · dự kiến 28/02/2027 |
+| 15 | 01/03/2027 | Cứ Sai Đi (NPT-0031) · Lời V3 · chờ duyệt · dự kiến 05/03/2027 | Nếu Anh Gọi Lại (NPT-0032) · Lời V2 · chờ duyệt · dự kiến 07/03/2027 |
 
 ### Rà soát lời của 26 bài chưa phát hành
 
-Rà theo bản lời đang chọn trong kho. Kết quả gồm **8 bài giữ hướng hoặc gọt lời, 14 bài cần viết lại và 4 bài Ông chủ chốt giữ để chỉnh lời**. Nhận xét về lời là căn cứ biên tập. Chất lượng giai điệu và điểm rơi cần kiểm tra trên bản thu.
+Đã đọc lại 26 bài chưa phát hành và lưu 25 bản lời biên tập để duyệt. Mưa Qua Ô Cửa Sổ giữ lời V3 theo MP3 đã chọn. Bảng dưới ghi nhận hướng biên tập đã áp dụng; nhịp hát và điểm rơi sẽ được kiểm tra trên bản thu.
 
-| Thứ tự còn lại | Mã bài | Bài | Hướng xử lý |
+| Thứ tự còn lại | Mã bài | Bài | Hướng biên tập |
 |---:|---|---|---|
 | 1 | NPT-0010 | Mưa Qua Ô Cửa Sổ | Giữ lời V3 · Đã có MP3 và 13 ảnh. Ưu tiên xuất bản khi duyệt xong preview. |
 | 2 | NPT-0007 | Em Có Biết Đâu | Gọt lời · Đưa nghịch lý anh sửa tin nhắn cho em gửi người khác lên đầu điệp khúc. |
