@@ -1,0 +1,141 @@
+{
+  "maBai": "NPT-0010",
+  "ten": "Mưa Qua Ô Cửa Sổ",
+  "mp3": "Nhac_Phong_Tra/NPT-0010/nhac/nhac-chinh.mp3",
+  "thoiLuongMp3": 216.72,
+  "mp3Md5": "f025849d2ce3410c3c203286e16b1c3f",
+  "sunoId": "c853cc01-2143-49a9-8c09-fb10daaf4e88",
+  "ghiChu": "Mốc dựng nháp đã khớp tổng thời lượng MP3. Điểm vào theo lời đang là ước lượng và cần đối chiếu bản thu.",
+  "canh": [
+    {
+      "so": 1,
+      "batDau": 0,
+      "ketThuc": 11.82,
+      "doanLoi": "Nhạc dạo",
+      "anh": "canh-01.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 2,
+      "batDau": 11.82,
+      "ketThuc": 24.63,
+      "doanLoi": "Chiều ấy bên ô cửa sổ",
+      "anh": "canh-02.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 3,
+      "batDau": 24.63,
+      "ketThuc": 38.42,
+      "doanLoi": "Anh nghiêng ô, chậm chân chờ",
+      "anh": "canh-03.png",
+      "hieuUng": "slow pan right",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 4,
+      "batDau": 38.42,
+      "ketThuc": 55.17,
+      "doanLoi": "Ngày mình đi chung dưới mưa",
+      "anh": "canh-04.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 5,
+      "batDau": 55.17,
+      "ketThuc": 71.91,
+      "doanLoi": "Mưa qua ô cửa sổ",
+      "anh": "canh-05.png",
+      "hieuUng": "slow zoom out",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 6,
+      "batDau": 71.91,
+      "ketThuc": 87.67,
+      "doanLoi": "Đi qua trong tay người khác",
+      "anh": "canh-06.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 7,
+      "batDau": 87.67,
+      "ketThuc": 103.43,
+      "doanLoi": "Em qua con phố cũ",
+      "anh": "canh-07.png",
+      "hieuUng": "slow zoom out",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 8,
+      "batDau": 103.43,
+      "ketThuc": 119.2,
+      "doanLoi": "Về đến nhà em mới khóc",
+      "anh": "canh-08.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 9,
+      "batDau": 119.2,
+      "ketThuc": 140.87,
+      "doanLoi": "Mấy hôm trời trong đến lạ",
+      "anh": "canh-09.png",
+      "hieuUng": "slow pan right",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 10,
+      "batDau": 140.87,
+      "ketThuc": 159.58,
+      "doanLoi": "Bao lần anh về muộn",
+      "anh": "canh-10.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 11,
+      "batDau": 159.58,
+      "ketThuc": 178.3,
+      "doanLoi": "Mưa qua ô cửa sổ",
+      "anh": "canh-11.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 12,
+      "batDau": 178.3,
+      "ketThuc": 200.96,
+      "doanLoi": "Em qua con phố cũ",
+      "anh": "canh-12.png",
+      "hieuUng": "slow zoom out",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 13,
+      "batDau": 200.96,
+      "ketThuc": 216.72,
+      "doanLoi": "Ngoài kia trời đã tạnh",
+      "anh": "canh-13.png",
+      "hieuUng": "slow zoom out",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    }
+  ]
+}
