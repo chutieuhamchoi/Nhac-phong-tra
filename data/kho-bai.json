@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-28T18:05:00.000Z",
+  "capNhat": "2026-11-28T17:57:35.599Z",
   "nextId": 33,
   "bai": [
     {
@@ -826,71 +826,106 @@
       ]
     },
     {
-      "id": "NPT-0006",
+      "id": "NPT-0010",
       "loai": "bai",
-      "ten": "Đi Thêm Một Đoạn",
+      "ten": "Mưa Qua Ô Cửa Sổ",
       "series": "tinh-yeu",
-      "tuan": 4,
+      "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-25T16:58:09.304Z",
-      "trangThai": 1,
+      "ngayCapNhat": "2026-11-28T18:05:00.000Z",
+      "trangThai": 4,
       "lichSu": [
         {
           "tu": null,
           "den": 1,
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 04. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 08. Chờ Ông chủ duyệt. Bản có lời để thử; lịch gốc chọn smooth jazz không lời."
         },
         {
           "tu": 1,
-          "den": 1,
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+          "den": 2,
+          "luc": "2026-11-28T14:59:29.588Z",
+          "ghiChu": "Ông chủ chốt lời. Tí lưu lời đã duyệt và bộ Style, thông số Suno đề xuất."
         },
         {
-          "tu": 1,
-          "den": 1,
-          "luc": "2026-11-25T16:58:09.304Z",
-          "ghiChu": "Thay Bạn Cũ Ơi bằng Đi Thêm Một Đoạn ở tuần 2 theo yêu cầu Ông chủ."
+          "tu": 2,
+          "den": 2,
+          "luc": "2026-11-28T17:07:52.385Z",
+          "ghiChu": "Tí cập nhật lời V3 và Style V3 theo điều chỉnh của Ông chủ."
+        },
+        {
+          "tu": 2,
+          "den": 4,
+          "luc": "2026-11-28T17:40:25.147Z",
+          "ghiChu": "Ông chủ gửi MP3 để làm tiếp. Tí lưu nhạc chính và chuyển đánh giá."
+        },
+        {
+          "tu": 4,
+          "den": 4,
+          "luc": "2026-11-28T18:05:00.000Z",
+          "ghiChu": "Tèo dựng bản xem trước phiên bản 1 theo issue #1 (thủ công, vì quy trình tự động chưa có quyền Drive): khóa mốc 36/36 câu theo bản thu, thêm cảnh 08B cho nhạc dạo giữa bài, cảnh 08 vào «Về đến nhà em mới khóc» 84,4 s. Drive NPT-0010/video/preview-v1.mp4 (216,7 s). Chờ Ông chủ duyệt."
         }
       ],
       "loiVersions": [
         {
           "v": 1,
-          "loi": "[Verse 1]\nSố cậu còn trong máy\nTên lưu từ lớp mười\nTớ tập câu lâu quá\nBấm gọi lại quên rồi\nMẹ tớ vừa thay kính\nCầu cũ họ sơn xanh\nTớ có bao chuyện nhỏ\nChưa kể cậu nghe lần nào\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Verse 2]\nCậu gọi tớ là Tép\nTớ cười vang cả phòng\nBiệt danh từ hồi bé\nLâu lắm chẳng ai dùng\nCon cậu đang tập nói\nMà nghe tớ gọi sai\nNó nhắc tên ba nó\nY như cậu hồi hai mươi\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Outro]\nBạn cũ ơi, mai gọi nhé\nLần này tới lượt tớ kể đầu",
+          "loi": "[Verse 1]\nMưa đậu bên ô kính\nQuán còn đúng hai người\nCô mang ra tách nóng\nTôi ngồi nghe phố trôi\n[Chorus]\nMưa qua ô cửa sổ\nRơi đều trên mái hiên\nTôi để ngày chậm lại\nNghe lòng mình ngồi yên\n[Verse 2]\nAi gấp ô ngoài cửa\nMang theo mùi đường ướt\nMột vệt trời trong veo\nNằm trên bàn vừa lau\n[Outro]\nMưa qua ô cửa sổ\nPhố sáng lên từ từ",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 04. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 08. Chờ Ông chủ duyệt. Bản có lời để thử; lịch gốc chọn smooth jazz không lời."
         },
         {
           "v": 2,
-          "loi": "[Verse 1]\nSố cậu còn trong máy\nTên lưu từ lớp mười\nTớ tập câu lâu quá\nBấm gọi lại quên rồi\nMẹ tớ vừa thay kính\nCầu cũ họ sơn xanh\nTớ có bao chuyện nhỏ\nChưa kể cậu nghe lần nào\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Verse 2]\nCậu gọi tớ là Tép\nTớ cười vang cả phòng\nBiệt danh từ hồi bé\nLâu lắm chẳng ai dùng\nCon cậu đang tập nói\nCứ chen vào: «Chào cô!»\nCậu bảo lớn thêm chút\nCho nó sang nhà tớ\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Outro]\nBạn cũ ơi, mai gọi nhé\nLần này tới lượt tớ kể đầu",
+          "loi": "[Verse 1]\nEm thấy anh bên người ấy\nDưới tán ô mình từng che\nAnh nghiêng ô về phía ấy\nNhư ngày còn sợ em ướt vai\n\n[Pre-Chorus]\nTối đó anh vẫn nhắn em\n“Ngủ đi, mai anh gọi”\nEm nhìn hai chữ “thương em”\nĐến sáng vẫn chưa trả lời\n\n[Chorus]\nMưa qua ô cửa sổ\nEm ước mình chưa nhìn thấy\nAnh che mưa cho người ấy\nRồi về vẫn nói thương em\n\nEm đã tin anh đến thế\nĐến giờ vẫn muốn anh về\nChỉ cần anh ôm em một lát\nChắc em lại tin anh thôi\n\n[Verse 2]\nBạn hỏi sao mình chia tay\nEm bảo hai đứa hết thương\nNói xong em quay mặt đi\nSợ bạn hỏi em còn thương không\n\n[Bridge]\nNhững lần em buồn đến khóc\nNgười em gọi trước là anh\nĐêm nay em cũng muốn gọi\nMà người làm em khóc… là anh\n\n[Final Chorus]\nMưa qua ô cửa sổ\nEm ước mình chưa nhìn thấy\nAnh che mưa cho người ấy\nRồi về vẫn nói thương em\n\nEm đã tin anh đến thế\nĐến giờ vẫn muốn anh về\nChỉ cần anh ôm em một lát\nChắc em lại tin anh thôi\n\n[Outro]\nMưa qua ô cửa sổ\nĐêm nay em tắt đèn rồi\nĐiện thoại em còn để tiếng\nLỡ đâu anh gọi thật thì sao",
           "nguon": "chatgpt",
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+          "luc": "2026-11-28T14:59:29.588Z",
+          "ghiChu": "Tí lưu lời Ông chủ đã chốt, dùng Bridge mới."
         },
         {
           "v": 3,
-          "loi": "[Chorus]\nHay mình đi thêm một đoạn\nAnh còn muốn nghe em cười\nTối nay anh về muộn một chút\nHình như em cũng muốn thế thôi",
+          "loi": "[Verse 1]\nChiều ấy bên ô cửa sổ\nEm thấy anh qua bên đường\nNgười đi cùng anh bước vội\nAnh nghiêng ô, chậm chân chờ\n\nNgày mình đi chung dưới mưa\nEm cũng hay bước trước anh\nAnh gọi em đi chậm lại\nRồi kéo em vào dưới ô\n\n[Chorus]\nMưa qua ô cửa sổ\nGiá như em chỉ thấy mưa\nEm thấy ngày xưa của mình\nĐi qua trong tay người khác\n\nEm qua con phố cũ\nMột mình dưới cơn mưa\nVề đến nhà em mới khóc\nEm mất anh thật rồi\n\n[Verse 2]\nMấy hôm trời trong đến lạ\nEm đi qua phố như thường\nTới chỗ mình hay sang đường\nEm chậm chân thêm một nhịp\n\n[Bridge]\nBao lần anh về muộn\nEm cứ nghĩ anh bận\nChiều ấy em mới hiểu\nAnh vẫn có thời gian\n\n[Final Chorus]\nMưa qua ô cửa sổ\nGiá như em chỉ thấy mưa\nEm thấy ngày xưa của mình\nĐi qua trong tay người khác\n\nEm qua con phố cũ\nMột mình dưới cơn mưa\nVề đến nhà em mới khóc\nEm mất anh thật rồi\n\n[Outro]\nNgoài kia trời đã tạnh\nChiều ấy còn mưa trong em",
           "nguon": "chatgpt",
-          "luc": "2026-11-25T16:58:09.304Z",
-          "ghiChu": "Hook nháp cho Đi Thêm Một Đoạn."
+          "luc": "2026-11-28T17:07:52.385Z",
+          "ghiChu": "Tí cập nhật toàn bài theo lượt sửa cuối của Ông chủ."
         }
       ],
       "loiChon": 3,
       "styleVersions": [
         {
           "v": 1,
-          "style": "Vietnamese acoustic soul, 78 BPM. Warm male lead with conversational phrasing, fingerpicked guitar, mellow Wurlitzer, upright bass and light brushes. Let the title sound like a genuine greeting. Add soft friend-like backing responses on the reprise. Leave a small breath before the final line.",
+          "style": "Vietnamese smooth jazz vocal alternate, 72 BPM. Felt piano, nylon guitar, upright bass and brushes. Soft close female alto for the labeled lyric, with a sparse melody and long spaces between lines. Develop a three-stage arc: light rain, fuller texture, brighter harmony. Give piano an extended middle passage and a short clear-sky outro.",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí soạn Style nháp V1."
+          "ghiChu": "Tí soạn Style nháp V1. Bản có lời để thử; lịch gốc chọn smooth jazz không lời."
+        },
+        {
+          "v": 2,
+          "style": "Vietnamese piano pop ballad with subtle jazz harmony, 68 BPM, 4/4. Solo female mezzo, close-miked, clear Vietnamese diction. Start with sparse felt piano and a low, conversational verse. Let the pre-chorus tighten over a rising piano figure. Give 'Mua qua o cua so' a distinct melodic lift, then hold the last vowel of 'anh thoi'. Bring in restrained brushed drums and soft bass at the chorus. Strip back to voice and piano for the bridge, with a brief rest before the final 'la anh'. Let the final chorus swell with cello and fuller piano, then end with a near-whisper and a short piano tail. Keep every lyric section in order, around 3:40.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T14:59:29.588Z",
+          "ghiChu": "Tí đề xuất piano pop ballad giọng nữ với hòa âm jazz nhẹ."
+        },
+        {
+          "v": 3,
+          "style": "Vietnamese piano pop ballad with subtle jazz harmony, 68 BPM, 4/4. Solo female mezzo, intimate close vocal, natural Vietnamese tones and clear diction. Open with sparse felt piano and a conversational low verse, then lift straight into the chorus. Warm piano voicings, soft bass and brushed drums. Pull percussion and bass away at “Về đến nhà em mới khóc”. Leave a brief breath before “Em mất anh thật rồi”, then sustain “rồi” over spare piano. Keep verse two and bridge restrained. Let the final chorus open with soft cello, then pull back to voice and piano at the final admission. End the outro quietly with a short piano tail. Follow all labeled lyric sections in order, around 3:40.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-28T17:07:52.385Z",
+          "ghiChu": "Vào thẳng điệp khúc, rút phần đệm trước câu Em mất anh thật rồi."
         }
       ],
-      "styleChon": null,
-      "promptSuno": "",
-      "nhacVersions": [],
-      "nhacChon": null,
+      "styleChon": 3,
+      "promptSuno": "Vietnamese piano pop ballad with subtle jazz harmony, 68 BPM, 4/4. Solo female mezzo, intimate close vocal, natural Vietnamese tones and clear diction. Open with sparse felt piano and a conversational low verse, then lift straight into the chorus. Warm piano voicings, soft bass and brushed drums. Pull percussion and bass away at “Về đến nhà em mới khóc”. Leave a brief breath before “Em mất anh thật rồi”, then sustain “rồi” over spare piano. Keep verse two and bridge restrained. Let the final chorus open with soft cello, then pull back to voice and piano at the final admission. End the outro quietly with a short piano tail. Follow all labeled lyric sections in order, around 3:40.",
+      "nhacVersions": [
+        {
+          "v": 1,
+          "link": "https://suno.com/song/c853cc01-2143-49a9-8c09-fb10daaf4e88",
+          "ghiChu": "MP3 Ông chủ gửi, 216,72 giây, MD5 f025849d2ce3410c3c203286e16b1c3f. Metadata khớp lời V3. Style và cấu hình thực tế chưa xác nhận. Drive: https://drive.google.com/file/d/19Dm8N5FlfmMl2vwT-iAu7veuM1XceD9b/view?usp=drivesdk",
+          "luc": "2026-11-28T17:40:25.147Z",
+          "loiV": 3,
+          "styleV": null
+        }
+      ],
+      "nhacChon": 1,
       "diem": {
         "cauChuyen": null,
         "diemCham": null,
@@ -904,8 +939,18 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 04 · Acoustic pop nhịp vừa, nam solo. Buổi hẹn đầu, tới đầu ngõ nhà cô, cả hai vẫn muốn đi thêm một đoạn. Mới có hook nháp.",
-      "promptChatGPT": ""
+      "ghiChu": "Bài số 08 · Piano pop ballad, nữ solo. Qua ô cửa, cô gái thấy người yêu nghiêng ô che người khác. Về tới nhà cô mới khóc. Lời V3 · Style V3.",
+      "promptChatGPT": "",
+      "caiDatSuno": {
+        "model": "v6",
+        "giong": "nu",
+        "thoiLuong": "auto",
+        "maxMode": false,
+        "weirdness": 35,
+        "styleInfluence": 80,
+        "variety": "Normal",
+        "personalize": false
+      }
     },
     {
       "id": "NPT-0007",
@@ -1156,43 +1201,48 @@
       ]
     },
     {
-      "id": "NPT-0009",
+      "id": "NPT-0026",
       "loai": "bai",
-      "ten": "Em Không Cần Một Người Hoàn Hảo",
+      "ten": "Đừng Hẹn Em Kiếp Sau",
       "series": "tinh-yeu",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
       "trangThai": 1,
       "lichSu": [
         {
           "tu": null,
           "den": 1,
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 07. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 24. Chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
         }
       ],
       "loiVersions": [
         {
           "v": 1,
-          "loi": "[Verse 1]\nAnh thay bóng đèn hỏng\nRồi đặt ghế về chỗ\nHỏi hôm nay em mệt\nCòn mình thì bảo không\nEm nghe vòi nước chảy\nLâu hơn mọi tối thường\nBiết anh còn trong bếp\nĐợi mắt mình hết đỏ\n[Chorus]\nEm không cần một người hoàn hảo\nChỉ cần anh nói hôm nay anh buồn\nPhần nào nặng quá, anh đưa em giữ\nHai đứa mình ngồi tính tiếp ngày mai\nEm không cần anh trả lời cho hết\nCứ nói một điều anh giấu lâu nay\nNếu câu đầu khó, em ngồi đây đợi\nĐến lúc anh nói, em vẫn còn đây\n[Verse 2]\nAnh vừa ngồi xuống ghế\nĐã nói mình mất việc\nEm với tay tắt bếp\nĐể nghe hết câu sau\nCơm tối nguội một chút\nMình hâm lại cũng nhanh\nMai em đi chợ sớm\nAnh muốn ăn gì nào?\n[Chorus]\nEm không cần một người hoàn hảo\nChỉ cần anh nói hôm nay anh buồn\nPhần nào nặng quá, anh đưa em giữ\nHai đứa mình ngồi tính tiếp ngày mai\nEm không cần anh trả lời cho hết\nCứ nói một điều anh giấu lâu nay\nNếu câu đầu khó, em ngồi đây đợi\nĐến lúc anh nói, em vẫn còn đây\n[Outro]\nHai đứa mình ngồi tính tiếp ngày mai",
+          "loi": "[Verse 1]\nAnh nói nếu đời khác\nMình sẽ gặp sớm hơn\nSẽ đưa em đi biển\nVào hôm không có giông\nEm nghe anh nói hết\nRồi mở cuốn lịch bàn\nCuối tuần này em rảnh\nAnh xem được tối nào?\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Verse 2]\nAnh bảo để anh tính\nRồi nhìn em rất lâu\nEm tự khoanh thứ Bảy\nViết tên mình vào ô\nEm vẫn đi ăn tối\nVẫn gọi món em mê\nAnh tới thì em đợi\nTới giờ em tự về\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Final Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nNếu hôm đó anh còn chưa biết\nEm có lịch của em rồi",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 07. Chờ Ông chủ duyệt."
-        }
-      ],
-      "loiChon": 1,
-      "styleVersions": [
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 24. Chờ Ông chủ duyệt."
+        },
         {
-          "v": 1,
-          "style": "Vietnamese indie pop, 92 BPM. Female lead in gentle conversational phrases. Start with clean electric guitar and soft piano; add bass and understated drums across the chorus. Give the longer chorus lines space to resolve naturally. Drop to guitar for the kitchen-table verse, then return with a single harmony voice.",
+          "v": 2,
+          "loi": "[Verse 1]\nAnh nói nếu đời khác\nMình sẽ gặp sớm hơn\nSẽ đưa em đi biển\nVào hôm không có giông\nEm nghe anh nói hết\nRồi mở cuốn lịch bàn\nCuối tuần này em rảnh\nAnh xem được tối nào?\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Verse 2]\nAnh bảo để anh tính\nRồi nhìn em rất lâu\nEm tự khoanh thứ Bảy\nViết tên mình vào ô\nEm vẫn đi ăn tối\nVẫn gọi món em mê\nAnh đến, mình ăn chung\nEm đến giờ thì gọi món\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Final Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nNếu hôm đó anh còn chưa biết\nEm có lịch của em rồi",
           "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí soạn Style nháp V1."
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
         }
       ],
-      "styleChon": 1,
-      "promptSuno": "Vietnamese indie pop, 92 BPM. Female lead in gentle conversational phrases. Start with clean electric guitar and soft piano; add bass and understated drums across the chorus. Give the longer chorus lines space to resolve naturally. Drop to guitar for the kitchen-table verse, then return with a single harmony voice.",
+      "loiChon": 2,
+      "styleVersions": [],
+      "styleChon": null,
+      "promptSuno": "",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1208,151 +1258,24 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 07 · Indie pop. Cô mong anh chịu nói ra để hai người cùng lo.",
+      "ghiChu": "Bài số 24 · Tango pop. Cô đáp lời hẹn kiếp sau bằng câu hỏi anh có rảnh tối thứ Bảy này không.",
       "promptChatGPT": ""
     },
     {
-      "id": "NPT-0010",
+      "id": "NPT-0019",
       "loai": "bai",
-      "ten": "Mưa Qua Ô Cửa Sổ",
-      "series": "tinh-yeu",
-      "tuan": 2,
+      "ten": "Đàn Ông Cũng Biết Khóc",
+      "series": "truong-thanh",
+      "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T18:05:00.000Z",
-      "trangThai": 4,
-      "lichSu": [
-        {
-          "tu": null,
-          "den": 1,
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 08. Chờ Ông chủ duyệt. Bản có lời để thử; lịch gốc chọn smooth jazz không lời."
-        },
-        {
-          "tu": 1,
-          "den": 2,
-          "luc": "2026-11-28T14:59:29.588Z",
-          "ghiChu": "Ông chủ chốt lời. Tí lưu lời đã duyệt và bộ Style, thông số Suno đề xuất."
-        },
-        {
-          "tu": 2,
-          "den": 2,
-          "luc": "2026-11-28T17:07:52.385Z",
-          "ghiChu": "Tí cập nhật lời V3 và Style V3 theo điều chỉnh của Ông chủ."
-        },
-        {
-          "tu": 2,
-          "den": 4,
-          "luc": "2026-11-28T17:40:25.147Z",
-          "ghiChu": "Ông chủ gửi MP3 để làm tiếp. Tí lưu nhạc chính và chuyển đánh giá."
-        },
-        {
-          "tu": 4,
-          "den": 4,
-          "luc": "2026-11-28T18:05:00.000Z",
-          "ghiChu": "Tèo dựng bản xem trước phiên bản 1 theo issue #1 (thủ công, vì quy trình tự động chưa có quyền Drive): khóa mốc 36/36 câu theo bản thu, thêm cảnh 08B cho nhạc dạo giữa bài, cảnh 08 vào «Về đến nhà em mới khóc» 84,4 s. Drive NPT-0010/video/preview-v1.mp4 (216,7 s). Chờ Ông chủ duyệt."
-        }
-      ],
-      "loiVersions": [
-        {
-          "v": 1,
-          "loi": "[Verse 1]\nMưa đậu bên ô kính\nQuán còn đúng hai người\nCô mang ra tách nóng\nTôi ngồi nghe phố trôi\n[Chorus]\nMưa qua ô cửa sổ\nRơi đều trên mái hiên\nTôi để ngày chậm lại\nNghe lòng mình ngồi yên\n[Verse 2]\nAi gấp ô ngoài cửa\nMang theo mùi đường ướt\nMột vệt trời trong veo\nNằm trên bàn vừa lau\n[Outro]\nMưa qua ô cửa sổ\nPhố sáng lên từ từ",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 08. Chờ Ông chủ duyệt. Bản có lời để thử; lịch gốc chọn smooth jazz không lời."
-        },
-        {
-          "v": 2,
-          "loi": "[Verse 1]\nEm thấy anh bên người ấy\nDưới tán ô mình từng che\nAnh nghiêng ô về phía ấy\nNhư ngày còn sợ em ướt vai\n\n[Pre-Chorus]\nTối đó anh vẫn nhắn em\n“Ngủ đi, mai anh gọi”\nEm nhìn hai chữ “thương em”\nĐến sáng vẫn chưa trả lời\n\n[Chorus]\nMưa qua ô cửa sổ\nEm ước mình chưa nhìn thấy\nAnh che mưa cho người ấy\nRồi về vẫn nói thương em\n\nEm đã tin anh đến thế\nĐến giờ vẫn muốn anh về\nChỉ cần anh ôm em một lát\nChắc em lại tin anh thôi\n\n[Verse 2]\nBạn hỏi sao mình chia tay\nEm bảo hai đứa hết thương\nNói xong em quay mặt đi\nSợ bạn hỏi em còn thương không\n\n[Bridge]\nNhững lần em buồn đến khóc\nNgười em gọi trước là anh\nĐêm nay em cũng muốn gọi\nMà người làm em khóc… là anh\n\n[Final Chorus]\nMưa qua ô cửa sổ\nEm ước mình chưa nhìn thấy\nAnh che mưa cho người ấy\nRồi về vẫn nói thương em\n\nEm đã tin anh đến thế\nĐến giờ vẫn muốn anh về\nChỉ cần anh ôm em một lát\nChắc em lại tin anh thôi\n\n[Outro]\nMưa qua ô cửa sổ\nĐêm nay em tắt đèn rồi\nĐiện thoại em còn để tiếng\nLỡ đâu anh gọi thật thì sao",
-          "nguon": "chatgpt",
-          "luc": "2026-11-28T14:59:29.588Z",
-          "ghiChu": "Tí lưu lời Ông chủ đã chốt, dùng Bridge mới."
-        },
-        {
-          "v": 3,
-          "loi": "[Verse 1]\nChiều ấy bên ô cửa sổ\nEm thấy anh qua bên đường\nNgười đi cùng anh bước vội\nAnh nghiêng ô, chậm chân chờ\n\nNgày mình đi chung dưới mưa\nEm cũng hay bước trước anh\nAnh gọi em đi chậm lại\nRồi kéo em vào dưới ô\n\n[Chorus]\nMưa qua ô cửa sổ\nGiá như em chỉ thấy mưa\nEm thấy ngày xưa của mình\nĐi qua trong tay người khác\n\nEm qua con phố cũ\nMột mình dưới cơn mưa\nVề đến nhà em mới khóc\nEm mất anh thật rồi\n\n[Verse 2]\nMấy hôm trời trong đến lạ\nEm đi qua phố như thường\nTới chỗ mình hay sang đường\nEm chậm chân thêm một nhịp\n\n[Bridge]\nBao lần anh về muộn\nEm cứ nghĩ anh bận\nChiều ấy em mới hiểu\nAnh vẫn có thời gian\n\n[Final Chorus]\nMưa qua ô cửa sổ\nGiá như em chỉ thấy mưa\nEm thấy ngày xưa của mình\nĐi qua trong tay người khác\n\nEm qua con phố cũ\nMột mình dưới cơn mưa\nVề đến nhà em mới khóc\nEm mất anh thật rồi\n\n[Outro]\nNgoài kia trời đã tạnh\nChiều ấy còn mưa trong em",
-          "nguon": "chatgpt",
-          "luc": "2026-11-28T17:07:52.385Z",
-          "ghiChu": "Tí cập nhật toàn bài theo lượt sửa cuối của Ông chủ."
-        }
-      ],
-      "loiChon": 3,
-      "styleVersions": [
-        {
-          "v": 1,
-          "style": "Vietnamese smooth jazz vocal alternate, 72 BPM. Felt piano, nylon guitar, upright bass and brushes. Soft close female alto for the labeled lyric, with a sparse melody and long spaces between lines. Develop a three-stage arc: light rain, fuller texture, brighter harmony. Give piano an extended middle passage and a short clear-sky outro.",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí soạn Style nháp V1. Bản có lời để thử; lịch gốc chọn smooth jazz không lời."
-        },
-        {
-          "v": 2,
-          "style": "Vietnamese piano pop ballad with subtle jazz harmony, 68 BPM, 4/4. Solo female mezzo, close-miked, clear Vietnamese diction. Start with sparse felt piano and a low, conversational verse. Let the pre-chorus tighten over a rising piano figure. Give 'Mua qua o cua so' a distinct melodic lift, then hold the last vowel of 'anh thoi'. Bring in restrained brushed drums and soft bass at the chorus. Strip back to voice and piano for the bridge, with a brief rest before the final 'la anh'. Let the final chorus swell with cello and fuller piano, then end with a near-whisper and a short piano tail. Keep every lyric section in order, around 3:40.",
-          "nguon": "chatgpt",
-          "luc": "2026-11-28T14:59:29.588Z",
-          "ghiChu": "Tí đề xuất piano pop ballad giọng nữ với hòa âm jazz nhẹ."
-        },
-        {
-          "v": 3,
-          "style": "Vietnamese piano pop ballad with subtle jazz harmony, 68 BPM, 4/4. Solo female mezzo, intimate close vocal, natural Vietnamese tones and clear diction. Open with sparse felt piano and a conversational low verse, then lift straight into the chorus. Warm piano voicings, soft bass and brushed drums. Pull percussion and bass away at “Về đến nhà em mới khóc”. Leave a brief breath before “Em mất anh thật rồi”, then sustain “rồi” over spare piano. Keep verse two and bridge restrained. Let the final chorus open with soft cello, then pull back to voice and piano at the final admission. End the outro quietly with a short piano tail. Follow all labeled lyric sections in order, around 3:40.",
-          "nguon": "chatgpt",
-          "luc": "2026-11-28T17:07:52.385Z",
-          "ghiChu": "Vào thẳng điệp khúc, rút phần đệm trước câu Em mất anh thật rồi."
-        }
-      ],
-      "styleChon": 3,
-      "promptSuno": "Vietnamese piano pop ballad with subtle jazz harmony, 68 BPM, 4/4. Solo female mezzo, intimate close vocal, natural Vietnamese tones and clear diction. Open with sparse felt piano and a conversational low verse, then lift straight into the chorus. Warm piano voicings, soft bass and brushed drums. Pull percussion and bass away at “Về đến nhà em mới khóc”. Leave a brief breath before “Em mất anh thật rồi”, then sustain “rồi” over spare piano. Keep verse two and bridge restrained. Let the final chorus open with soft cello, then pull back to voice and piano at the final admission. End the outro quietly with a short piano tail. Follow all labeled lyric sections in order, around 3:40.",
-      "nhacVersions": [
-        {
-          "v": 1,
-          "link": "https://suno.com/song/c853cc01-2143-49a9-8c09-fb10daaf4e88",
-          "ghiChu": "MP3 Ông chủ gửi, 216,72 giây, MD5 f025849d2ce3410c3c203286e16b1c3f. Metadata khớp lời V3. Style và cấu hình thực tế chưa xác nhận. Drive: https://drive.google.com/file/d/19Dm8N5FlfmMl2vwT-iAu7veuM1XceD9b/view?usp=drivesdk",
-          "luc": "2026-11-28T17:40:25.147Z",
-          "loiV": 3,
-          "styleV": null
-        }
-      ],
-      "nhacChon": 1,
-      "diem": {
-        "cauChuyen": null,
-        "diemCham": null,
-        "giaiDieu": null,
-        "banSac": null
-      },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
-      "shorts": "",
-      "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
-      "ghiChu": "Bài số 08 · Piano pop ballad, nữ solo. Qua ô cửa, cô gái thấy người yêu nghiêng ô che người khác. Về tới nhà cô mới khóc. Lời V3 · Style V3.",
-      "promptChatGPT": "",
-      "caiDatSuno": {
-        "model": "v6",
-        "giong": "nu",
-        "thoiLuong": "auto",
-        "maxMode": false,
-        "weirdness": 35,
-        "styleInfluence": 80,
-        "variety": "Normal",
-        "personalize": false
-      }
-    },
-    {
-      "id": "NPT-0011",
-      "loai": "bai",
-      "ten": "Đêm Noel Anh Ở Đâu?",
-      "series": "mua",
-      "tuan": 5,
-      "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
       "trangThai": 1,
       "lichSu": [
         {
           "tu": null,
           "den": 1,
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 09. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 17. Chờ Ông chủ duyệt."
         },
         {
           "tu": 1,
@@ -1364,14 +1287,14 @@
       "loiVersions": [
         {
           "v": 1,
-          "loi": "[Verse 1]\nBạn kéo em ra phố\nChỗ nhà thờ vừa lên đèn\nCó người bán bắp nóng\nCó ai đội mũ tuần lộc\nEm đứng vào chỗ cũ\nTheo phản xạ nhìn sang\nMột đôi chờ chụp ảnh\nEm nhích qua nhường phần\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Verse 2]\nBạn em nhìn màn hình\nRồi làm như chưa thấy\nKéo em vào giữa đám\nBảo đứng sát vào đây\nTấm hình về tới máy\nEm cười hơi nghiêng vai\nPhía sau ngôi sao sáng\nĐủ sáng cho cả hai\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Outro]\nĐêm Noel anh ở đâu?\nCâu đó em để lại",
+          "loi": "[Verse 1]\nBa quay lưng bên cửa\nĐưa tay chùi ngang mi\nCon đứng ôm quả bóng\nChờ ba nói điều gì\nBa bảo bụi bay đấy\nCon biết nhà vừa lau\nCon kéo ghế ngồi xuống\nCạnh ba, chẳng hỏi đâu\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Verse 2]\nBa nói chiều tan sở\nBà gọi mà ba quên\nĐến khi ba gọi lại\nNghe máy đổ chuông hoài\nCon đưa ba cốc nước\nHỏi mai mình sang thăm?\nBa ôm con một chút\nRồi nói ừ, đi sớm\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Final Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con buồn ba đợi\nGiờ con ngồi với ba",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 09. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 17. Chờ Ông chủ duyệt."
         },
         {
           "v": 2,
-          "loi": "[Verse 1]\nBạn kéo em ra phố\nChỗ nhà thờ vừa lên đèn\nKhói ngô nướng bên đường\nBạn rủ dừng chụp ảnh\nEm đứng vào chỗ cũ\nTheo phản xạ nhìn sang\nMột đôi chờ chụp ảnh\nEm nhích qua nhường phần\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Verse 2]\nBạn em nhìn màn hình\nRồi làm như chưa thấy\nKéo em vào giữa đám\nBảo đứng sát vào đây\nTấm hình về tới máy\nEm cười hơi nghiêng vai\nPhía sau ngôi sao sáng\nSoi rõ cả nhóm mình\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Outro]\nĐêm Noel anh ở đâu?\nCâu đó em để lại",
+          "loi": "[Verse 1]\nBa quay lưng bên cửa\nĐưa tay chùi ngang mi\nCon đứng ôm quả bóng\nChờ ba nói điều gì\nBa bảo bụi bay đấy\nCon biết nhà vừa lau\nCon kéo ghế ngồi xuống\nCạnh ba, chẳng hỏi đâu\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Verse 2]\nBa nói bà vừa gọi\nBảo nhớ ba hồi nhỏ\nBa đi học xa nhà\nBà hay ngồi chờ cửa\nCon đưa ba cốc nước\nHỏi mai mình sang thăm?\nBa ôm con một chút\nRồi nói ừ, đi sớm\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Final Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con buồn ba đợi\nGiờ con ngồi với ba",
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
@@ -1381,14 +1304,14 @@
       "styleVersions": [
         {
           "v": 1,
-          "style": "Vietnamese Christmas jazz ballad, 70 BPM. Intimate female alto, brushed drums, upright bass, warm piano and occasional celesta. Keep the verse grounded in the city at night. Lift the question in the chorus, then let the second half settle. Leave a pause before the final unresolved line.",
+          "style": "Vietnamese soft rock, 81 BPM. Warm male lead with a youthful backing voice on the chorus. Electric piano and clean guitar in the verse, round bass, live drums and restrained overdrive in the chorus. Build the final refrain through voice and harmony rather than volume. Let the closing line stand alone.",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí soạn Style nháp V1."
         }
       ],
       "styleChon": 1,
-      "promptSuno": "Vietnamese Christmas jazz ballad, 70 BPM. Intimate female alto, brushed drums, upright bass, warm piano and occasional celesta. Keep the verse grounded in the city at night. Lift the question in the chorus, then let the second half settle. Leave a pause before the final unresolved line.",
+      "promptSuno": "Vietnamese soft rock, 81 BPM. Warm male lead with a youthful backing voice on the chorus. Electric piano and clean guitar in the verse, round bass, live drums and restrained overdrive in the chorus. Build the final refrain through voice and harmony rather than volume. Let the closing line stand alone.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1404,7 +1327,7 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 09 · Jazz ballad. Đi xem đèn Noel với bạn, cô ngang chỗ hẹn cũ và gõ một câu hỏi rồi thôi.",
+      "ghiChu": "Bài số 17 · Soft rock. Con trai kéo ghế ngồi cạnh khi thấy ba khóc.",
       "promptChatGPT": ""
     },
     {
@@ -1474,6 +1397,75 @@
       "linkYoutube": "",
       "ngayPhatHanh": "",
       "ghiChu": "Bài số 10 · Jazz soul. Người trực đài gửi nhạc cho những người làm ca đêm.",
+      "promptChatGPT": ""
+    },
+    {
+      "id": "NPT-0011",
+      "loai": "bai",
+      "ten": "Đêm Noel Anh Ở Đâu?",
+      "series": "mua",
+      "tuan": 5,
+      "ngayTao": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "trangThai": 1,
+      "lichSu": [
+        {
+          "tu": null,
+          "den": 1,
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 09. Chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        }
+      ],
+      "loiVersions": [
+        {
+          "v": 1,
+          "loi": "[Verse 1]\nBạn kéo em ra phố\nChỗ nhà thờ vừa lên đèn\nCó người bán bắp nóng\nCó ai đội mũ tuần lộc\nEm đứng vào chỗ cũ\nTheo phản xạ nhìn sang\nMột đôi chờ chụp ảnh\nEm nhích qua nhường phần\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Verse 2]\nBạn em nhìn màn hình\nRồi làm như chưa thấy\nKéo em vào giữa đám\nBảo đứng sát vào đây\nTấm hình về tới máy\nEm cười hơi nghiêng vai\nPhía sau ngôi sao sáng\nĐủ sáng cho cả hai\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Outro]\nĐêm Noel anh ở đâu?\nCâu đó em để lại",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 09. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nBạn kéo em ra phố\nChỗ nhà thờ vừa lên đèn\nKhói ngô nướng bên đường\nBạn rủ dừng chụp ảnh\nEm đứng vào chỗ cũ\nTheo phản xạ nhìn sang\nMột đôi chờ chụp ảnh\nEm nhích qua nhường phần\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Verse 2]\nBạn em nhìn màn hình\nRồi làm như chưa thấy\nKéo em vào giữa đám\nBảo đứng sát vào đây\nTấm hình về tới máy\nEm cười hơi nghiêng vai\nPhía sau ngôi sao sáng\nSoi rõ cả nhóm mình\n[Chorus]\nĐêm Noel anh ở đâu?\nBên đó trời có lạnh?\nEm gõ một câu rất ngắn\nMà đèn đổi màu ba lần\nĐêm Noel anh ở đâu?\nPhố mình đông như mọi năm\nBạn bè đang gọi em lại\nEm cất điện thoại vào túi\n[Outro]\nĐêm Noel anh ở đâu?\nCâu đó em để lại",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        }
+      ],
+      "loiChon": 2,
+      "styleVersions": [
+        {
+          "v": 1,
+          "style": "Vietnamese Christmas jazz ballad, 70 BPM. Intimate female alto, brushed drums, upright bass, warm piano and occasional celesta. Keep the verse grounded in the city at night. Lift the question in the chorus, then let the second half settle. Leave a pause before the final unresolved line.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí soạn Style nháp V1."
+        }
+      ],
+      "styleChon": 1,
+      "promptSuno": "Vietnamese Christmas jazz ballad, 70 BPM. Intimate female alto, brushed drums, upright bass, warm piano and occasional celesta. Keep the verse grounded in the city at night. Lift the question in the chorus, then let the second half settle. Leave a pause before the final unresolved line.",
+      "nhacVersions": [],
+      "nhacChon": null,
+      "diem": {
+        "cauChuyen": null,
+        "diemCham": null,
+        "giaiDieu": null,
+        "banSac": null
+      },
+      "thumbnail": "",
+      "tieude": "",
+      "mota": "",
+      "shorts": "",
+      "tag": "",
+      "linkYoutube": "",
+      "ngayPhatHanh": "",
+      "ghiChu": "Bài số 09 · Jazz ballad. Đi xem đèn Noel với bạn, cô ngang chỗ hẹn cũ và gõ một câu hỏi rồi thôi.",
       "promptChatGPT": ""
     },
     {
@@ -1615,6 +1607,88 @@
       "promptChatGPT": ""
     },
     {
+      "id": "NPT-0006",
+      "loai": "bai",
+      "ten": "Đi Thêm Một Đoạn",
+      "series": "tinh-yeu",
+      "tuan": 7,
+      "ngayTao": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "trangThai": 1,
+      "lichSu": [
+        {
+          "tu": null,
+          "den": 1,
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 04. Chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-11-25T16:58:09.304Z",
+          "ghiChu": "Thay Bạn Cũ Ơi bằng Đi Thêm Một Đoạn ở tuần 2 theo yêu cầu Ông chủ."
+        }
+      ],
+      "loiVersions": [
+        {
+          "v": 1,
+          "loi": "[Verse 1]\nSố cậu còn trong máy\nTên lưu từ lớp mười\nTớ tập câu lâu quá\nBấm gọi lại quên rồi\nMẹ tớ vừa thay kính\nCầu cũ họ sơn xanh\nTớ có bao chuyện nhỏ\nChưa kể cậu nghe lần nào\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Verse 2]\nCậu gọi tớ là Tép\nTớ cười vang cả phòng\nBiệt danh từ hồi bé\nLâu lắm chẳng ai dùng\nCon cậu đang tập nói\nMà nghe tớ gọi sai\nNó nhắc tên ba nó\nY như cậu hồi hai mươi\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Outro]\nBạn cũ ơi, mai gọi nhé\nLần này tới lượt tớ kể đầu",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 04. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nSố cậu còn trong máy\nTên lưu từ lớp mười\nTớ tập câu lâu quá\nBấm gọi lại quên rồi\nMẹ tớ vừa thay kính\nCầu cũ họ sơn xanh\nTớ có bao chuyện nhỏ\nChưa kể cậu nghe lần nào\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Verse 2]\nCậu gọi tớ là Tép\nTớ cười vang cả phòng\nBiệt danh từ hồi bé\nLâu lắm chẳng ai dùng\nCon cậu đang tập nói\nCứ chen vào: «Chào cô!»\nCậu bảo lớn thêm chút\nCho nó sang nhà tớ\n[Chorus]\nBạn cũ ơi, kể từ đâu?\nTừ hôm mưa ngập tới đầu gối\nHay từ hôm cả hai giận nhau\nĐứa nào cũng mong bên kia gọi\nBạn cũ ơi, cậu cứ kể\nTớ còn thức, cứ nói cho lâu\nMấy năm qua nói trong một tối\nMai mình còn gọi được cho nhau\n[Outro]\nBạn cũ ơi, mai gọi nhé\nLần này tới lượt tớ kể đầu",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "v": 3,
+          "loi": "[Chorus]\nHay mình đi thêm một đoạn\nAnh còn muốn nghe em cười\nTối nay anh về muộn một chút\nHình như em cũng muốn thế thôi",
+          "nguon": "chatgpt",
+          "luc": "2026-11-25T16:58:09.304Z",
+          "ghiChu": "Hook nháp cho Đi Thêm Một Đoạn."
+        }
+      ],
+      "loiChon": 3,
+      "styleVersions": [
+        {
+          "v": 1,
+          "style": "Vietnamese acoustic soul, 78 BPM. Warm male lead with conversational phrasing, fingerpicked guitar, mellow Wurlitzer, upright bass and light brushes. Let the title sound like a genuine greeting. Add soft friend-like backing responses on the reprise. Leave a small breath before the final line.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí soạn Style nháp V1."
+        }
+      ],
+      "styleChon": null,
+      "promptSuno": "",
+      "nhacVersions": [],
+      "nhacChon": null,
+      "diem": {
+        "cauChuyen": null,
+        "diemCham": null,
+        "giaiDieu": null,
+        "banSac": null
+      },
+      "thumbnail": "",
+      "tieude": "",
+      "mota": "",
+      "shorts": "",
+      "tag": "",
+      "linkYoutube": "",
+      "ngayPhatHanh": "",
+      "ghiChu": "Bài số 04 · Acoustic pop nhịp vừa, nam solo. Buổi hẹn đầu, tới đầu ngõ nhà cô, cả hai vẫn muốn đi thêm một đoạn. Mới có hook nháp.",
+      "promptChatGPT": ""
+    },
+    {
       "id": "NPT-0015",
       "loai": "bai",
       "ten": "Cà Phê Đắng, Em Ngọt",
@@ -1684,168 +1758,43 @@
       "promptChatGPT": ""
     },
     {
-      "id": "NPT-0016",
+      "id": "NPT-0009",
       "loai": "bai",
-      "ten": "Chậm Một Nhịp",
-      "series": "truong-thanh",
-      "tuan": 7,
-      "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
-      "trangThai": 1,
-      "lichSu": [
-        {
-          "tu": null,
-          "den": 1,
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 14. Chờ Ông chủ duyệt."
-        }
-      ],
-      "loiVersions": [
-        {
-          "v": 1,
-          "loi": "[Verse 1]\nMọi người quay về trái\nTôi quay sang bên phải\nGót giày tôi chạm sàn\nMuộn hơn tiếng đàn vang\nAnh nhìn tôi rồi đếm\nLại từ một, hai, ba\nĐến lần tôi quên bước\nAnh cũng dừng chân mà\n[Chorus]\nChậm một nhịp thôi\nCho tôi kịp nhớ\nChân nào đi trước\nTay nào buông ra\nChậm một nhịp thôi\nNgoài kia cứ vội\nBài này còn dài\nMình cứ tập lại\n[Verse 2]\nTôi treo đôi giày mới\nCạnh tấm bằng ngày xưa\nMấy mươi năm quen giỏi\nNay học lại từ đầu\nTuần sau tôi tới sớm\nĐứng đếm trước gương mờ\nĐến lúc anh bước tới\nTôi cười, xin đếm nhờ\n[Chorus]\nChậm một nhịp thôi\nCho tôi kịp nhớ\nChân nào đi trước\nTay nào buông ra\nChậm một nhịp thôi\nNgoài kia cứ vội\nBài này còn dài\nMình cứ tập lại\n[Outro]\nChậm một nhịp thôi\nLần này tôi dẫn",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 14. Chờ Ông chủ duyệt."
-        }
-      ],
-      "loiChon": 1,
-      "styleVersions": [
-        {
-          "v": 1,
-          "style": "Vietnamese jazz waltz in 3/4, 114 BPM. Female lead, brushed kit, upright bass, warm piano and a small clarinet counterline. Give the verse slightly hesitant accents; make the chorus settle clearly into the three-count. Short piano dance break. End with the singer firmly leading the final phrase.",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí soạn Style nháp V1."
-        }
-      ],
-      "styleChon": 1,
-      "promptSuno": "Vietnamese jazz waltz in 3/4, 114 BPM. Female lead, brushed kit, upright bass, warm piano and a small clarinet counterline. Give the verse slightly hesitant accents; make the chorus settle clearly into the three-count. Short piano dance break. End with the singer firmly leading the final phrase.",
-      "nhacVersions": [],
-      "nhacChon": null,
-      "diem": {
-        "cauChuyen": null,
-        "diemCham": null,
-        "giaiDieu": null,
-        "banSac": null
-      },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
-      "shorts": "",
-      "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
-      "ghiChu": "Bài số 14 · Waltz jazz. Bạn nhảy kiên nhẫn đếm lại nhịp cho người mới học.",
-      "promptChatGPT": ""
-    },
-    {
-      "id": "NPT-0017",
-      "loai": "bai",
-      "ten": "Đừng Đợi Anh Quên",
+      "ten": "Em Không Cần Một Người Hoàn Hảo",
       "series": "tinh-yeu",
       "tuan": 8,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
       "trangThai": 1,
       "lichSu": [
         {
           "tu": null,
           "den": 1,
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 15. Chờ Ông chủ duyệt."
-        },
-        {
-          "tu": 1,
-          "den": 1,
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 07. Chờ Ông chủ duyệt."
         }
       ],
       "loiVersions": [
         {
           "v": 1,
-          "loi": "[Verse 1]\nEm hỏi anh còn nhớ\nTiệm bánh sát cầu thang\nAnh nhớ ngày quán đóng\nNhớ cả bàn ngoài sân\nEm cười, anh hay thật\nĐến giờ còn nhớ sao\nAnh kéo ghế cho em\nMắt nhìn người qua cầu\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Verse 2]\nAnh kể đã chuyển chỗ\nPhòng mới nhìn ra sông\nEm kể nuôi con chó\nSợ nhất lúc trời giông\nLúc qua đường hai đứa\nVẫn cùng nhìn sang trái\nĐèn xanh lên một lượt\nHai đứa đi hai chiều\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Outro]\nĐừng đợi anh quên\nEm về cẩn thận nhé",
+          "loi": "[Verse 1]\nAnh thay bóng đèn hỏng\nRồi đặt ghế về chỗ\nHỏi hôm nay em mệt\nCòn mình thì bảo không\nEm nghe vòi nước chảy\nLâu hơn mọi tối thường\nBiết anh còn trong bếp\nĐợi mắt mình hết đỏ\n[Chorus]\nEm không cần một người hoàn hảo\nChỉ cần anh nói hôm nay anh buồn\nPhần nào nặng quá, anh đưa em giữ\nHai đứa mình ngồi tính tiếp ngày mai\nEm không cần anh trả lời cho hết\nCứ nói một điều anh giấu lâu nay\nNếu câu đầu khó, em ngồi đây đợi\nĐến lúc anh nói, em vẫn còn đây\n[Verse 2]\nAnh vừa ngồi xuống ghế\nĐã nói mình mất việc\nEm với tay tắt bếp\nĐể nghe hết câu sau\nCơm tối nguội một chút\nMình hâm lại cũng nhanh\nMai em đi chợ sớm\nAnh muốn ăn gì nào?\n[Chorus]\nEm không cần một người hoàn hảo\nChỉ cần anh nói hôm nay anh buồn\nPhần nào nặng quá, anh đưa em giữ\nHai đứa mình ngồi tính tiếp ngày mai\nEm không cần anh trả lời cho hết\nCứ nói một điều anh giấu lâu nay\nNếu câu đầu khó, em ngồi đây đợi\nĐến lúc anh nói, em vẫn còn đây\n[Outro]\nHai đứa mình ngồi tính tiếp ngày mai",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 15. Chờ Ông chủ duyệt."
-        },
-        {
-          "v": 2,
-          "loi": "[Verse 1]\nEm hỏi anh còn nhớ\nTiệm bánh sát cầu thang\nAnh nhớ ngày quán đóng\nNhớ cả bàn ngoài sân\nEm cười, anh hay thật\nĐến giờ còn nhớ sao\nAnh kéo ghế cho em\nMắt nhìn người qua cầu\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Verse 2]\nAnh kể đã chuyển chỗ\nPhòng mới nhìn ra sông\nEm kể nuôi con chó\nSợ nhất lúc trời giông\nTới ngã tư hai đứa\nEm nói xe em kia\nAnh đợi em lên xe\nRồi quay về phía sông\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Outro]\nĐừng đợi anh quên\nEm về cẩn thận nhé",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
-        }
-      ],
-      "loiChon": 2,
-      "styleVersions": [
-        {
-          "v": 1,
-          "style": "Vietnamese pop ballad, 76 BPM. Warm male baritone, fingerpicked guitar, close piano and gently rising strings. Calm conversational verses, a fuller chorus without heavy percussion. Let one soft rest split the final chorus. Return to the texture of the opening for the goodbye.",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí soạn Style nháp V1."
-        }
-      ],
-      "styleChon": 1,
-      "promptSuno": "Vietnamese pop ballad, 76 BPM. Warm male baritone, fingerpicked guitar, close piano and gently rising strings. Calm conversational verses, a fuller chorus without heavy percussion. Let one soft rest split the final chorus. Return to the texture of the opening for the goodbye.",
-      "nhacVersions": [],
-      "nhacChon": null,
-      "diem": {
-        "cauChuyen": null,
-        "diemCham": null,
-        "giaiDieu": null,
-        "banSac": null
-      },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
-      "shorts": "",
-      "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
-      "ghiChu": "Bài số 15 · Pop ballad. Gặp người cũ, anh giữ kỷ niệm và vẫn bước tiếp.",
-      "promptChatGPT": ""
-    },
-    {
-      "id": "NPT-0018",
-      "loai": "bai",
-      "ten": "Một Căn Phòng Có Nắng",
-      "series": "truong-thanh",
-      "tuan": 8,
-      "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
-      "trangThai": 1,
-      "lichSu": [
-        {
-          "tu": null,
-          "den": 1,
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 16. Chờ Ông chủ duyệt."
-        }
-      ],
-      "loiVersions": [
-        {
-          "v": 1,
-          "loi": "[Verse 1]\nCăn phòng em mới thuê\nCòn dấu đinh trên vách\nEm kê bàn sát kính\nTự chọn rèm màu vàng\nMột đôi đũa cạnh bếp\nMột cái ghế gần cây\nEm mua thêm chiếc cốc\nChỉ vì thích cầm tay\n[Chorus]\nMột căn phòng có nắng\nEm mở cửa ban mai\nMặt bàn lên màu mật\nMấy quyển sách nằm dài\nMột căn phòng có nắng\nEm về giờ em chọn\nBày những thứ em thương\nỞ ngay chỗ dễ nhìn\n[Verse 2]\nCó hôm đường mất điện\nEm thắp một cây nến\nBạn qua mang hai bát\nCả hai ngồi ăn kem\nĐến khuya em rửa chén\nCất theo cách của mình\nRồi tưới cây ngoài cửa\nNghe phố tắt dần đèn\n[Chorus]\nMột căn phòng có nắng\nEm mở cửa ban mai\nMặt bàn lên màu mật\nMấy quyển sách nằm dài\nMột căn phòng có nắng\nEm về giờ em chọn\nBày những thứ em thương\nỞ ngay chỗ dễ nhìn\n[Outro]\nMột căn phòng có nắng\nChìa khóa vừa tay em",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 16. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 07. Chờ Ông chủ duyệt."
         }
       ],
       "loiChon": 1,
       "styleVersions": [
         {
           "v": 1,
-          "style": "Vietnamese chamber pop, 92 BPM. Light female lead with precise Vietnamese diction, felt piano, pizzicato strings and soft bass drum. Start sparse, then let strings widen the sunlit chorus. Use a brief small-ensemble interlude. Keep the final chorus bright and understated, with a gentle violin answer.",
+          "style": "Vietnamese indie pop, 92 BPM. Female lead in gentle conversational phrases. Start with clean electric guitar and soft piano; add bass and understated drums across the chorus. Give the longer chorus lines space to resolve naturally. Drop to guitar for the kitchen-table verse, then return with a single harmony voice.",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí soạn Style nháp V1."
         }
       ],
       "styleChon": 1,
-      "promptSuno": "Vietnamese chamber pop, 92 BPM. Light female lead with precise Vietnamese diction, felt piano, pizzicato strings and soft bass drum. Start sparse, then let strings widen the sunlit chorus. Use a brief small-ensemble interlude. Keep the final chorus bright and understated, with a gentle violin answer.",
+      "promptSuno": "Vietnamese indie pop, 92 BPM. Female lead in gentle conversational phrases. Start with clean electric guitar and soft piano; add bass and understated drums across the chorus. Give the longer chorus lines space to resolve naturally. Drop to guitar for the kitchen-table verse, then return with a single harmony voice.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1861,76 +1810,7 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 16 · Chamber pop. Lần đầu sống riêng và tự chọn cách sắp xếp cuộc sống.",
-      "promptChatGPT": ""
-    },
-    {
-      "id": "NPT-0019",
-      "loai": "bai",
-      "ten": "Đàn Ông Cũng Biết Khóc",
-      "series": "truong-thanh",
-      "tuan": 9,
-      "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
-      "trangThai": 1,
-      "lichSu": [
-        {
-          "tu": null,
-          "den": 1,
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 17. Chờ Ông chủ duyệt."
-        },
-        {
-          "tu": 1,
-          "den": 1,
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
-        }
-      ],
-      "loiVersions": [
-        {
-          "v": 1,
-          "loi": "[Verse 1]\nBa quay lưng bên cửa\nĐưa tay chùi ngang mi\nCon đứng ôm quả bóng\nChờ ba nói điều gì\nBa bảo bụi bay đấy\nCon biết nhà vừa lau\nCon kéo ghế ngồi xuống\nCạnh ba, chẳng hỏi đâu\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Verse 2]\nBa nói chiều tan sở\nBà gọi mà ba quên\nĐến khi ba gọi lại\nNghe máy đổ chuông hoài\nCon đưa ba cốc nước\nHỏi mai mình sang thăm?\nBa ôm con một chút\nRồi nói ừ, đi sớm\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Final Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con buồn ba đợi\nGiờ con ngồi với ba",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 17. Chờ Ông chủ duyệt."
-        },
-        {
-          "v": 2,
-          "loi": "[Verse 1]\nBa quay lưng bên cửa\nĐưa tay chùi ngang mi\nCon đứng ôm quả bóng\nChờ ba nói điều gì\nBa bảo bụi bay đấy\nCon biết nhà vừa lau\nCon kéo ghế ngồi xuống\nCạnh ba, chẳng hỏi đâu\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Verse 2]\nBa nói bà vừa gọi\nBảo nhớ ba hồi nhỏ\nBa đi học xa nhà\nBà hay ngồi chờ cửa\nCon đưa ba cốc nước\nHỏi mai mình sang thăm?\nBa ôm con một chút\nRồi nói ừ, đi sớm\n[Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con trầy đầu gối\nBa ngồi với con lâu\nĐàn ông cũng biết khóc\nHôm nay đến lượt con\nBa cứ ngồi thêm chút\nCon để bóng ngoài sân\n[Final Chorus]\nĐàn ông cũng biết khóc\nBa ơi, khóc cũng được\nHồi con buồn ba đợi\nGiờ con ngồi với ba",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
-        }
-      ],
-      "loiChon": 2,
-      "styleVersions": [
-        {
-          "v": 1,
-          "style": "Vietnamese soft rock, 81 BPM. Warm male lead with a youthful backing voice on the chorus. Electric piano and clean guitar in the verse, round bass, live drums and restrained overdrive in the chorus. Build the final refrain through voice and harmony rather than volume. Let the closing line stand alone.",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí soạn Style nháp V1."
-        }
-      ],
-      "styleChon": 1,
-      "promptSuno": "Vietnamese soft rock, 81 BPM. Warm male lead with a youthful backing voice on the chorus. Electric piano and clean guitar in the verse, round bass, live drums and restrained overdrive in the chorus. Build the final refrain through voice and harmony rather than volume. Let the closing line stand alone.",
-      "nhacVersions": [],
-      "nhacChon": null,
-      "diem": {
-        "cauChuyen": null,
-        "diemCham": null,
-        "giaiDieu": null,
-        "banSac": null
-      },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
-      "shorts": "",
-      "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
-      "ghiChu": "Bài số 17 · Soft rock. Con trai kéo ghế ngồi cạnh khi thấy ba khóc.",
+      "ghiChu": "Bài số 07 · Indie pop. Cô mong anh chịu nói ra để hai người cùng lo.",
       "promptChatGPT": ""
     },
     {
@@ -1938,9 +1818,9 @@
       "loai": "bai",
       "ten": "Thành Phố Thức Cùng Tôi",
       "series": "do-thi",
-      "tuan": 9,
+      "tuan": 8,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2000,6 +1880,123 @@
       "linkYoutube": "",
       "ngayPhatHanh": "",
       "ghiChu": "Bài số 18 · City pop. Người tan ca đi qua những người đang mở đầu một ngày.",
+      "promptChatGPT": ""
+    },
+    {
+      "id": "NPT-0018",
+      "loai": "bai",
+      "ten": "Một Căn Phòng Có Nắng",
+      "series": "truong-thanh",
+      "tuan": 9,
+      "ngayTao": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "trangThai": 1,
+      "lichSu": [
+        {
+          "tu": null,
+          "den": 1,
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 16. Chờ Ông chủ duyệt."
+        }
+      ],
+      "loiVersions": [
+        {
+          "v": 1,
+          "loi": "[Verse 1]\nCăn phòng em mới thuê\nCòn dấu đinh trên vách\nEm kê bàn sát kính\nTự chọn rèm màu vàng\nMột đôi đũa cạnh bếp\nMột cái ghế gần cây\nEm mua thêm chiếc cốc\nChỉ vì thích cầm tay\n[Chorus]\nMột căn phòng có nắng\nEm mở cửa ban mai\nMặt bàn lên màu mật\nMấy quyển sách nằm dài\nMột căn phòng có nắng\nEm về giờ em chọn\nBày những thứ em thương\nỞ ngay chỗ dễ nhìn\n[Verse 2]\nCó hôm đường mất điện\nEm thắp một cây nến\nBạn qua mang hai bát\nCả hai ngồi ăn kem\nĐến khuya em rửa chén\nCất theo cách của mình\nRồi tưới cây ngoài cửa\nNghe phố tắt dần đèn\n[Chorus]\nMột căn phòng có nắng\nEm mở cửa ban mai\nMặt bàn lên màu mật\nMấy quyển sách nằm dài\nMột căn phòng có nắng\nEm về giờ em chọn\nBày những thứ em thương\nỞ ngay chỗ dễ nhìn\n[Outro]\nMột căn phòng có nắng\nChìa khóa vừa tay em",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 16. Chờ Ông chủ duyệt."
+        }
+      ],
+      "loiChon": 1,
+      "styleVersions": [
+        {
+          "v": 1,
+          "style": "Vietnamese chamber pop, 92 BPM. Light female lead with precise Vietnamese diction, felt piano, pizzicato strings and soft bass drum. Start sparse, then let strings widen the sunlit chorus. Use a brief small-ensemble interlude. Keep the final chorus bright and understated, with a gentle violin answer.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí soạn Style nháp V1."
+        }
+      ],
+      "styleChon": 1,
+      "promptSuno": "Vietnamese chamber pop, 92 BPM. Light female lead with precise Vietnamese diction, felt piano, pizzicato strings and soft bass drum. Start sparse, then let strings widen the sunlit chorus. Use a brief small-ensemble interlude. Keep the final chorus bright and understated, with a gentle violin answer.",
+      "nhacVersions": [],
+      "nhacChon": null,
+      "diem": {
+        "cauChuyen": null,
+        "diemCham": null,
+        "giaiDieu": null,
+        "banSac": null
+      },
+      "thumbnail": "",
+      "tieude": "",
+      "mota": "",
+      "shorts": "",
+      "tag": "",
+      "linkYoutube": "",
+      "ngayPhatHanh": "",
+      "ghiChu": "Bài số 16 · Chamber pop. Lần đầu sống riêng và tự chọn cách sắp xếp cuộc sống.",
+      "promptChatGPT": ""
+    },
+    {
+      "id": "NPT-0023",
+      "loai": "bai",
+      "ten": "Hẹn Nhau Ở Tuổi Sáu Mươi",
+      "series": "tinh-yeu",
+      "tuan": 9,
+      "ngayTao": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "trangThai": 1,
+      "lichSu": [
+        {
+          "tu": null,
+          "den": 1,
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 21. Chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        }
+      ],
+      "loiVersions": [
+        {
+          "v": 1,
+          "loi": "[Verse 1]\nÔng mở ngăn tủ dưới\nTìm bản đồ ngày cưới\nCác đường gấp bạc màu\nCòn vòng tròn bà vẽ\nBà lấy đôi giày thấp\nÔng mang hai chai nước\nCon cháu hỏi đi đâu\nBà bảo đi hẹn hò\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Verse 2]\nQuán ngày xưa đã dẹp\nĐường mới chạy ven sông\nBà xin dừng một chút\nChụp tấm hình cho ông\nÔng lấy tay vuốt tóc\nBà bảo cứ để bay\nRồi tựa vào vai ấy\nNhư lần đầu tới đây\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Outro]\nHẹn nhau ở tuổi sáu mươi\nLần sau mình đi đâu nữa?",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 21. Chờ Ông chủ duyệt."
+        },
+        {
+          "v": 2,
+          "loi": "[Verse 1]\nÔng mở ngăn tủ dưới\nTìm bản đồ hồi mới cưới\nCác đường gấp bạc màu\nCòn vòng tròn bà vẽ\nBà xỏ đôi giày vải\nÔng mang hai chai nước\nCon cháu hỏi đi đâu\nBà bảo đi hẹn hò\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Verse 2]\nQuán ngày xưa đã dẹp\nĐường mới chạy ven sông\nBà xin dừng một chút\nChụp tấm hình cho ông\nÔng lấy tay vuốt tóc\nBà bảo cứ để bay\nRồi tựa vào vai ấy\nBảo chụp thêm tấm nữa\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Outro]\nHẹn nhau ở tuổi sáu mươi\nLần sau mình đi đâu nữa?",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T11:55:00.544Z",
+          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        }
+      ],
+      "loiChon": 2,
+      "styleVersions": [],
+      "styleChon": null,
+      "promptSuno": "",
+      "nhacVersions": [],
+      "nhacChon": null,
+      "diem": {
+        "cauChuyen": null,
+        "diemCham": null,
+        "giaiDieu": null,
+        "banSac": null
+      },
+      "thumbnail": "",
+      "tieude": "",
+      "mota": "",
+      "shorts": "",
+      "tag": "",
+      "linkYoutube": "",
+      "ngayPhatHanh": "",
+      "ghiChu": "Bài số 21 · Jazz waltz. Hai vợ chồng lên đường với tấm bản đồ mua hồi mới cưới.",
       "promptChatGPT": ""
     },
     {
@@ -2141,67 +2138,6 @@
       "promptChatGPT": ""
     },
     {
-      "id": "NPT-0023",
-      "loai": "bai",
-      "ten": "Hẹn Nhau Ở Tuổi Sáu Mươi",
-      "series": "tinh-yeu",
-      "tuan": 11,
-      "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
-      "trangThai": 1,
-      "lichSu": [
-        {
-          "tu": null,
-          "den": 1,
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 21. Chờ Ông chủ duyệt."
-        },
-        {
-          "tu": 1,
-          "den": 1,
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
-        }
-      ],
-      "loiVersions": [
-        {
-          "v": 1,
-          "loi": "[Verse 1]\nÔng mở ngăn tủ dưới\nTìm bản đồ ngày cưới\nCác đường gấp bạc màu\nCòn vòng tròn bà vẽ\nBà lấy đôi giày thấp\nÔng mang hai chai nước\nCon cháu hỏi đi đâu\nBà bảo đi hẹn hò\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Verse 2]\nQuán ngày xưa đã dẹp\nĐường mới chạy ven sông\nBà xin dừng một chút\nChụp tấm hình cho ông\nÔng lấy tay vuốt tóc\nBà bảo cứ để bay\nRồi tựa vào vai ấy\nNhư lần đầu tới đây\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Outro]\nHẹn nhau ở tuổi sáu mươi\nLần sau mình đi đâu nữa?",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 21. Chờ Ông chủ duyệt."
-        },
-        {
-          "v": 2,
-          "loi": "[Verse 1]\nÔng mở ngăn tủ dưới\nTìm bản đồ hồi mới cưới\nCác đường gấp bạc màu\nCòn vòng tròn bà vẽ\nBà xỏ đôi giày vải\nÔng mang hai chai nước\nCon cháu hỏi đi đâu\nBà bảo đi hẹn hò\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Verse 2]\nQuán ngày xưa đã dẹp\nĐường mới chạy ven sông\nBà xin dừng một chút\nChụp tấm hình cho ông\nÔng lấy tay vuốt tóc\nBà bảo cứ để bay\nRồi tựa vào vai ấy\nBảo chụp thêm tấm nữa\n[Chorus]\nHẹn nhau ở tuổi sáu mươi\nChỗ ngày xưa mình chưa kịp tới\nĐường vòng thì mình đi chậm thôi\nBà ngắm mây, tôi nhìn bà cười\nHẹn nhau ở tuổi sáu mươi\nTôi vẫn tới sớm mười phút\nBà cứ sửa tóc thong thả\nChuyến này mình có cả ngày\n[Outro]\nHẹn nhau ở tuổi sáu mươi\nLần sau mình đi đâu nữa?",
-          "nguon": "chatgpt",
-          "luc": "2026-11-22T11:55:00.544Z",
-          "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
-        }
-      ],
-      "loiChon": 2,
-      "styleVersions": [],
-      "styleChon": null,
-      "promptSuno": "",
-      "nhacVersions": [],
-      "nhacChon": null,
-      "diem": {
-        "cauChuyen": null,
-        "diemCham": null,
-        "giaiDieu": null,
-        "banSac": null
-      },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
-      "shorts": "",
-      "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
-      "ghiChu": "Bài số 21 · Jazz waltz. Hai vợ chồng lên đường với tấm bản đồ mua hồi mới cưới.",
-      "promptChatGPT": ""
-    },
-    {
       "id": "NPT-0024",
       "loai": "bai",
       "ten": "Mùa Xuân Từ Bên Kia Cửa",
@@ -2263,35 +2199,43 @@
       "promptChatGPT": ""
     },
     {
-      "id": "NPT-0025",
+      "id": "NPT-0016",
       "loai": "bai",
-      "ten": "Đêm Nay Đừng Nói Chia Tay",
-      "series": "tinh-yeu",
-      "tuan": 12,
+      "ten": "Chậm Một Nhịp",
+      "series": "truong-thanh",
+      "tuan": 11,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
       "trangThai": 1,
       "lichSu": [
         {
           "tu": null,
           "den": 1,
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 23. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 14. Chờ Ông chủ duyệt."
         }
       ],
       "loiVersions": [
         {
           "v": 1,
-          "loi": "[Verse 1]\nAnh đã xếp hai áo\nTúi vẫn mở trên giường\nEm đang gỡ chìa khóa\nRa khỏi vòng chung\nCả hai đều nói được\nNhững điều kia làm sai\nCòn câu làm em sợ\nEm giữ mấy tháng nay\n[Chorus]\nĐêm nay đừng nói chia tay\nCho em nói hết điều em sợ\nEm sợ nhất khi anh ở đây\nMà em chẳng biết anh nghĩ gì\nĐêm nay đừng nói chia tay\nAnh nói đi nếu anh còn muốn\nNgày mai mình chọn đường nào\nCho em nghe thật lòng anh trước\n[Verse 2]\nAnh đặt chìa khóa xuống\nBảo anh cũng từng sợ\nMỗi lần em nói thôi\nAnh tưởng em muốn thế\nEm kéo ghế gần lại\nHai vai chạm nhẹ thôi\nLần đầu trong nhiều tháng\nAnh nghe em nói hết\n[Chorus]\nĐêm nay đừng nói chia tay\nCho em nói hết điều em sợ\nEm sợ nhất khi anh ở đây\nMà em chẳng biết anh nghĩ gì\nĐêm nay đừng nói chia tay\nAnh nói đi nếu anh còn muốn\nNgày mai mình chọn đường nào\nCho em nghe thật lòng anh trước\n[Outro]\nMai mình chọn đường nào\nĐêm nay mình nghe nhau",
+          "loi": "[Verse 1]\nMọi người quay về trái\nTôi quay sang bên phải\nGót giày tôi chạm sàn\nMuộn hơn tiếng đàn vang\nAnh nhìn tôi rồi đếm\nLại từ một, hai, ba\nĐến lần tôi quên bước\nAnh cũng dừng chân mà\n[Chorus]\nChậm một nhịp thôi\nCho tôi kịp nhớ\nChân nào đi trước\nTay nào buông ra\nChậm một nhịp thôi\nNgoài kia cứ vội\nBài này còn dài\nMình cứ tập lại\n[Verse 2]\nTôi treo đôi giày mới\nCạnh tấm bằng ngày xưa\nMấy mươi năm quen giỏi\nNay học lại từ đầu\nTuần sau tôi tới sớm\nĐứng đếm trước gương mờ\nĐến lúc anh bước tới\nTôi cười, xin đếm nhờ\n[Chorus]\nChậm một nhịp thôi\nCho tôi kịp nhớ\nChân nào đi trước\nTay nào buông ra\nChậm một nhịp thôi\nNgoài kia cứ vội\nBài này còn dài\nMình cứ tập lại\n[Outro]\nChậm một nhịp thôi\nLần này tôi dẫn",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 23. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 14. Chờ Ông chủ duyệt."
         }
       ],
       "loiChon": 1,
-      "styleVersions": [],
-      "styleChon": null,
-      "promptSuno": "",
+      "styleVersions": [
+        {
+          "v": 1,
+          "style": "Vietnamese jazz waltz in 3/4, 114 BPM. Female lead, brushed kit, upright bass, warm piano and a small clarinet counterline. Give the verse slightly hesitant accents; make the chorus settle clearly into the three-count. Short piano dance break. End with the singer firmly leading the final phrase.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí soạn Style nháp V1."
+        }
+      ],
+      "styleChon": 1,
+      "promptSuno": "Vietnamese jazz waltz in 3/4, 114 BPM. Female lead, brushed kit, upright bass, warm piano and a small clarinet counterline. Give the verse slightly hesitant accents; make the chorus settle clearly into the three-count. Short piano dance break. End with the singer firmly leading the final phrase.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -2307,24 +2251,24 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 23 · Blues rock. Dành một buổi tối để nói hết điều từng sợ nói.",
+      "ghiChu": "Bài số 14 · Waltz jazz. Bạn nhảy kiên nhẫn đếm lại nhịp cho người mới học.",
       "promptChatGPT": ""
     },
     {
-      "id": "NPT-0026",
+      "id": "NPT-0017",
       "loai": "bai",
-      "ten": "Đừng Hẹn Em Kiếp Sau",
+      "ten": "Đừng Đợi Anh Quên",
       "series": "tinh-yeu",
       "tuan": 12,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
       "trangThai": 1,
       "lichSu": [
         {
           "tu": null,
           "den": 1,
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 24. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 15. Chờ Ông chủ duyệt."
         },
         {
           "tu": 1,
@@ -2336,71 +2280,31 @@
       "loiVersions": [
         {
           "v": 1,
-          "loi": "[Verse 1]\nAnh nói nếu đời khác\nMình sẽ gặp sớm hơn\nSẽ đưa em đi biển\nVào hôm không có giông\nEm nghe anh nói hết\nRồi mở cuốn lịch bàn\nCuối tuần này em rảnh\nAnh xem được tối nào?\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Verse 2]\nAnh bảo để anh tính\nRồi nhìn em rất lâu\nEm tự khoanh thứ Bảy\nViết tên mình vào ô\nEm vẫn đi ăn tối\nVẫn gọi món em mê\nAnh tới thì em đợi\nTới giờ em tự về\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Final Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nNếu hôm đó anh còn chưa biết\nEm có lịch của em rồi",
+          "loi": "[Verse 1]\nEm hỏi anh còn nhớ\nTiệm bánh sát cầu thang\nAnh nhớ ngày quán đóng\nNhớ cả bàn ngoài sân\nEm cười, anh hay thật\nĐến giờ còn nhớ sao\nAnh kéo ghế cho em\nMắt nhìn người qua cầu\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Verse 2]\nAnh kể đã chuyển chỗ\nPhòng mới nhìn ra sông\nEm kể nuôi con chó\nSợ nhất lúc trời giông\nLúc qua đường hai đứa\nVẫn cùng nhìn sang trái\nĐèn xanh lên một lượt\nHai đứa đi hai chiều\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Outro]\nĐừng đợi anh quên\nEm về cẩn thận nhé",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 24. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí lưu lời nháp V1 và Style nháp V1 cho bài số 15. Chờ Ông chủ duyệt."
         },
         {
           "v": 2,
-          "loi": "[Verse 1]\nAnh nói nếu đời khác\nMình sẽ gặp sớm hơn\nSẽ đưa em đi biển\nVào hôm không có giông\nEm nghe anh nói hết\nRồi mở cuốn lịch bàn\nCuối tuần này em rảnh\nAnh xem được tối nào?\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Verse 2]\nAnh bảo để anh tính\nRồi nhìn em rất lâu\nEm tự khoanh thứ Bảy\nViết tên mình vào ô\nEm vẫn đi ăn tối\nVẫn gọi món em mê\nAnh đến, mình ăn chung\nEm đến giờ thì gọi món\n[Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nĐường nhà em qua hai ngã rẽ\nAnh từng đi thuộc cả vòng\nĐừng hẹn em kiếp sau\nEm chỉ xin một tối thôi\nAnh để điện thoại trong túi áo\nMình ngồi nói chuyện với nhau\n[Final Chorus]\nĐừng hẹn em kiếp sau\nTối thứ Bảy anh có rảnh không?\nNếu hôm đó anh còn chưa biết\nEm có lịch của em rồi",
+          "loi": "[Verse 1]\nEm hỏi anh còn nhớ\nTiệm bánh sát cầu thang\nAnh nhớ ngày quán đóng\nNhớ cả bàn ngoài sân\nEm cười, anh hay thật\nĐến giờ còn nhớ sao\nAnh kéo ghế cho em\nMắt nhìn người qua cầu\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Verse 2]\nAnh kể đã chuyển chỗ\nPhòng mới nhìn ra sông\nEm kể nuôi con chó\nSợ nhất lúc trời giông\nTới ngã tư hai đứa\nEm nói xe em kia\nAnh đợi em lên xe\nRồi quay về phía sông\n[Chorus]\nĐừng đợi anh quên\nRồi mới yên lòng em nhé\nAnh giữ một chiều đẹp\nNhư giữ tấm hình xưa\nĐừng đợi anh quên\nĐể biết mình đi được\nMai anh còn có hẹn\nỞ nơi em chưa qua\n[Outro]\nĐừng đợi anh quên\nEm về cẩn thận nhé",
           "nguon": "chatgpt",
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
         }
       ],
       "loiChon": 2,
-      "styleVersions": [],
-      "styleChon": null,
-      "promptSuno": "",
-      "nhacVersions": [],
-      "nhacChon": null,
-      "diem": {
-        "cauChuyen": null,
-        "diemCham": null,
-        "giaiDieu": null,
-        "banSac": null
-      },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
-      "shorts": "",
-      "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
-      "ghiChu": "Bài số 24 · Tango pop. Cô đáp lời hẹn kiếp sau bằng câu hỏi anh có rảnh tối thứ Bảy này không.",
-      "promptChatGPT": ""
-    },
-    {
-      "id": "NPT-0027",
-      "loai": "bai",
-      "ten": "Một Mình Nhưng Không Cô Đơn",
-      "series": "truong-thanh",
-      "tuan": 13,
-      "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
-      "trangThai": 1,
-      "lichSu": [
-        {
-          "tu": null,
-          "den": 1,
-          "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 25. Chờ Ông chủ duyệt."
-        }
-      ],
-      "loiVersions": [
+      "styleVersions": [
         {
           "v": 1,
-          "loi": "[Verse 1]\nTôi mua một vé lẻ\nGhế giữa hàng gần sau\nTay ôm phần bắp nhỏ\nLúc cười chẳng nhìn đâu\nRa ngoài trời còn sáng\nTôi tạt vào hàng quen\nGọi đúng món tôi thích\nChọn bàn nhìn ra đèn\n[Chorus]\nMột mình mà lòng tôi đông vui\nCó bao điều tôi vừa kịp thấy\nCó đoạn phim tôi còn cười hoài\nCó cơn mưa qua vừa đúng lúc\nMột mình nhưng không cô đơn\nTôi kéo dài thêm một con phố\nTới nhà còn muốn kể hôm nay\nTôi đã vui như thế nào\n[Verse 2]\nBạn gọi hỏi đi với\nAi mà nghe vui vậy?\nTôi chỉ cười, hôm nay\nTớ đi chơi với tớ\nTối về tôi treo áo\nBật lại nhạc trong phim\nMở tấm hình chụp phố\nCòn nguyên vệt đèn vàng\n[Chorus]\nMột mình mà lòng tôi đông vui\nCó bao điều tôi vừa kịp thấy\nCó đoạn phim tôi còn cười hoài\nCó cơn mưa qua vừa đúng lúc\nMột mình nhưng không cô đơn\nTôi kéo dài thêm một con phố\nTới nhà còn muốn kể hôm nay\nTôi đã vui như thế nào\n[Outro]\nMột mình nhưng không cô đơn\nMai tôi lại đi đâu đó",
+          "style": "Vietnamese pop ballad, 76 BPM. Warm male baritone, fingerpicked guitar, close piano and gently rising strings. Calm conversational verses, a fuller chorus without heavy percussion. Let one soft rest split the final chorus. Return to the texture of the opening for the goodbye.",
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
-          "ghiChu": "Tí lưu lời nháp V1 cho bài số 25. Chờ Ông chủ duyệt."
+          "ghiChu": "Tí soạn Style nháp V1."
         }
       ],
-      "loiChon": 1,
-      "styleVersions": [],
-      "styleChon": null,
-      "promptSuno": "",
+      "styleChon": 1,
+      "promptSuno": "Vietnamese pop ballad, 76 BPM. Warm male baritone, fingerpicked guitar, close piano and gently rising strings. Calm conversational verses, a fuller chorus without heavy percussion. Let one soft rest split the final chorus. Return to the texture of the opening for the goodbye.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -2416,7 +2320,7 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 25 · Indie soul. Tự đi xem phim và tận hưởng một ngày vui.",
+      "ghiChu": "Bài số 15 · Pop ballad. Gặp người cũ, anh giữ kỷ niệm và vẫn bước tiếp.",
       "promptChatGPT": ""
     },
     {
@@ -2424,9 +2328,9 @@
       "loai": "bai",
       "ten": "Vườn Trên Sân Thượng",
       "series": "do-thi",
-      "tuan": 13,
+      "tuan": 12,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-22T11:55:00.544Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2478,6 +2382,102 @@
       "linkYoutube": "",
       "ngayPhatHanh": "",
       "ghiChu": "Bài số 26 · Folk jazz. Hàng xóm làm quen và chia rau từ khu vườn chung.",
+      "promptChatGPT": ""
+    },
+    {
+      "id": "NPT-0025",
+      "loai": "bai",
+      "ten": "Đêm Nay Đừng Nói Chia Tay",
+      "series": "tinh-yeu",
+      "tuan": 13,
+      "ngayTao": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-28T17:57:35.599Z",
+      "trangThai": 1,
+      "lichSu": [
+        {
+          "tu": null,
+          "den": 1,
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 23. Chờ Ông chủ duyệt."
+        }
+      ],
+      "loiVersions": [
+        {
+          "v": 1,
+          "loi": "[Verse 1]\nAnh đã xếp hai áo\nTúi vẫn mở trên giường\nEm đang gỡ chìa khóa\nRa khỏi vòng chung\nCả hai đều nói được\nNhững điều kia làm sai\nCòn câu làm em sợ\nEm giữ mấy tháng nay\n[Chorus]\nĐêm nay đừng nói chia tay\nCho em nói hết điều em sợ\nEm sợ nhất khi anh ở đây\nMà em chẳng biết anh nghĩ gì\nĐêm nay đừng nói chia tay\nAnh nói đi nếu anh còn muốn\nNgày mai mình chọn đường nào\nCho em nghe thật lòng anh trước\n[Verse 2]\nAnh đặt chìa khóa xuống\nBảo anh cũng từng sợ\nMỗi lần em nói thôi\nAnh tưởng em muốn thế\nEm kéo ghế gần lại\nHai vai chạm nhẹ thôi\nLần đầu trong nhiều tháng\nAnh nghe em nói hết\n[Chorus]\nĐêm nay đừng nói chia tay\nCho em nói hết điều em sợ\nEm sợ nhất khi anh ở đây\nMà em chẳng biết anh nghĩ gì\nĐêm nay đừng nói chia tay\nAnh nói đi nếu anh còn muốn\nNgày mai mình chọn đường nào\nCho em nghe thật lòng anh trước\n[Outro]\nMai mình chọn đường nào\nĐêm nay mình nghe nhau",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 23. Chờ Ông chủ duyệt."
+        }
+      ],
+      "loiChon": 1,
+      "styleVersions": [],
+      "styleChon": null,
+      "promptSuno": "",
+      "nhacVersions": [],
+      "nhacChon": null,
+      "diem": {
+        "cauChuyen": null,
+        "diemCham": null,
+        "giaiDieu": null,
+        "banSac": null
+      },
+      "thumbnail": "",
+      "tieude": "",
+      "mota": "",
+      "shorts": "",
+      "tag": "",
+      "linkYoutube": "",
+      "ngayPhatHanh": "",
+      "ghiChu": "Bài số 23 · Blues rock. Dành một buổi tối để nói hết điều từng sợ nói.",
+      "promptChatGPT": ""
+    },
+    {
+      "id": "NPT-0027",
+      "loai": "bai",
+      "ten": "Một Mình Nhưng Không Cô Đơn",
+      "series": "truong-thanh",
+      "tuan": 13,
+      "ngayTao": "2026-11-22T06:27:01.567Z",
+      "ngayCapNhat": "2026-11-22T06:27:01.567Z",
+      "trangThai": 1,
+      "lichSu": [
+        {
+          "tu": null,
+          "den": 1,
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 25. Chờ Ông chủ duyệt."
+        }
+      ],
+      "loiVersions": [
+        {
+          "v": 1,
+          "loi": "[Verse 1]\nTôi mua một vé lẻ\nGhế giữa hàng gần sau\nTay ôm phần bắp nhỏ\nLúc cười chẳng nhìn đâu\nRa ngoài trời còn sáng\nTôi tạt vào hàng quen\nGọi đúng món tôi thích\nChọn bàn nhìn ra đèn\n[Chorus]\nMột mình mà lòng tôi đông vui\nCó bao điều tôi vừa kịp thấy\nCó đoạn phim tôi còn cười hoài\nCó cơn mưa qua vừa đúng lúc\nMột mình nhưng không cô đơn\nTôi kéo dài thêm một con phố\nTới nhà còn muốn kể hôm nay\nTôi đã vui như thế nào\n[Verse 2]\nBạn gọi hỏi đi với\nAi mà nghe vui vậy?\nTôi chỉ cười, hôm nay\nTớ đi chơi với tớ\nTối về tôi treo áo\nBật lại nhạc trong phim\nMở tấm hình chụp phố\nCòn nguyên vệt đèn vàng\n[Chorus]\nMột mình mà lòng tôi đông vui\nCó bao điều tôi vừa kịp thấy\nCó đoạn phim tôi còn cười hoài\nCó cơn mưa qua vừa đúng lúc\nMột mình nhưng không cô đơn\nTôi kéo dài thêm một con phố\nTới nhà còn muốn kể hôm nay\nTôi đã vui như thế nào\n[Outro]\nMột mình nhưng không cô đơn\nMai tôi lại đi đâu đó",
+          "nguon": "chatgpt",
+          "luc": "2026-11-22T06:27:01.567Z",
+          "ghiChu": "Tí lưu lời nháp V1 cho bài số 25. Chờ Ông chủ duyệt."
+        }
+      ],
+      "loiChon": 1,
+      "styleVersions": [],
+      "styleChon": null,
+      "promptSuno": "",
+      "nhacVersions": [],
+      "nhacChon": null,
+      "diem": {
+        "cauChuyen": null,
+        "diemCham": null,
+        "giaiDieu": null,
+        "banSac": null
+      },
+      "thumbnail": "",
+      "tieude": "",
+      "mota": "",
+      "shorts": "",
+      "tag": "",
+      "linkYoutube": "",
+      "ngayPhatHanh": "",
+      "ghiChu": "Bài số 25 · Indie soul. Tự đi xem phim và tận hưởng một ngày vui.",
       "promptChatGPT": ""
     },
     {
