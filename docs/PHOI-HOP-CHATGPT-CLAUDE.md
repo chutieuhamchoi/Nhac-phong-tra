@@ -14,6 +14,7 @@ Cập nhật 19/11/2026 (mục Shorts 27/11/2026), theo phương án **A – Ph�
 | Storyboard | `anh/<MA_BAI>/storyboard.json` | ChatGPT |
 | Thông tin bàn giao dựng video | GitHub Issue của bài (khối `ban-giao`, nhãn) | ChatGPT ghi; Claude/Actions bình luận kết quả, đổi nhãn |
 | Mã nguồn website, công cụ dựng video, kiểm thử | `assets/`, `index.html`, `tests/` | Claude |
+| Nội dung TikTok: lịch đăng, hook, chú thích, hashtag (`shortVideos[].tiktokLich`, `tiktokMota`; mục TikTok trong `data/ke-hoach.md`) | `data/kho-bai.json`, `data/ke-hoach.md` | ChatGPT. Claude chỉ ghi `tiktokHen`, `tiktokLink`, `linkDrive`, `linkThuMuc` sau khi đăng |
 | Ảnh, MP3, video preview và video hoàn chỉnh | Google Drive, mỗi bài một thư mục `NPT-xxxx/anh/`, `NPT-xxxx/nhac/`, `NPT-xxxx/video/` | ChatGPT (ảnh), chủ kênh (MP3), Claude (video) |
 
 - Website đọc danh sách series từ `data/chu-de.json`. Thêm series mới chỉ cần sửa file này, không phải sửa mã.
