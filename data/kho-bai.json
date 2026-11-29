@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-29T15:35:00.000Z",
+  "capNhat": "2026-11-29T15:50:00.000Z",
   "nextId": 33,
   "bai": [
     {
@@ -10,7 +10,7 @@
       "series": "tuoi-tho",
       "tuan": 1,
       "ngayTao": "2026-11-18T15:06:07.306Z",
-      "ngayCapNhat": "2026-11-29T15:35:00.000Z",
+      "ngayCapNhat": "2026-11-29T15:50:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -84,18 +84,19 @@
           "ketThuc": 130,
           "doan": "Chỉ muốn về nhà... ăn một bữa cơm thôi / Nghe mẹ hỏi: “Hôm nay con có mệt?” / Nghe tiếng cha ho khẽ ngoài hiên vắng / Mà thấy lòng... bình yên đến lạ thường / Chỉ muốn về nhà... chẳng cần phải mạnh mẽ / Được làm đứa con bé nhỏ ngày xưa / Dẫu ngoài kia bao nhiêu điều giông bão / Về đến nhà... là hết những ngày mưa",
           "file": "Nhac_Phong_Tra/NPT-0001/video/short-01.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/10X6fNKS-ObMS-P7iNW_bBK4pC1BhmcPh/view",
           "tieude": "Chỉ muốn về nhà… ăn một bữa cơm thôi | Có Những Ngày Chỉ Muốn Về Nhà #Shorts",
           "mota": "Những ngày mệt mỏi giữa phố, chỉ mong được về nhà ăn một bữa cơm, nghe mẹ hỏi \"Hôm nay con có mệt?\".\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=aV9Z0ukc9vo\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #CoNhungNgayChiMuonVeNha #NhacPhongTra",
           "lichDang": "2026-11-28T19:30",
           "linkYoutube": "https://www.youtube.com/shorts/w-eVpo1_ZUM",
           "ngayDang": "2026-11-28",
           "ghiChu": "Tèo dựng 26/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0001/short-01.json · 1080×1920, 32.5 s, phụ đề lời. Tèo tải lên 27/11/2026 23:30 (Ông chủ chọn file), hẹn giờ công khai 19:30 28/11/2026 (GMT+7): 13 thẻ, Tiếng Việt, danh mục Nhạc, nhãn AI = Có, không dành cho trẻ em, danh sách phát Tuổi Thơ – Quê Nhà | Nhạc Phòng Trà Hoài Niệm (lỡ tích thêm \"Đi xe\", đã bỏ ngay).",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-11-30T12:00",
           "tiktokHen": "x",
           "tiktokLink": "",
-          "tiktokMota": "Chỉ muốn về nhà… ăn một bữa cơm thôi | Có Những Ngày Chỉ Muốn Về Nhà\nNhững ngày mệt mỏi giữa phố, chỉ mong được về nhà ăn một bữa cơm, nghe mẹ hỏi \"Hôm nay con có mệt?\".\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #CoNhungNgayChiMuonVeNha #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Chỉ muốn về nhà… ăn một bữa cơm thôi | Có Những Ngày Chỉ Muốn Về Nhà\nNhững ngày mệt mỏi giữa phố, chỉ mong được về nhà ăn một bữa cơm, nghe mẹ hỏi \"Hôm nay con có mệt?\".\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #CoNhungNgayChiMuonVeNha #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1p-CCm9sT78GHcokO4cDTy6LKEJHyp8n2"
         },
         {
           "ma": "NPT-0001-S2",
@@ -103,18 +104,19 @@
           "ketThuc": 236,
           "doan": "Con muốn về nhà... ngay lúc này mẹ ơi / Muốn ôm mẹ như ngày còn thơ bé / Muốn nghe cha nói đôi lời trách nhẹ / “Đi đâu mà... lâu quá chẳng về thăm?” / Con muốn về nhà... khi vẫn còn có thể / Khi mái đầu cha chưa bạc thêm nhiều / Khi bàn tay mẹ vẫn còn hơi ấm / Để nói rằng... con thương mẹ biết bao",
           "file": "Nhac_Phong_Tra/NPT-0001/video/short-02.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1mqxQEBcisSkzgCbx3A-LYfgGxC9Z9AAv/view",
           "tieude": "Con muốn về nhà… khi vẫn còn có thể | Có Những Ngày Chỉ Muốn Về Nhà #Shorts",
           "mota": "Con muốn về nhà khi mái đầu cha chưa bạc thêm, khi bàn tay mẹ vẫn còn hơi ấm – để nói rằng con thương mẹ biết bao.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=aV9Z0ukc9vo\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #CoNhungNgayChiMuonVeNha #NhacPhongTra",
           "lichDang": "2026-11-30T12:00",
           "linkYoutube": "https://www.youtube.com/shorts/hUqv-2lq1FM",
           "ngayDang": "2026-11-30",
           "ghiChu": "Tèo dựng 27/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0001/short-02.json · 1080×1920, 32.9 s, phụ đề lời. Mốc khớp giai điệu với điệp khúc S1 đã căn (hoặc mốc khóa trong storyboard). Chờ Ông chủ duyệt preview trước khi hẹn giờ. Tèo tải lên 28/11, hẹn giờ 2026-11-30 12:00.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-03T12:00",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Con muốn về nhà… khi vẫn còn có thể | Có Những Ngày Chỉ Muốn Về Nhà\nCon muốn về nhà khi mái đầu cha chưa bạc thêm, khi bàn tay mẹ vẫn còn hơi ấm – để nói rằng con thương mẹ biết bao.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #CoNhungNgayChiMuonVeNha #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Con muốn về nhà… khi vẫn còn có thể | Có Những Ngày Chỉ Muốn Về Nhà\nCon muốn về nhà khi mái đầu cha chưa bạc thêm, khi bàn tay mẹ vẫn còn hơi ấm – để nói rằng con thương mẹ biết bao.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #CoNhungNgayChiMuonVeNha #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1p-CCm9sT78GHcokO4cDTy6LKEJHyp8n2"
         }
       ]
     },
@@ -125,7 +127,7 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-19T16:58:35.936Z",
-      "ngayCapNhat": "2026-11-29T15:35:00.000Z",
+      "ngayCapNhat": "2026-11-29T15:50:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -276,18 +278,19 @@
           "ketThuc": 199.5,
           "doan": "Hay là mình yêu nhau lại từ đầu / Không phải vì tình yêu xưa đã hết / Mà vì sau bao nhiêu năm tháng / Anh vẫn muốn em rung động vì anh / Hay là mình yêu nhau lại từ đầu / Để mỗi ngày đều là ngày đáng nhớ / Dẫu mai này mình già đi nữa / Anh vẫn muốn hẹn hò cùng em",
           "file": "Nhac_Phong_Tra/NPT-0002/video/short-01.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1fgIYsCZojra1xLgItXOgA_vCaf4cu8_r/view",
           "tieude": "Dẫu mai này mình già đi nữa | Yêu Nhau Lại Từ Đầu #Shorts",
           "mota": "Có bao lâu rồi mình chưa hẹn hò như ngày đầu? Dẫu mai này mình già đi nữa, anh vẫn muốn hẹn hò cùng em.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=gM4ctyrqMK4\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #YeuNhauLaiTuDau #NhacPhongTra",
           "lichDang": "2026-12-01T19:30",
           "linkYoutube": "https://www.youtube.com/shorts/mL6Mknp3jKg",
           "ngayDang": "2026-12-01",
           "ghiChu": "Tèo dựng 26/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0002/short-01.json · 1080×1920, 31.7 s, phụ đề lời. Tèo tải lên 28/11/2026 00:35 (Ông chủ chọn file), hẹn giờ công khai 19:30 01/12/2026 (GMT+7): 12 thẻ, Tiếng Việt, danh mục Nhạc, nhãn AI = Có, không dành cho trẻ em, danh sách phát Tình Yêu – Nhạc Phòng Trà.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-01T19:30",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Dẫu mai này mình già đi nữa | Yêu Nhau Lại Từ Đầu\nCó bao lâu rồi mình chưa hẹn hò như ngày đầu? Dẫu mai này mình già đi nữa, anh vẫn muốn hẹn hò cùng em.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #YeuNhauLaiTuDau #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Dẫu mai này mình già đi nữa | Yêu Nhau Lại Từ Đầu\nCó bao lâu rồi mình chưa hẹn hò như ngày đầu? Dẫu mai này mình già đi nữa, anh vẫn muốn hẹn hò cùng em.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #YeuNhauLaiTuDau #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1w6lvUnnw0XI4MX6fAqYEdTBWre616hKp"
         },
         {
           "ma": "NPT-0002-S2",
@@ -295,18 +298,19 @@
           "ketThuc": 92.4,
           "doan": "Hay là mình yêu nhau lại từ đầu / Lại hẹn hò như ngày xưa em nhé / Lại nắm tay qua từng con phố / Lại thấy tim mình bối rối vì nhau / Hay là mình yêu nhau lại từ đầu / Bỏ sau lưng những lo toan thường nhật / Chẳng cần điều gì xa xôi lắm / Chỉ cần em cười, và nói: “Đi thôi anh!”",
           "file": "Nhac_Phong_Tra/NPT-0002/video/short-02.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1BCxuwTv1tDWJ68V0LdMAJagmOKFzN63j/view",
           "tieude": "Chỉ cần em cười, và nói: “Đi thôi anh!” | Yêu Nhau Lại Từ Đầu #Shorts",
           "mota": "Chẳng cần điều gì xa xôi, chỉ cần một lần hẹn hò như ngày đầu – và nụ cười của em.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=gM4ctyrqMK4\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #YeuNhauLaiTuDau #NhacPhongTra",
           "lichDang": "2026-12-03T19:30",
           "linkYoutube": "https://www.youtube.com/shorts/Q8CbwrgChOM",
           "ngayDang": "2026-12-03",
           "ghiChu": "Tèo dựng 27/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0002/short-02.json · 1080×1920, 32.0 s, phụ đề lời. Mốc khớp giai điệu với điệp khúc S1 đã căn (hoặc mốc khóa trong storyboard). Chờ Ông chủ duyệt preview trước khi hẹn giờ. Tèo tải lên 28/11, hẹn giờ 2026-12-03 19:30.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-05T12:00",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Chỉ cần em cười, và nói: “Đi thôi anh!” | Yêu Nhau Lại Từ Đầu\nChẳng cần điều gì xa xôi, chỉ cần một lần hẹn hò như ngày đầu – và nụ cười của em.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #YeuNhauLaiTuDau #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Chỉ cần em cười, và nói: “Đi thôi anh!” | Yêu Nhau Lại Từ Đầu\nChẳng cần điều gì xa xôi, chỉ cần một lần hẹn hò như ngày đầu – và nụ cười của em.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #YeuNhauLaiTuDau #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1w6lvUnnw0XI4MX6fAqYEdTBWre616hKp"
         }
       ]
     },
@@ -317,7 +321,7 @@
       "series": "tinh-yeu",
       "tuan": 1,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T15:35:00.000Z",
+      "ngayCapNhat": "2026-11-29T15:50:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -477,18 +481,19 @@
           "ketThuc": 175,
           "doan": "Lúc nào anh cũng bận / Lúc nào em cũng chờ / Em muốn có anh bên em / Trước khi ngày đã cạn / Mình còn thương nhau mà anh / Dành cho nhau một tối nhé / Để em hỏi anh có mệt không / Để anh hỏi em có buồn không",
           "file": "Nhac_Phong_Tra/NPT-0003/video/short-01.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1U7oqeIa3be8FpigO_3bXZfOy883D2f-_/view",
           "tieude": "Để em hỏi anh có mệt không | Lúc Nào Anh Cũng Bận #Shorts",
           "mota": "Một người vợ vẫn mong chồng về sau những ngày anh bận. Cô chỉ mong hai người dành cho nhau một tối để hỏi han và nghe nhau nói.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=mDeTht2Utls\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #LucNaoAnhCungBan #NhacPhongTra",
           "lichDang": "2026-11-30T19:30",
           "linkYoutube": "https://www.youtube.com/shorts/Yyf8mlHItzE",
           "ngayDang": "2026-11-30",
           "ghiChu": "Tèo dựng 26/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0003/short-01.json · 1080×1920, 31.0 s, phụ đề lời. Tèo tải lên 28/11/2026 00:15 (Ông chủ chọn file), hẹn giờ công khai 19:30 30/11/2026 (GMT+7): 12 thẻ, Tiếng Việt, danh mục Nhạc, nhãn AI = Có, không dành cho trẻ em, danh sách phát Tình Yêu – Nhạc Phòng Trà.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-01T12:00",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Để em hỏi anh có mệt không | Lúc Nào Anh Cũng Bận\nMột người vợ vẫn mong chồng về sau những ngày anh bận. Cô chỉ mong hai người dành cho nhau một tối để hỏi han và nghe nhau nói.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #LucNaoAnhCungBan #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Để em hỏi anh có mệt không | Lúc Nào Anh Cũng Bận\nMột người vợ vẫn mong chồng về sau những ngày anh bận. Cô chỉ mong hai người dành cho nhau một tối để hỏi han và nghe nhau nói.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #LucNaoAnhCungBan #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1giE74iuRKrjT51lNn6xWEtUZtDMsdtWk"
         },
         {
           "ma": "NPT-0003-S2",
@@ -496,18 +501,19 @@
           "ketThuc": 91.2,
           "doan": "Lúc nào anh cũng bận / Lúc nào em cũng chờ / Anh để dành cho em / Phần cuối của mỗi ngày / Đến khi anh về nhà / Hai đứa chẳng còn sức nói / Mình vẫn nằm cạnh nhau / Sao em thấy xa anh quá?",
           "file": "Nhac_Phong_Tra/NPT-0003/video/short-02.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1YfYcMoAQdwWtplurDIn1ImaZskPADTke/view",
           "tieude": "Sao em thấy xa anh quá? | Lúc Nào Anh Cũng Bận #Shorts",
           "mota": "Lúc nào anh cũng bận, lúc nào em cũng chờ. Mình vẫn nằm cạnh nhau, sao em thấy xa anh quá?\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=mDeTht2Utls\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #LucNaoAnhCungBan #NhacPhongTra",
           "lichDang": "2026-12-03T12:00",
           "linkYoutube": "https://www.youtube.com/shorts/aX-rZyOtxl0",
           "ngayDang": "2026-12-03",
           "ghiChu": "Tèo dựng 27/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0003/short-02.json · 1080×1920, 31.4 s, phụ đề lời. Mốc khớp giai điệu với điệp khúc S1 đã căn (hoặc mốc khóa trong storyboard). Chờ Ông chủ duyệt preview trước khi hẹn giờ. Tèo tải lên 28/11, hẹn giờ 2026-12-03 12:00.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-04T19:30",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Sao em thấy xa anh quá? | Lúc Nào Anh Cũng Bận\nLúc nào anh cũng bận, lúc nào em cũng chờ. Mình vẫn nằm cạnh nhau, sao em thấy xa anh quá?\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #LucNaoAnhCungBan #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Sao em thấy xa anh quá? | Lúc Nào Anh Cũng Bận\nLúc nào anh cũng bận, lúc nào em cũng chờ. Mình vẫn nằm cạnh nhau, sao em thấy xa anh quá?\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #LucNaoAnhCungBan #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1giE74iuRKrjT51lNn6xWEtUZtDMsdtWk"
         }
       ]
     },
@@ -518,7 +524,7 @@
       "series": "tinh-yeu",
       "tuan": 1,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T15:35:00.000Z",
+      "ngayCapNhat": "2026-11-29T15:50:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -659,18 +665,19 @@
           "ketThuc": 105.5,
           "doan": "Em đã thôi kể về anh / Từ bao giờ em chẳng nhớ / Có hôm nhắc chuyện ngày xưa / Em cười như vừa nghe kể / Em đã thôi kể về anh / Mà còn bao điều để nói / Dạo này em thấy mình vui / Vậy thôi mà em muốn kể",
           "file": "Nhac_Phong_Tra/NPT-0004/video/short-01.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1tn0lnk0Az3woLNABs0sTHSRFNcQNq6X_/view",
           "tieude": "Em cười như vừa nghe kể | Em Đã Thôi Kể Về Anh #Shorts",
           "mota": "Buổi chiều ở quán quen, cô kể đủ chuyện nhỏ trong đời mình và chợt nhận ra đã lâu rồi không còn nhắc đến người cũ. Không còn đau, chỉ thấy nhẹ nhõm.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=53CRqEMaMVg\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #EmDaThoiKeVeAnh #NhacPhongTra",
           "lichDang": "2026-11-29T19:30",
           "linkYoutube": "https://www.youtube.com/shorts/e6C5P0RC5-M",
           "ngayDang": "2026-11-29",
           "ghiChu": "Tèo dựng 26/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0004/short-01.json · 1080×1920, 31.0 s, phụ đề lời. Tèo tải lên 27/11/2026 23:45 (Ông chủ chọn file), hẹn giờ công khai 19:30 29/11/2026 (GMT+7): 12 thẻ, Tiếng Việt, danh mục Nhạc, nhãn AI = Có, không dành cho trẻ em, danh sách phát Tình Yêu – Nhạc Phòng Trà. YouTube tự thêm vào danh sách \"Đi xe\", Tèo đã bỏ.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-11-30T19:30",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Em cười như vừa nghe kể | Em Đã Thôi Kể Về Anh\nBuổi chiều ở quán quen, cô kể đủ chuyện nhỏ trong đời mình và chợt nhận ra đã lâu rồi không còn nhắc đến người cũ. Không còn đau, chỉ thấy nhẹ nhõm.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmDaThoiKeVeAnh #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Em cười như vừa nghe kể | Em Đã Thôi Kể Về Anh\nBuổi chiều ở quán quen, cô kể đủ chuyện nhỏ trong đời mình và chợt nhận ra đã lâu rồi không còn nhắc đến người cũ. Không còn đau, chỉ thấy nhẹ nhõm.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmDaThoiKeVeAnh #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1HmaFJZMXZBBJbVEWfmSDS02FislBlGex"
         },
         {
           "ma": "NPT-0004-S2",
@@ -678,18 +685,19 @@
           "ketThuc": 164.4,
           "doan": "Em từng nghĩ đến một ngày / Nghe tên anh lòng chẳng đau / Hóa ra ngày ấy tới rồi / Bình thường như bao ngày khác / Em đã thôi kể về anh / Từ bao giờ em chẳng nhớ / Mình từng thương nhau nhiều lắm / Nhắc lại em vẫn thấy vui",
           "file": "Nhac_Phong_Tra/NPT-0004/video/short-02.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1P_9ez3XYsHvhL-gTkIKZUS_eBYod795E/view",
           "tieude": "Hóa ra ngày ấy tới rồi | Em Đã Thôi Kể Về Anh #Shorts",
           "mota": "Em từng nghĩ đến một ngày nghe tên anh lòng chẳng đau. Hóa ra ngày ấy tới rồi – bình thường như bao ngày khác.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=53CRqEMaMVg\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #EmDaThoiKeVeAnh #NhacPhongTra",
           "lichDang": "2026-12-02T12:00",
           "linkYoutube": "https://www.youtube.com/shorts/4DHvBGD88bA",
           "ngayDang": "2026-12-02",
           "ghiChu": "Tèo dựng 27/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0004/short-02.json · 1080×1920, 30.6 s, phụ đề lời. Mốc khớp giai điệu với điệp khúc S1 đã căn (hoặc mốc khóa trong storyboard). Chờ Ông chủ duyệt preview trước khi hẹn giờ. Tèo tải lên 28/11, hẹn giờ 2026-12-02 12:00.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-04T12:00",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Hóa ra ngày ấy tới rồi | Em Đã Thôi Kể Về Anh\nEm từng nghĩ đến một ngày nghe tên anh lòng chẳng đau. Hóa ra ngày ấy tới rồi – bình thường như bao ngày khác.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmDaThoiKeVeAnh #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Hóa ra ngày ấy tới rồi | Em Đã Thôi Kể Về Anh\nEm từng nghĩ đến một ngày nghe tên anh lòng chẳng đau. Hóa ra ngày ấy tới rồi – bình thường như bao ngày khác.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmDaThoiKeVeAnh #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1HmaFJZMXZBBJbVEWfmSDS02FislBlGex"
         }
       ]
     },
@@ -700,7 +708,7 @@
       "series": "do-thi",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T15:35:00.000Z",
+      "ngayCapNhat": "2026-11-29T15:50:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -831,18 +839,19 @@
           "ketThuc": 89.6,
           "doan": "Điệp khúc đầu: «Tháng mười hai có hẹn» → «Nhẹ như hẹn ngày mai»",
           "file": "Nhac_Phong_Tra/NPT-0005/video/short-01.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1HaX6ekm8x0EqkuO2fMsspk_xJ8HrVDTR/view",
           "tieude": "Chỉ mình em nhớ thôi | Tháng Mười Hai Có Hẹn #Shorts",
           "mota": "Lời hẹn tháng Mười Hai năm ấy, giờ chỉ còn mình em nhớ.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=W_TeVjkJDd4\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #ThangMuoiHaiCoHen #NhacPhongTra",
           "lichDang": "2026-11-29T12:00",
           "linkYoutube": "https://www.youtube.com/shorts/3BWkn-Pf6Wk",
           "ngayDang": "2026-11-29",
           "ghiChu": "Tèo dựng 28/11, 38,6 s. Cảnh: canh-04 (cô bên cửa kính) → ghế trống đối diện → canh-05 ánh mắt → canh-02. Chờ Ông chủ duyệt rồi tải lên. Tèo tải lên 28/11, hẹn giờ 2026-11-29 12:00.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-02T12:00",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Chỉ mình em nhớ thôi | Tháng Mười Hai Có Hẹn\nLời hẹn tháng Mười Hai năm ấy, giờ chỉ còn mình em nhớ.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #ThangMuoiHaiCoHen #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Chỉ mình em nhớ thôi | Tháng Mười Hai Có Hẹn\nLời hẹn tháng Mười Hai năm ấy, giờ chỉ còn mình em nhớ.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #ThangMuoiHaiCoHen #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1NFy83ABpXNS234ov8S0vE5izxEELYcxP"
         },
         {
           "ma": "NPT-0005-S2",
@@ -850,18 +859,19 @@
           "ketThuc": 183,
           "doan": "Bridge «Hôm ấy nếu anh im lặng» → nửa đầu điệp khúc cuối «Em nhớ rồi em về»",
           "file": "Nhac_Phong_Tra/NPT-0005/video/short-02.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1_TR2RMc-cxGNo8WkPHXuQYNxQTE93Gmq/view",
           "tieude": "Em tin câu ấy qua mấy mùa đông | Tháng Mười Hai Có Hẹn #Shorts",
           "mota": "Anh nói một câu cho em đỡ buồn, và em đã tin câu ấy qua mấy mùa đông.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=W_TeVjkJDd4\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #ThangMuoiHaiCoHen #NhacPhongTra",
           "lichDang": "2026-12-02T19:30",
           "linkYoutube": "https://www.youtube.com/shorts/vG38MH2f3M4",
           "ngayDang": "2026-12-02",
           "ghiChu": "Tèo dựng 28/11, 38,6 s. Cảnh: canh-08 hồi tưởng chia tay → canh-03 người ở cửa → canh-09 cô cầm cà phê → canh-10 ven hồ lên đèn. Chờ Ông chủ duyệt rồi tải lên. Tèo tải lên 28/11, hẹn giờ 2026-12-02 19:30.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-05T19:30",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Em tin câu ấy qua mấy mùa đông | Tháng Mười Hai Có Hẹn\nAnh nói một câu cho em đỡ buồn, và em đã tin câu ấy qua mấy mùa đông.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #ThangMuoiHaiCoHen #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Em tin câu ấy qua mấy mùa đông | Tháng Mười Hai Có Hẹn\nAnh nói một câu cho em đỡ buồn, và em đã tin câu ấy qua mấy mùa đông.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #ThangMuoiHaiCoHen #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1NFy83ABpXNS234ov8S0vE5izxEELYcxP"
         }
       ]
     },
@@ -872,7 +882,7 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T15:35:00.000Z",
+      "ngayCapNhat": "2026-11-29T15:50:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -1010,18 +1020,19 @@
           "ketThuc": 91.6,
           "doan": "Điệp khúc đầu «Mưa qua ô cửa sổ» → «Em mất anh thật rồi»",
           "file": "Nhac_Phong_Tra/NPT-0010/video/short-01.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1MaaKCcPxDkiXGe1RLAcUkSXpGcfRVefT/view",
           "tieude": "Về đến nhà em mới khóc | Mưa Qua Ô Cửa Sổ #Shorts",
           "mota": "Em thấy ngày xưa của mình đi qua trong tay người khác. Về đến nhà em mới khóc.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=0gZRtb5fNiA\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #MuaQuaOCuaSo #NhacPhongTra",
           "lichDang": "2026-12-04T19:30",
           "linkYoutube": "https://www.youtube.com/shorts/RpGIEJdwXGs",
           "ngayDang": "2026-12-04",
           "ghiChu": "Tèo dựng 29/11, 32,2 s. Cảnh: canh-05 → canh-06 → canh-07 → canh-08 («Về đến nhà em mới khóc»). Tèo tải lên 29/11, hẹn giờ 2026-12-04 19:30.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-02T19:30",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Về đến nhà em mới khóc | Mưa Qua Ô Cửa Sổ\nEm thấy ngày xưa của mình đi qua trong tay người khác. Về đến nhà em mới khóc.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #MuaQuaOCuaSo #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Về đến nhà em mới khóc | Mưa Qua Ô Cửa Sổ\nEm thấy ngày xưa của mình đi qua trong tay người khác. Về đến nhà em mới khóc.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #MuaQuaOCuaSo #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/11CWPMLLSL4lW7hFiiSTLt_P5RvmRVva_"
         },
         {
           "ma": "NPT-0010-S2",
@@ -1029,18 +1040,19 @@
           "ketThuc": 170.6,
           "doan": "Bridge «Bao lần anh về muộn» → «Đi qua trong tay người khác»",
           "file": "Nhac_Phong_Tra/NPT-0010/video/short-02.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1GY9clegFvcurTJ3yL9W6kVc_q7SkT6mO/view",
           "tieude": "Anh vẫn có thời gian | Mưa Qua Ô Cửa Sổ #Shorts",
           "mota": "Bao lần anh về muộn, em cứ nghĩ anh bận. Chiều ấy em mới hiểu: anh vẫn có thời gian.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=0gZRtb5fNiA\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #MuaQuaOCuaSo #NhacPhongTra",
           "lichDang": "2026-12-05T19:30",
           "linkYoutube": "",
           "ngayDang": "",
           "ghiChu": "Tèo dựng 29/11, 32,2 s. Cảnh: canh-10 cận mặt → canh-02 lia từ cô sang cặp đôi ngoài kính → canh-11 → canh-03. 29/11: tải lên bị YouTube chặn vì kênh chạm giới hạn tải lên trong ngày → tải lại 30/11.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-06T12:00",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Anh vẫn có thời gian | Mưa Qua Ô Cửa Sổ\nBao lần anh về muộn, em cứ nghĩ anh bận. Chiều ấy em mới hiểu: anh vẫn có thời gian.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #MuaQuaOCuaSo #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Anh vẫn có thời gian | Mưa Qua Ô Cửa Sổ\nBao lần anh về muộn, em cứ nghĩ anh bận. Chiều ấy em mới hiểu: anh vẫn có thời gian.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #MuaQuaOCuaSo #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/11CWPMLLSL4lW7hFiiSTLt_P5RvmRVva_"
         }
       ]
     },
@@ -1193,7 +1205,7 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T15:35:00.000Z",
+      "ngayCapNhat": "2026-11-29T15:50:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -1346,11 +1358,12 @@
           "linkYoutube": "https://www.youtube.com/shorts/PLzqyIbkgu8",
           "ngayDang": "2026-11-27",
           "ghiChu": "Tèo dựng 26/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0008/short-01.json · 1080×1920, 32.5 s, phụ đề lời. Tèo đăng công khai 27/11/2026 15:20 (Ông chủ chọn file): 13 thẻ, Tiếng Việt, danh mục Nhạc, nhãn AI = Có, không dành cho trẻ em, danh sách phát Tình Yêu – Nhạc Phòng Trà, mô tả có link MV. Chưa gắn \"video liên quan\" vì YouTube yêu cầu xác minh kênh một lần (Ông chủ làm).",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-11-29T22:25",
           "tiktokHen": "x",
           "tiktokLink": "",
-          "tiktokMota": "Chiều nay em khẽ buông tay anh | Em Thuộc Về Biển\nCô khẽ buông tay người mình thương bên biển, vẫn mong một tiếng gọi níu lại. Em thuộc về biển, còn anh thuộc về ai?\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmThuocVeBien #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Chiều nay em khẽ buông tay anh | Em Thuộc Về Biển\nCô khẽ buông tay người mình thương bên biển, vẫn mong một tiếng gọi níu lại. Em thuộc về biển, còn anh thuộc về ai?\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmThuocVeBien #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1qodOFIA_rhGT6QWwyZBzKYrfmziLTM1z"
         },
         {
           "ma": "NPT-0008-S2",
@@ -1358,18 +1371,19 @@
           "ketThuc": 172.2,
           "doan": "Ngày trước sóng ồn đến thế / Anh gọi khẽ, em vẫn nghe / Chiều nay em nghe rõ sóng / Mà chẳng nghe anh gọi em / Em đi xa dần tiếng sóng / Vẫn mong anh gọi lại",
           "file": "Nhac_Phong_Tra/NPT-0008/video/short-02.mp4",
-          "linkDrive": "",
+          "linkDrive": "https://drive.google.com/file/d/1GxFBFQE973FCF1nbc7lYJHi4e1_wbTvg/view",
           "tieude": "Mà chẳng nghe anh gọi em | Em Thuộc Về Biển #Shorts",
           "mota": "Chiều nay em nghe rõ sóng, mà chẳng nghe anh gọi em. Em đi xa dần tiếng sóng, vẫn mong anh gọi lại.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=cTFc99A1xIE\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #EmThuocVeBien #NhacPhongTra",
           "lichDang": "2026-12-01T12:00",
           "linkYoutube": "https://www.youtube.com/shorts/wTpBB12Xm30",
           "ngayDang": "2026-12-01",
           "ghiChu": "Tèo dựng 27/11/2026 bằng cong-cu/dung_short.py từ anh/NPT-0008/short-02.json · 1080×1920, 37.0 s, phụ đề lời. Mốc khớp giai điệu với điệp khúc S1 đã căn (hoặc mốc khóa trong storyboard). Chờ Ông chủ duyệt preview trước khi hẹn giờ. Ghép 2 đoạn 99.8–126.4 s và 161.0–172.2 s, nối mềm 0,8 s, bỏ gian tấu để dưới 45 s. Tèo tải lên 28/11, hẹn giờ 2026-12-01 12:00.",
-          "luc": "2026-11-29T15:35:00.000Z",
+          "luc": "2026-11-29T15:50:00.000Z",
           "tiktokLich": "2026-12-03T19:30",
           "tiktokHen": "",
           "tiktokLink": "",
-          "tiktokMota": "Mà chẳng nghe anh gọi em | Em Thuộc Về Biển\nChiều nay em nghe rõ sóng, mà chẳng nghe anh gọi em. Em đi xa dần tiếng sóng, vẫn mong anh gọi lại.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmThuocVeBien #nhacviet #nhactamtrang #nhachaymoingay"
+          "tiktokMota": "Mà chẳng nghe anh gọi em | Em Thuộc Về Biển\nChiều nay em nghe rõ sóng, mà chẳng nghe anh gọi em. Em đi xa dần tiếng sóng, vẫn mong anh gọi lại.\nNghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill.\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #EmThuocVeBien #nhacviet #nhactamtrang #nhachaymoingay",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1qodOFIA_rhGT6QWwyZBzKYrfmziLTM1z"
         }
       ]
     },

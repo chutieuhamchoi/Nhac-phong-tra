@@ -244,3 +244,5 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .song-links .lk.tk{background:#111;color:#fff;border-color:#111}
 label.chk{display:flex;align-items:center;gap:.4rem;flex-direction:row;font-weight:500;margin:.3rem 0}
 label.chk input{width:auto;margin:0}
+.sc-file{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;justify-content:space-between;margin-top:.4rem;font-size:.9em}
+.sc-file .btns-file{display:flex;gap:.3rem;flex-wrap:wrap}

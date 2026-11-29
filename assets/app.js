@@ -533,11 +533,25 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
         </div>
         <label class="chk"><input type="checkbox" data-sv="${i}" data-k="tiktokHen" ${x.tiktokHen ? 'checked' : ''}> Đã tải lên TikTok (đăng ngay hoặc đã hẹn giờ)</label>
         <label>Chú thích TikTok <span class="cnt">${mota.length}/4000</span> <button type="button" class="mini" data-chep-tk="${i}">📋 Chép</button><textarea data-sv="${i}" data-k="tiktokMota" rows="5">${esc(mota)}</textarea></label>
-        <div class="sc-kt"><div><small>File</small>${esc(x.file) || '—'}</div><div><small>Đoạn nhạc</small>${gioClip(x.batDau)} – ${gioClip(x.ketThuc)}</div></div>
+        <div class="sc-file">
+          <span><small>File</small> ${esc(x.file) || '—'} · ${gioClip(x.batDau)} – ${gioClip(x.ketThuc)}</span>
+          <span class="btns-file">
+            <button type="button" class="mini" data-thu-muc="${i}" ${linkOk(x.linkThuMuc) ? '' : 'disabled'} title="Mở thư mục video của bài trên Google Drive">📂 Mở thư mục</button>
+            <button type="button" class="mini" data-mo-file="${i}" ${linkOk(x.linkDrive) ? '' : 'disabled'} title="Mở file Short trên Google Drive (tải về để đăng từ điện thoại)">▶ Mở file</button>
+            <button type="button" class="mini" data-chep-dd="${i}" ${x.file ? '' : 'disabled'} title="Chép đường dẫn trên máy để dán vào ô Tên tệp khi chọn file">📋 Chép đường dẫn</button>
+          </span>
+        </div>
       </div>`;
     }).join('') : '<p class="hint">Chưa có Short nào để đăng TikTok. Mỗi MV có 2 Short (S1, S2), đăng lại lên TikTok theo kế hoạch.</p>';
   }
   $('#d-ds-tiktok').addEventListener('click', e => {
+    const sv = bai.shortVideos || [], d = e.target.dataset;
+    if (d.thuMuc !== undefined) { e.preventDefault(); const u = (sv[+d.thuMuc] || {}).linkThuMuc; if (linkOk(u)) window.open(u, '_blank', 'noopener'); return; }
+    if (d.moFile !== undefined) { e.preventDefault(); const u = (sv[+d.moFile] || {}).linkDrive; if (linkOk(u)) window.open(u, '_blank', 'noopener'); return; }
+    if (d.chepDd !== undefined) {
+      e.preventDefault(); const f = (sv[+d.chepDd] || {}).file || '', dd = 'G:\\My Drive\\' + f.replace(/\//g, '\\');
+      (navigator.clipboard ? navigator.clipboard.writeText(dd) : Promise.reject()).then(() => toast('Đã chép: ' + dd), () => toast(dd)); return;
+    }
     const m = e.target.dataset.moTk, c = e.target.dataset.chepTk;
     if (m !== undefined) { e.preventDefault(); const u = $(`[data-sv="${m}"][data-k="tiktokLink"]`, dlg).value.trim(); if (linkOk(u)) window.open(u, '_blank', 'noopener'); }
     if (c !== undefined) { e.preventDefault(); const t = $(`[data-sv="${c}"][data-k="tiktokMota"]`, dlg).value; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Đã chép chú thích TikTok'), () => toast('Không chép được, hãy bôi đen và chép tay')); }

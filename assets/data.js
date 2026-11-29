@@ -268,18 +268,19 @@
      batDau/ketThuc: giây trên MP3 gốc. ngayDang rỗng = đã dựng, chưa đăng.
      mota: mô tả riêng của Short; lichDang: lịch đăng dự kiến hoặc giờ hẹn công khai "YYYY-MM-DDTHH:mm" (giờ VN), thêm 27/11/2026.
      TikTok (thêm 29/11/2026, kênh @nhac_phongtra_chill): tiktokLich "YYYY-MM-DDTHH:mm" giờ VN, tiktokHen "x" = đã tải lên TikTok
-     (hẹn giờ hoặc đăng ngay), tiktokLink link bài TikTok, tiktokMota chú thích TikTok. */
+     (hẹn giờ hoặc đăng ngay), tiktokLink link bài TikTok, tiktokMota chú thích TikTok.
+     linkThuMuc: link thư mục video của bài trên Google Drive; linkDrive: link file Short trên Drive. */
   function chuanShorts(v) {
     return (Array.isArray(v) ? v : []).filter(x => x && typeof x === 'object').map(x => Object.assign({}, x, {
       ma: str(x.ma), doan: str(x.doan), file: str(x.file), linkDrive: str(x.linkDrive), tieude: str(x.tieude),
       mota: str(x.mota), lichDang: str(x.lichDang), linkYoutube: str(x.linkYoutube), ngayDang: str(x.ngayDang), ghiChu: str(x.ghiChu),
-      tiktokLich: str(x.tiktokLich), tiktokHen: str(x.tiktokHen), tiktokLink: str(x.tiktokLink), tiktokMota: str(x.tiktokMota)
+      tiktokLich: str(x.tiktokLich), tiktokHen: str(x.tiktokHen), tiktokLink: str(x.tiktokLink), tiktokMota: str(x.tiktokMota), linkThuMuc: str(x.linkThuMuc)
     }));
   }
   const shortDaDang = x => !!(x && x.ngayDang && x.linkYoutube);
   /** So sánh shortVideos bỏ qua trường thêm sau (mota, lichDang) khi bên kia còn trống — tránh báo xung đột giả khi nâng cấp. */
   function shortsGiongCot(a, b) {
-    const bo = v => { try { return JSON.stringify(chuanShorts(v ? JSON.parse(v) : []).map(x => { const y = Object.assign({}, x); delete y.mota; delete y.lichDang; ['tiktokLich', 'tiktokHen', 'tiktokLink', 'tiktokMota'].forEach(k => delete y[k]); return y; })); } catch { return v; } };
+    const bo = v => { try { return JSON.stringify(chuanShorts(v ? JSON.parse(v) : []).map(x => { const y = Object.assign({}, x); delete y.mota; delete y.lichDang; ['tiktokLich', 'tiktokHen', 'tiktokLink', 'tiktokMota', 'linkThuMuc'].forEach(k => delete y[k]); return y; })); } catch { return v; } };
     return bo(a) === bo(b);
   }
   const chuanShortsDB = v => { try { return v ? JSON.stringify(chuanShorts(JSON.parse(v))) : ''; } catch { return v; } };
