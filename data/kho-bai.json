@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-29T03:09:51.213Z",
+  "capNhat": "2026-11-29T03:20:00.000Z",
   "nextId": 33,
   "bai": [
     {
@@ -832,7 +832,7 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T03:10:00.000Z",
+      "ngayCapNhat": "2026-11-29T03:20:00.000Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -962,7 +962,39 @@
         "styleInfluence": 80,
         "variety": "Normal",
         "personalize": false
-      }
+      },
+      "shortVideos": [
+        {
+          "ma": "NPT-0010-S1",
+          "batDau": 59.4,
+          "ketThuc": 91.6,
+          "doan": "Điệp khúc đầu «Mưa qua ô cửa sổ» → «Em mất anh thật rồi»",
+          "file": "Nhac_Phong_Tra/NPT-0010/video/short-01.mp4",
+          "linkDrive": "",
+          "tieude": "Về đến nhà em mới khóc | Mưa Qua Ô Cửa Sổ #Shorts",
+          "mota": "Em thấy ngày xưa của mình đi qua trong tay người khác. Về đến nhà em mới khóc.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=0gZRtb5fNiA\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #MuaQuaOCuaSo #NhacPhongTra",
+          "lichDang": "2026-12-04T19:30",
+          "linkYoutube": "",
+          "ngayDang": "",
+          "ghiChu": "Tèo dựng 29/11, 32,2 s. Cảnh: canh-05 → canh-06 → canh-07 → canh-08 («Về đến nhà em mới khóc»).",
+          "luc": "2026-11-29T03:20:00.000Z"
+        },
+        {
+          "ma": "NPT-0010-S2",
+          "batDau": 138.4,
+          "ketThuc": 170.6,
+          "doan": "Bridge «Bao lần anh về muộn» → «Đi qua trong tay người khác»",
+          "file": "Nhac_Phong_Tra/NPT-0010/video/short-02.mp4",
+          "linkDrive": "",
+          "tieude": "Anh vẫn có thời gian | Mưa Qua Ô Cửa Sổ #Shorts",
+          "mota": "Bao lần anh về muộn, em cứ nghĩ anh bận. Chiều ấy em mới hiểu: anh vẫn có thời gian.\n\nNghe bản đầy đủ: https://www.youtube.com/watch?v=0gZRtb5fNiA\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#Shorts #MuaQuaOCuaSo #NhacPhongTra",
+          "lichDang": "2026-12-05T19:30",
+          "linkYoutube": "",
+          "ngayDang": "",
+          "ghiChu": "Tèo dựng 29/11, 32,2 s. Cảnh: canh-10 cận mặt → canh-02 lia từ cô sang cặp đôi ngoài kính → canh-11 → canh-03.",
+          "luc": "2026-11-29T03:20:00.000Z"
+        }
+      ]
     },
     {
       "id": "NPT-0007",

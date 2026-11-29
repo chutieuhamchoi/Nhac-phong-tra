@@ -1,0 +1,82 @@
+{
+ "ma": "NPT-0010-S1",
+ "ten": "Mưa Qua Ô Cửa Sổ",
+ "batDau": 59.4,
+ "ketThuc": 91.6,
+ "canh": [
+  {
+   "anh": "canh-05.png",
+   "tu": 59.4,
+   "x": [
+    0.17,
+    0.24
+   ]
+  },
+  {
+   "anh": "canh-06.png",
+   "tu": 70.3,
+   "x": [
+    0.34,
+    0.4
+   ]
+  },
+  {
+   "anh": "canh-07.png",
+   "tu": 76.2,
+   "x": [
+    0.17,
+    0.24
+   ]
+  },
+  {
+   "anh": "canh-08.png",
+   "tu": 83.8,
+   "x": [
+    0.32,
+    0.36
+   ]
+  }
+ ],
+ "loi": [
+  {
+   "tu": 60.12,
+   "den": 62.92,
+   "cau": "Mưa qua ô cửa sổ"
+  },
+  {
+   "tu": 63.4,
+   "den": 66.54,
+   "cau": "Giá như em chỉ thấy mưa"
+  },
+  {
+   "tu": 68.2,
+   "den": 70.68,
+   "cau": "Em thấy ngày xưa của mình"
+  },
+  {
+   "tu": 70.68,
+   "den": 73.94,
+   "cau": "Đi qua trong tay người khác"
+  },
+  {
+   "tu": 76.56,
+   "den": 79.54,
+   "cau": "Em qua con phố cũ"
+  },
+  {
+   "tu": 79.8,
+   "den": 83.54,
+   "cau": "Một mình dưới cơn mưa"
+  },
+  {
+   "tu": 84.2,
+   "den": 87.5,
+   "cau": "Về đến nhà em mới khóc"
+  },
+  {
+   "tu": 87.68,
+   "den": 90.98,
+   "cau": "Em mất anh thật rồi"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "ma": "NPT-0010-S2",
+ "ten": "Mưa Qua Ô Cửa Sổ",
+ "batDau": 138.4,
+ "ketThuc": 170.6,
+ "canh": [
+  {
+   "anh": "canh-10.png",
+   "tu": 138.4,
+   "x": [
+    0.56,
+    0.6
+   ]
+  },
+  {
+   "anh": "canh-02.png",
+   "tu": 146.2,
+   "x": [
+    0.3,
+    0.9
+   ]
+  },
+  {
+   "anh": "canh-11.png",
+   "tu": 155.4,
+   "x": [
+    0.5,
+    0.56
+   ]
+  },
+  {
+   "anh": "canh-03.png",
+   "tu": 164.2,
+   "x": [
+    0.66,
+    0.58
+   ]
+  }
+ ],
+ "loi": [
+  {
+   "tu": 138.8,
+   "den": 141.66,
+   "cau": "Bao lần anh về muộn"
+  },
+  {
+   "tu": 142.48,
+   "den": 145.28,
+   "cau": "Em cứ nghĩ anh bận"
+  },
+  {
+   "tu": 146.52,
+   "den": 149.16,
+   "cau": "Chiều ấy em mới hiểu"
+  },
+  {
+   "tu": 149.16,
+   "den": 153.26,
+   "cau": "Anh vẫn có thời gian"
+  },
+  {
+   "tu": 155.88,
+   "den": 158.68,
+   "cau": "Mưa qua ô cửa sổ"
+  },
+  {
+   "tu": 160.56,
+   "den": 163.36,
+   "cau": "Giá như em chỉ thấy mưa"
+  },
+  {
+   "tu": 164.48,
+   "den": 166.92,
+   "cau": "Em thấy ngày xưa của mình"
+  },
+  {
+   "tu": 166.92,
+   "den": 170.06,
+   "cau": "Đi qua trong tay người khác"
+  }
+ ]
+}
