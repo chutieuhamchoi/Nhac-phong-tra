@@ -83,4 +83,4 @@ NPT_URL=https://chutieuhamchoi.github.io/Nhac-phong-tra/ python3 tests/kiem_thu_
 
 ## Trường TikTok trong shortVideos (29/11/2026)
 
-Mỗi Short có thêm: `tiktokLich` ("YYYY-MM-DDTHH:mm" giờ VN), `tiktokHen` ("x" = đã tải lên TikTok, hẹn giờ hoặc đăng ngay), `tiktokLink` (link bài TikTok khi đã lên), `tiktokMota` (chú thích TikTok). Tí giữ nguyên các trường này khi ghi bài.
+Mỗi Short có thêm: `tiktokLich` ("YYYY-MM-DDTHH:mm" giờ VN), `tiktokHen` ("x" = đã tải lên TikTok, hẹn giờ hoặc đăng ngay), `tiktokLink` (link bài TikTok khi đã lên), `tiktokMota` (chú thích TikTok). Tí giữ nguyên các trường này khi ghi bài. Trên web, các trường này sửa ở tab **TikTok** của trang chi tiết bài.
