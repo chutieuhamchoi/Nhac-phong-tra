@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-29T03:10:00.000Z",
+  "capNhat": "2026-11-29T03:09:51.213Z",
   "nextId": 33,
   "bai": [
     {
@@ -967,11 +967,11 @@
     {
       "id": "NPT-0007",
       "loai": "bai",
-      "ten": "Em Có Biết Đâu",
+      "ten": "Chúng Mình Không Hợp Nhau",
       "series": "tinh-yeu",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
+      "ngayCapNhat": "2026-11-29T03:09:51.213Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1008,9 +1008,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-28T18:09:27.532Z",
           "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
+        },
+        {
+          "v": 4,
+          "loi": "[Verse 1]\nHôm qua anh còn hỏi em\nCuối tuần mình đi đâu nhỉ\nEm bảo để mai rồi tính\nMai anh ngồi nói chia tay\n\nAnh nói câu ấy rất chậm\nCòn em nghe rõ từng lời\nChỉ đến hai tiếng “chúng mình”\nEm vẫn tưởng anh nói chuyện ngày mai\n\n[Chorus]\n“Chúng mình không hợp nhau”\nAnh nói nhẹ như xin lỗi\nEm nghe hai tiếng “chúng mình”\nTrong câu anh nói rời em\n\n“Chúng mình không hợp nhau”\nSao anh nói vừa một câu\nMà em phải qua bao ngày\nMới quen không còn chúng mình\n\n[Verse 2]\nCuối tuần bạn hỏi đi đâu\nEm suýt bảo chờ anh tới\nCâu ấy lên tới môi rồi\nEm mới nhớ mình đi một mình\n\n[Bridge]\nEm đã định hỏi anh\nTừ bao giờ anh biết\nRồi em sợ anh nói\nTừ lâu lắm rồi\n\n[Final Chorus]\n“Chúng mình không hợp nhau”\nAnh nói nhẹ như xin lỗi\nEm nghe hai tiếng “chúng mình”\nLần cuối từ phía anh\n\n“Chúng mình không hợp nhau”\nSao anh nói vừa một câu\nMà em phải qua bao ngày\nMới quen không còn chúng mình\n\n[Outro]\nAnh nói vừa một câu\nEm còn nghe đến bây giờ",
+          "nguon": "chatgpt",
+          "luc": "2026-11-29T03:09:51.213Z",
+          "ghiChu": "Tí viết mới theo tựa Ông chủ chốt. Nữ kể lại câu chia tay của chàng trai."
         }
       ],
-      "loiChon": 3,
+      "loiChon": 4,
       "styleVersions": [
         {
           "v": 1,
@@ -1018,10 +1025,17 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí soạn Style nháp V1."
+        },
+        {
+          "v": 2,
+          "style": "Vietnamese indie pop ballad, 78 BPM, 4/4, solo female mezzo. Intimate, conversational verses over felt piano and clean electric guitar. Sing the quoted breakup line plainly, with a short silence after 'nhau'. Let the melody open on 'Sao anh nói vừa một câu', then sustain 'mình' at the end of the chorus. Add warm bass and restrained drums after the first chorus phrase. Strip the bridge to voice and piano. Leave space before 'Từ lâu lắm rồi'. Bring back a fuller final chorus, then close with two nearly spoken lines. Clear Vietnamese diction, natural tonal contours, no showy runs.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-29T03:09:51.213Z",
+          "ghiChu": "Tí đề xuất indie pop ballad nữ solo cho lời mới."
         }
       ],
-      "styleChon": 1,
-      "promptSuno": "Vietnamese indie pop, 106 BPM. An unassuming male tenor, palm-muted guitar, springy bass and dry drums. Keep the verse quick and teasing, then shift to a bittersweet chord on the title. Briefly thin the drums on the final hook to expose the confession. End on a small instrumental answer.",
+      "styleChon": 2,
+      "promptSuno": "Vietnamese indie pop ballad, 78 BPM, 4/4, solo female mezzo. Intimate, conversational verses over felt piano and clean electric guitar. Sing the quoted breakup line plainly, with a short silence after 'nhau'. Let the melody open on 'Sao anh nói vừa một câu', then sustain 'mình' at the end of the chorus. Add warm bass and restrained drums after the first chorus phrase. Strip the bridge to voice and piano. Leave space before 'Từ lâu lắm rồi'. Bring back a fuller final chorus, then close with two nearly spoken lines. Clear Vietnamese diction, natural tonal contours, no showy runs.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1037,8 +1051,11 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 05 · Indie pop. Anh giúp cô nhắn cho người cô thích, còn lời của chính mình thì chẳng dám gửi.",
-      "promptChatGPT": ""
+      "ghiChu": "Bài số 05 · Indie pop ballad, nữ solo. Cô gái nghe người yêu nói «chúng mình không hợp nhau» và tập quen với cuộc sống sau câu chia tay.",
+      "promptChatGPT": "",
+      "caiDatSuno": {
+        "giong": "nu"
+      }
     },
     {
       "id": "NPT-0008",
