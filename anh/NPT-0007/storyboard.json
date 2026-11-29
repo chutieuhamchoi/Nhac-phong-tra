@@ -1,0 +1,141 @@
+{
+  "maBai": "NPT-0007",
+  "ten": "Chúng Mình Không Hợp Nhau",
+  "mp3": "Nhac_Phong_Tra/NPT-0007/nhac/nhac-chinh.mp3",
+  "thoiLuongMp3": 222.24,
+  "mp3Md5": "e933082d68a0de1349b09778256a1616",
+  "sunoId": "149bb5ee-2cdf-48ae-a4a7-cced4f5af513",
+  "ghiChu": "Mốc sơ bộ quy đổi theo tổng thời lượng, chưa dò lời. Chốt theo bản thu trước khi dựng bản duyệt.",
+  "canh": [
+    {
+      "so": 1,
+      "batDau": 0,
+      "ketThuc": 13.13,
+      "doanLoi": "Nhạc dạo",
+      "anh": "canh-01.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 2,
+      "batDau": 13.13,
+      "ketThuc": 29.3,
+      "doanLoi": "Dạo này anh hay im lặng",
+      "anh": "canh-02.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 3,
+      "batDau": 29.3,
+      "ketThuc": 46.47,
+      "doanLoi": "Em đợi anh qua những ngày ấy",
+      "anh": "canh-03.png",
+      "hieuUng": "slow pan left",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 4,
+      "batDau": 46.47,
+      "ketThuc": 63.64,
+      "doanLoi": "Chúng mình không hợp nhau",
+      "anh": "canh-04.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 5,
+      "batDau": 63.64,
+      "ketThuc": 80.81,
+      "doanLoi": "Em nghe xong mới bắt đầu",
+      "anh": "canh-05.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 6,
+      "batDau": 80.81,
+      "ketThuc": 97.99,
+      "doanLoi": "Mà em vẫn tưởng hai đứa",
+      "anh": "canh-06.png",
+      "hieuUng": "slow zoom out",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 7,
+      "batDau": 97.99,
+      "ketThuc": 115.16,
+      "doanLoi": "Mình may mắn vì có anh",
+      "anh": "canh-07.png",
+      "hieuUng": "slow pan right",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 8,
+      "batDau": 115.16,
+      "ketThuc": 132.33,
+      "doanLoi": "Giờ mà gặp em ngày ấy",
+      "anh": "canh-08.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 9,
+      "batDau": 132.33,
+      "ketThuc": 149.51,
+      "doanLoi": "Anh đã nghĩ đến chuyện đi chưa?",
+      "anh": "canh-09.png",
+      "hieuUng": "slow pan left",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 10,
+      "batDau": 149.51,
+      "ketThuc": 166.68,
+      "doanLoi": "Em muốn hỏi cho đến cùng",
+      "anh": "canh-10.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 11,
+      "batDau": 166.68,
+      "ketThuc": 183.85,
+      "doanLoi": "Chúng mình không hợp nhau",
+      "anh": "canh-11.png",
+      "hieuUng": "slow zoom out",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 12,
+      "batDau": 183.85,
+      "ketThuc": 204.06,
+      "doanLoi": "Em có muốn xa anh đâu",
+      "anh": "canh-12.png",
+      "hieuUng": "slow zoom in",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    },
+    {
+      "so": 13,
+      "batDau": 204.06,
+      "ketThuc": 222.24,
+      "doanLoi": "Còn em đau đến bao giờ?",
+      "anh": "canh-13.png",
+      "hieuUng": "slow zoom out",
+      "lopPhu": "film grain",
+      "chuyenCanh": "cross dissolve"
+    }
+  ]
+}
