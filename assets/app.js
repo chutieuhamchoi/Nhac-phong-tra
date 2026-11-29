@@ -462,7 +462,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
       (b.diemCu ? `<div class="m diem-cu">Điểm phiếu cũ (thang ${b.diemCu.thang}): ${Object.entries(N.TIEU_CHI_CU).filter(([k]) => b.diemCu[k] != null).map(([k, t]) => `${esc(t)} ${b.diemCu[k]}`).join(', ') || '—'}</div>` : '');
     // youtube
     capNhatTieuDe(); capNhatThumb();
-    renderShorts();
+    renderShorts(); renderTiktok();
     // lịch sử
     const xd = Object.entries(b.xungDotGitHub || {});
     $('#d-lich-su').innerHTML = (xd.length ? `<div class="alert warn"><b>Xung đột với GitHub</b>: cả trình duyệt và GitHub đều sửa các mục dưới đây. Đang dùng bản trình duyệt.
@@ -507,18 +507,41 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
           <div><small>File</small>${linkOk(x.linkDrive) ? `<a href="${esc(x.linkDrive)}" target="_blank" rel="noopener">Mở trên Drive</a>` : esc(x.file) || '—'}</div>
         </div>
         ${x.doan ? `<div class="sc-loi"><small>Lời trong clip</small>${esc(x.doan).replace(/ \/ /g, '<br>')}</div>` : ''}
-        <div class="sc-tiktok">
-          <div class="sc-head"><b>♪ TikTok</b><span class="badge ${N.tiktokTinhTrang(x) === 'chua' ? 'dung' : N.tiktokTinhTrang(x)}">${NHAN_TT_TIKTOK[N.tiktokTinhTrang(x)]}${x.tiktokLich ? ' · ' + esc(fmtLich(x.tiktokLich)) : ''}</span></div>
-          <div class="row2">
-            <label>Lịch TikTok (giờ VN) <input type="datetime-local" data-sv="${i}" data-k="tiktokLich" value="${esc((x.tiktokLich || '').slice(0, 16))}"></label>
-            <label>Link TikTok <input data-sv="${i}" data-k="tiktokLink" placeholder="https://www.tiktok.com/@nhac_phongtra_chill/video/…" value="${esc(x.tiktokLink)}"></label>
-          </div>
-          <label>Chú thích TikTok <textarea data-sv="${i}" data-k="tiktokMota" rows="3">${esc(x.tiktokMota)}</textarea></label>
-        </div>
         <label>Ghi chú <textarea data-sv="${i}" data-k="ghiChu" rows="2">${esc(x.ghiChu)}</textarea></label>
       </div>`;
     }).join('') : '<p class="hint">Chưa có Short nào. Tèo dựng clip dọc từ đoạn hay nhất khi bài đã đăng.</p>';
   }
+  /* ---------- tab TikTok (29/11/2026): quản lý bài đăng TikTok của từng Short ---------- */
+  const KENH_TIKTOK = 'https://www.tiktok.com/@nhac_phongtra_chill';
+  function renderTiktok() {
+    const sv = bai.shortVideos || [];
+    const dem = { dang: 0, hen: 0, lich: 0, chua: 0 }; sv.forEach(x => dem[N.tiktokTinhTrang(x)]++);
+    $('#d-dem-tiktok').textContent = sv.length ? (dem.dang + dem.hen) + '/' + sv.length : '';
+    $('#d-tom-tiktok').innerHTML = sv.length
+      ? `<span class="ts dang">${dem.dang} đã lên</span><span class="ts hen">${dem.hen} đã hẹn giờ</span><span class="ts lich">${dem.lich} dự kiến</span><span class="ts dung">${dem.chua} chưa có lịch</span>
+         <span class="m">Kênh: <a href="${KENH_TIKTOK}" target="_blank" rel="noopener">@nhac_phongtra_chill</a> · bật nhãn "AI-generated content" khi đăng</span>`
+      : '';
+    $('#d-ds-tiktok').innerHTML = sv.length ? sv.map((x, i) => {
+      const tt = N.tiktokTinhTrang(x), mota = x.tiktokMota || '';
+      return `<div class="short-card ${tt === 'chua' ? 'dung' : tt}">
+        <div class="sc-head"><b>♪ ${esc(x.ma || 'Short ' + (i + 1))}</b><span class="badge ${tt === 'chua' ? 'dung' : tt}">${NHAN_TT_TIKTOK[tt]}${x.tiktokLich ? ' · ' + esc(fmtLich(x.tiktokLich)) : ''}</span></div>
+        <div class="m">${esc((x.tieude || '').replace(/ #Shorts$/, ''))}${linkOk(x.linkYoutube) ? ` · <a href="${esc(x.linkYoutube)}" target="_blank" rel="noopener">Short YouTube</a>` : ''}</div>
+        ${linkOk(x.tiktokLink) ? `<a class="sc-link" href="${esc(x.tiktokLink)}" target="_blank" rel="noopener">♪ ${esc(x.tiktokLink)}</a>` : '<div class="m sc-link-trong">Chưa có link TikTok</div>'}
+        <div class="row2">
+          <label>Lịch đăng TikTok (giờ VN) <input type="datetime-local" data-sv="${i}" data-k="tiktokLich" value="${esc((x.tiktokLich || '').slice(0, 16))}"></label>
+          <label>Link TikTok <span class="o-link"><input data-sv="${i}" data-k="tiktokLink" placeholder="${KENH_TIKTOK}/video/…" value="${esc(x.tiktokLink)}"><button type="button" class="mini" data-mo-tk="${i}" ${linkOk(x.tiktokLink) ? '' : 'disabled'}>▶ Mở</button></span></label>
+        </div>
+        <label class="chk"><input type="checkbox" data-sv="${i}" data-k="tiktokHen" ${x.tiktokHen ? 'checked' : ''}> Đã tải lên TikTok (đăng ngay hoặc đã hẹn giờ)</label>
+        <label>Chú thích TikTok <span class="cnt">${mota.length}/4000</span> <button type="button" class="mini" data-chep-tk="${i}">📋 Chép</button><textarea data-sv="${i}" data-k="tiktokMota" rows="5">${esc(mota)}</textarea></label>
+        <div class="sc-kt"><div><small>File</small>${esc(x.file) || '—'}</div><div><small>Đoạn nhạc</small>${gioClip(x.batDau)} – ${gioClip(x.ketThuc)}</div></div>
+      </div>`;
+    }).join('') : '<p class="hint">Chưa có Short nào để đăng TikTok. Mỗi MV có 2 Short (S1, S2), đăng lại lên TikTok theo kế hoạch.</p>';
+  }
+  $('#d-ds-tiktok').addEventListener('click', e => {
+    const m = e.target.dataset.moTk, c = e.target.dataset.chepTk;
+    if (m !== undefined) { e.preventDefault(); const u = $(`[data-sv="${m}"][data-k="tiktokLink"]`, dlg).value.trim(); if (linkOk(u)) window.open(u, '_blank', 'noopener'); }
+    if (c !== undefined) { e.preventDefault(); const t = $(`[data-sv="${c}"][data-k="tiktokMota"]`, dlg).value; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Đã chép chú thích TikTok'), () => toast('Không chép được, hãy bôi đen và chép tay')); }
+  });
   function yTab(y) { $$('.ytabs button', dlg).forEach(b => b.classList.toggle('on', b.dataset.y === y)); $$('.ypanel', dlg).forEach(p => p.classList.toggle('on', p.dataset.y === y)); }
   $$('.ytabs button', dlg).forEach(b => b.onclick = () => yTab(b.dataset.y));
   $('#d-ds-shorts').addEventListener('click', e => {
@@ -558,7 +581,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
       bai[f] = f === 'tuan' ? +el.value : el.value;
     });
     const sv = bai.shortVideos || [];
-    $$('[data-sv]', dlg).forEach(el => { const x = sv[+el.dataset.sv]; if (x) x[el.dataset.k] = el.value.trim(); });
+    $$('[data-sv]', dlg).forEach(el => { const x = sv[+el.dataset.sv]; if (x) x[el.dataset.k] = el.type === 'checkbox' ? (el.checked ? 'x' : '') : el.value.trim(); });
     bai.ten = bai.ten.trim() || 'Bài chưa đặt tên';
     bai.ngayCapNhat = new Date().toISOString();
     dirty = false; $('#d-dirty').textContent = '';
