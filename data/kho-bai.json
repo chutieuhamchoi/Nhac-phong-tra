@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-29T03:35:00.000Z",
+  "capNhat": "2026-11-29T13:06:41.447Z",
   "nextId": 33,
   "bai": [
     {
@@ -1003,7 +1003,7 @@
       "series": "tinh-yeu",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T03:09:51.213Z",
+      "ngayCapNhat": "2026-11-29T13:06:41.447Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1047,9 +1047,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-29T03:09:51.213Z",
           "ghiChu": "Tí viết mới theo tựa Ông chủ chốt. Nữ kể lại câu chia tay của chàng trai."
+        },
+        {
+          "v": 5,
+          "loi": "[Verse 1]\nDạo này anh hay im lặng\nEm nghĩ anh chỉ mệt thôi\nCó lần em muốn hỏi thẳng\nRồi lại sợ mình nghĩ xa\n\nEm đợi anh qua những ngày ấy\nNghĩ ai yêu nhau chẳng có lúc buồn\nĐến khi anh nhìn em và nói\nEm mới hay mình đã đợi nhầm\n\n[Chorus]\n“Chúng mình không hợp nhau”\nAnh nói xong là hết\nEm nghe xong mới bắt đầu\nTập sống những ngày thiếu anh\n\n“Chúng mình không hợp nhau”\nAnh đã buông từ lúc nào?\nMà em vẫn tưởng hai đứa\nĐang cố giữ lấy nhau\n\n[Verse 2]\nCó những ngày em đã nghĩ\nMình may mắn vì có anh\nGiờ mà gặp em ngày ấy\nEm chỉ muốn ôm mình thôi\n\nGiờ em nhớ lại nụ cười ấy\nChỉ muốn hỏi anh một điều\nTrong những ngày em hạnh phúc\nAnh đã nghĩ đến chuyện đi chưa?\n\n[Bridge]\nEm muốn hỏi cho đến cùng\nRồi lại sợ anh nói thật\nSợ ngày em nhớ nhất\nLà ngày anh muốn rời đi\n\n[Final Chorus]\n“Chúng mình không hợp nhau”\nAnh nói xong là hết\nEm nghe xong mới bắt đầu\nTập sống những ngày thiếu anh\n\n“Chúng mình không hợp nhau”\nAnh nói như thể cả hai\nĐã cùng muốn dừng lại\nEm có muốn xa anh đâu\n\n[Outro]\nAnh nói xong là hết\nCòn em đau đến bao giờ?",
+          "nguon": "chatgpt",
+          "luc": "2026-11-29T13:06:41.447Z",
+          "ghiChu": "Ông chủ chốt toàn bài, kết bằng «Còn em đau đến bao giờ?»."
         }
       ],
-      "loiChon": 4,
+      "loiChon": 5,
       "styleVersions": [
         {
           "v": 1,
