@@ -15,7 +15,10 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } }
   };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2600); };
+  const toast = msg => {
+    const t = $('#toast'), moDlg = [...document.querySelectorAll('dialog[open]')].pop();   // hộp đang mở nằm trên cùng: đưa thông báo vào trong để không bị che
+    const cho = moDlg || document.body; if (t.parentNode !== cho) cho.appendChild(t);
+    t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2600); };
   const fmt = d => d.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' });
   const fmtLuc = iso => { if (!iso) return ''; const d = new Date(iso); return isNaN(d) ? esc(iso) : d.toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }); };
   const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
@@ -25,7 +28,25 @@
   const linkOk = u => /^https?:\/\//i.test(u || '');
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); return true; }
-    catch { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; }
+    catch {
+      const ta = document.createElement('textarea'); ta.value = text; ta.style.cssText = 'position:fixed;opacity:0';
+      ([...document.querySelectorAll('dialog[open]')].pop() || document.body).appendChild(ta); ta.select();
+      let ok = false; try { ok = document.execCommand('copy'); } catch { ok = false; } ta.remove(); return ok;
+    }
+  }
+  // Báo ngay trên nút vừa bấm: "✓ Đã chép" (xanh) hoặc "✗ Chưa chép được" (đỏ) trong 2,5 giây, kèm dòng thông báo
+  function baoNut(nut, ok) {
+    if (!nut) return;
+    if (nut._goc === undefined) nut._goc = nut.innerHTML;
+    clearTimeout(nut._h); nut.classList.remove('chep-ok', 'chep-loi');
+    nut.innerHTML = ok ? '✓ Đã chép' : '✗ Chưa chép được'; nut.classList.add(ok ? 'chep-ok' : 'chep-loi');
+    nut._h = setTimeout(() => { nut.innerHTML = nut._goc; nut._goc = undefined; nut.classList.remove('chep-ok', 'chep-loi'); }, 2500);
+  }
+  async function chep(text, ten, nut) {
+    if (!text || !String(text).trim()) { baoNut(nut, false); toast(`Chưa có ${ten} để chép`); return false; }
+    const ok = await copy(text); baoNut(nut, ok);
+    toast(ok ? `Đã chép ${ten} (${String(text).length} ký tự)` : `Không chép được ${ten}, hãy bôi đen và bấm Ctrl+C`);
+    return ok;
   }
   function download(name, text, type = 'application/json') {
     const a = document.createElement('a');
@@ -255,12 +276,12 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
     }
     buildPrompt();
   });
-  $('#btn-copy-prompt').onclick = async () => toast(await copy($('#prompt').value) ? 'Đã sao chép yêu cầu' : 'Không sao chép được, hãy bôi đen và Ctrl+C');
-  $('#btn-mo-gpt').onclick = async () => {
-    const p = $('#prompt').value; await copy(p);
+  $('#btn-copy-prompt').onclick = e => chep($('#prompt').value, 'yêu cầu', e.currentTarget);
+  $('#btn-mo-gpt').onclick = async e => {
+    const p = $('#prompt').value, ok = await copy(p); baoNut(e.currentTarget, ok);
     const ngan = p.length < 3500;
     window.open(ngan ? GPT_URL + '?q=' + encodeURIComponent(p) : GPT_URL, '_blank', 'noopener');
-    toast(ngan ? 'Đã mở ChatGPT kèm yêu cầu' : 'Đã sao chép, dán vào ChatGPT');
+    toast(ok ? (ngan ? `Đã chép yêu cầu (${p.length} ký tự) và mở ChatGPT` : `Đã chép yêu cầu (${p.length} ký tự), dán vào ChatGPT`) : 'Không chép được yêu cầu, hãy bôi đen và bấm Ctrl+C');
   };
 
   /* ---------- sáng tác: nhập JSON có xem trước ---------- */
@@ -375,22 +396,19 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
     $('#loc-tt').value = $('#loc-tt').value === b.dataset.tt ? '' : b.dataset.tt; renderKho();
   });
   // Copy nhanh lời / prompt Suno để dán vào ô Lyrics và Style của Suno
-  async function copyCo(text, ten) {
-    if (!text || !text.trim()) return toast(`Bài chưa có ${ten}`);
-    toast(await copy(text) ? `Đã sao chép ${ten} (${text.length} ký tự)` : 'Không sao chép được, hãy bôi đen và Ctrl+C');
-  }
+  const copyCo = (text, ten, nut) => chep(text, ten, nut);
   $('#ds-kho').addEventListener('click', e => {
     const nut = e.target.closest('[data-copy]');
     if (nut) {
       e.stopPropagation();
       const b = kho.bai.find(x => x.id === nut.closest('.song').dataset.id); if (!b) return;
-      return nut.dataset.copy === 'loi' ? copyCo(N.loiHienTai(b) || '', 'lời') : copyCo(b.promptSuno, 'prompt Suno');
+      return nut.dataset.copy === 'loi' ? copyCo(N.loiHienTai(b) || '', 'lời', nut) : copyCo(b.promptSuno, 'prompt Suno', nut);
     }
     if (e.target.closest('a')) return;               // bấm link MV/Short: mở YouTube, không mở hộp bài
     const c = e.target.closest('.song'); if (c) moBai(c.dataset.id);
   });
-  $('#d-copy-loi').onclick = () => copyCo($('#d-loi').value, 'lời');
-  $('#d-copy-style').onclick = () => copyCo($('[data-f=promptSuno]').value, 'prompt Suno');
+  $('#d-copy-loi').onclick = e => copyCo($('#d-loi').value, 'lời', e.currentTarget);
+  $('#d-copy-style').onclick = e => copyCo($('[data-f=promptSuno]').value, 'prompt Suno', e.currentTarget);
   $('#btn-bai-moi').onclick = () => {
     const ten = prompt('Tên ý tưởng bài hát:'); if (!ten || !ten.trim()) return;
     const w = LICH.tuan[tuanHienTai() - 1];
@@ -550,11 +568,11 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
     if (d.moFile !== undefined) { e.preventDefault(); const u = (sv[+d.moFile] || {}).linkDrive; if (linkOk(u)) window.open(u, '_blank', 'noopener'); return; }
     if (d.chepDd !== undefined) {
       e.preventDefault(); const f = (sv[+d.chepDd] || {}).file || '', dd = 'G:\\My Drive\\' + f.replace(/\//g, '\\');
-      (navigator.clipboard ? navigator.clipboard.writeText(dd) : Promise.reject()).then(() => toast('Đã chép: ' + dd), () => toast(dd)); return;
+      copy(dd).then(ok => { baoNut(e.target, ok); toast(ok ? 'Đã chép đường dẫn: ' + dd : 'Không chép được, đường dẫn là: ' + dd); }); return;
     }
     const m = e.target.dataset.moTk, c = e.target.dataset.chepTk;
     if (m !== undefined) { e.preventDefault(); const u = $(`[data-sv="${m}"][data-k="tiktokLink"]`, dlg).value.trim(); if (linkOk(u)) window.open(u, '_blank', 'noopener'); }
-    if (c !== undefined) { e.preventDefault(); const t = $(`[data-sv="${c}"][data-k="tiktokMota"]`, dlg).value; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Đã chép chú thích TikTok'), () => toast('Không chép được, hãy bôi đen và chép tay')); }
+    if (c !== undefined) { e.preventDefault(); chep($(`[data-sv="${c}"][data-k="tiktokMota"]`, dlg).value, 'chú thích TikTok', e.target); }
   });
   function yTab(y) { $$('.ytabs button', dlg).forEach(b => b.classList.toggle('on', b.dataset.y === y)); $$('.ypanel', dlg).forEach(p => p.classList.toggle('on', p.dataset.y === y)); }
   $$('.ytabs button', dlg).forEach(b => b.onclick = () => yTab(b.dataset.y));
@@ -671,7 +689,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
     if (e.target.name !== 'style-chon') return;
     N.chonStyle(bai, +e.target.value); $('[data-f=promptSuno]', dlg).value = bai.promptSuno; luuKho(); renderBai(); toast(`Đang dùng Style v${bai.styleChon}`);
   });
-  $('#d-copy-cd').onclick = () => copyCo(N.tomTatCaiDat(bai.caiDatSuno), 'thông số Suno');
+  $('#d-copy-cd').onclick = e => copyCo(N.tomTatCaiDat(bai.caiDatSuno), 'thông số Suno', e.currentTarget);
   $('#d-ds-nhac').addEventListener('change', e => {
     if (e.target.name !== 'nhac-chon') return;
     N.chonNhac(bai, e.target.value === '' ? null : +e.target.value); luuKho(); renderBai();

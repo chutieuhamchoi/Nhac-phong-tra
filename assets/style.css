@@ -246,3 +246,6 @@ label.chk{display:flex;align-items:center;gap:.4rem;flex-direction:row;font-weig
 label.chk input{width:auto;margin:0}
 .sc-file{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;justify-content:space-between;margin-top:.4rem;font-size:.9em}
 .sc-file .btns-file{display:flex;gap:.3rem;flex-wrap:wrap}
+button.chep-ok{background:#2e7d4f!important;color:#fff!important;border-color:#2e7d4f!important}
+button.chep-loi{background:#b3402e!important;color:#fff!important;border-color:#b3402e!important}
+dialog #toast{position:fixed}
