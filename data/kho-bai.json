@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-28T18:25:00.000Z",
+  "capNhat": "2026-11-29T03:10:00.000Z",
   "nextId": 33,
   "bai": [
     {
@@ -832,8 +832,8 @@
       "series": "tinh-yeu",
       "tuan": 2,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T18:25:00.000Z",
-      "trangThai": 5,
+      "ngayCapNhat": "2026-11-29T03:10:00.000Z",
+      "trangThai": 6,
       "lichSu": [
         {
           "tu": null,
@@ -870,6 +870,12 @@
           "den": 5,
           "luc": "2026-11-28T18:25:00.000Z",
           "ghiChu": "Ông chủ duyệt bản xem trước v1 (\"Chốt\"), yêu cầu phát hành 9:00 sáng 29/11/2026. Tèo chép thành video/final.mp4, làm thumbnail từ canh-02 (anh/thumbnail.png), soạn tiêu đề, mô tả, 13 thẻ. Danh sách phát: Tình Yêu – Nhạc Phòng Trà."
+        },
+        {
+          "tu": 5,
+          "den": 6,
+          "luc": "2026-11-29T03:10:00.000Z",
+          "ghiChu": "Tèo đăng YouTube công khai 29/11/2026 ~10:10 (Ông chủ chọn final.mp4 và thumbnail.png): https://www.youtube.com/watch?v=0gZRtb5fNiA. Hẹn 9:00 không kịp vì máy tắt màn hình làm Studio đứng, nên đăng ngay khi Ông chủ mở máy. Tiếng Việt, nhãn AI = Có, không dành cho trẻ em, 13 thẻ, danh sách phát Tình Yêu – Nhạc Phòng Trà (chỉ 1 danh sách)."
         }
       ],
       "loiVersions": [
@@ -943,8 +949,8 @@
       "mota": "Chiều ấy, qua ô cửa sổ quán quen, cô thấy anh bên kia đường, đang nghiêng ô chậm chân chờ một người khác. Ngày trước anh cũng từng gọi cô đi chậm lại rồi kéo cô vào dưới ô như thế. Cô một mình đi qua con phố cũ, về đến nhà mới khóc. Bao lần anh về muộn, cô cứ nghĩ anh bận. Chiều ấy cô mới hiểu: anh vẫn có thời gian.\n\nNhạc Phòng Trà – Mỗi bài hát, một câu chuyện đáng nghe.\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#MuaQuaOCuaSo #NhacPhongTra #PianoBallad #NhacViet",
       "shorts": "",
       "tag": "Mưa Qua Ô Cửa Sổ, Mua Qua O Cua So, Nhạc Phòng Trà, nhạc phòng trà cà phê chill, piano pop ballad, piano ballad Việt, nhạc Việt, nhạc tâm trạng, nhạc mưa, chia tay, người cũ, nhạc nữ, nhạc buồn nhẹ nhàng",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
+      "linkYoutube": "https://www.youtube.com/watch?v=0gZRtb5fNiA",
+      "ngayPhatHanh": "2026-11-29",
       "ghiChu": "Bài số 08 · Piano pop ballad, nữ solo. Qua ô cửa, cô gái thấy người yêu nghiêng ô che người khác. Về tới nhà cô mới khóc. Lời V3 · Style V3.",
       "promptChatGPT": "",
       "caiDatSuno": {
