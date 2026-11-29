@@ -449,3 +449,14 @@ test('Shorts: clip đã hẹn giờ trên YouTube là "hen" cho tới giờ côn
   assert.equal(N.shortTinhTrang(x, Date.parse('2026-11-28T12:00:00+07:00')), 'hen');
   assert.equal(N.shortTinhTrang(x, Date.parse('2026-11-28T19:31:00+07:00')), 'dang');
 });
+
+test('TikTok: tình trạng theo lịch, đã tải lên, link (29/11/2026)', () => {
+  const t0 = Date.parse('2026-11-30T10:00:00+07:00');
+  assert.equal(N.tiktokTinhTrang({}, t0), 'chua');
+  assert.equal(N.tiktokTinhTrang({ tiktokLich: '2026-12-01T12:00' }, t0), 'lich');
+  assert.equal(N.tiktokTinhTrang({ tiktokLich: '2026-11-30T12:00', tiktokHen: 'x' }, t0), 'hen');
+  assert.equal(N.tiktokTinhTrang({ tiktokLich: '2026-11-30T12:00', tiktokHen: 'x' }, Date.parse('2026-11-30T12:01:00+07:00')), 'dang');
+  assert.equal(N.tiktokTinhTrang({ tiktokLink: 'https://www.tiktok.com/@a/video/1' }, t0), 'dang');
+  const sv = N.chuanShorts([{ ma: 'NPT-0001-S1', tiktokLich: '2026-11-30T12:00', tiktokHen: 'x' }]);
+  assert.equal(sv[0].tiktokHen, 'x'); assert.equal(sv[0].tiktokLink, '');
+});

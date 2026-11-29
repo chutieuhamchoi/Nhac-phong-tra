@@ -147,6 +147,34 @@ Không kéo dài playlist bằng bài chưa đạt chất lượng. Shorts chọ
 | NPT-0010-S2 | Mưa Qua Ô Cửa Sổ | Bridge «Bao lần anh về muộn» → «Đi qua trong tay người khác» (2:18,4–2:50,6) | đã dựng, chờ tải lên 30/11 (29/11 kênh chạm giới hạn tải lên trong ngày) · lịch **05/12 19:30** |
 | NPT-0010-S1 | Mưa Qua Ô Cửa Sổ | sau khi MV phát hành (tuần 2) | ⏰ đã tải lên, hẹn giờ **04/12 19:30** · [link](https://www.youtube.com/shorts/RpGIEJdwXGs) |
 
+### Kênh TikTok (mở 29/11/2026)
+
+- **Kênh:** [@nhac_phongtra_chill](https://www.tiktok.com/@nhac_phongtra_chill) · tên "Nhạc Phòng Trà – Cà Phê Chill" · tiểu sử trỏ về YouTube @nhac-phongtra · ảnh đại diện dùng chung với YouTube (`Nhac_Phong_Tra/kenh/anh-dai-dien.jpg`).
+- **Nội dung (Ông chủ chốt 29/11/2026):** chỉ đăng lại các Short YouTube (mỗi MV 2 clip S1, S2), không làm bản riêng cho TikTok.
+- **Nhịp:** 2 clip/ngày lúc 12:00 và 19:30, không xếp 2 clip của cùng một bài trong một ngày. Short của MV mới đưa lên sớm nhất.
+- **Khi đăng:** bật nhãn "AI-generated content". Chú thích gồm câu hook kèm tên bài, một câu kể chuyện, dòng "Nghe bản đầy đủ trên YouTube", câu khai báo AI và 5 hashtag (#nhacphongtra #<TenBai> #nhacviet #nhactamtrang #nhachaymoingay). Chú thích từng clip lưu trong trường `tiktokMota` của kho bài.
+- **Cách đăng:** TikTok Studio trên web (tiktok.com/tiktokstudio/upload). Web chỉ nhận 1 file mỗi lần: Ông chủ chọn file trong thư mục `Nhac_Phong_Tra/_TikTok/` (đánh số 01–14 theo thứ tự đăng), Tèo điền thông tin và hẹn giờ. Ông chủ cũng có thể tự đăng từ điện thoại theo bảng dưới.
+- **Theo dõi:** trên web, mở bài → tab YouTube → Video ngắn: mỗi Short có phần ♪ TikTok (lịch, link, chú thích, tình trạng). Thẻ bài trong Kho bài hiện ♪ TikTok / ⏰ TikTok / 📅 TikTok.
+
+| # | Lịch TikTok | Mã | Hook | Tình trạng |
+|---|---|---|---|---|
+| 01 | 30/11 12:00 | NPT-0001-S1 | Chỉ muốn về nhà… ăn một bữa cơm thôi | ⏰ đã hẹn giờ |
+| 02 | 29/11 ~22:25 | NPT-0008-S1 | Chiều nay em khẽ buông tay anh | ✅ Ông chủ đăng ngay tối 29/11 |
+| 03 | 30/11 19:30 | NPT-0004-S1 | Em cười như vừa nghe kể | 📅 chờ đăng |
+| 04 | 01/12 12:00 | NPT-0003-S1 | Để em hỏi anh có mệt không | 📅 chờ đăng |
+| 05 | 01/12 19:30 | NPT-0002-S1 | Dẫu mai này mình già đi nữa | 📅 chờ đăng |
+| 06 | 02/12 12:00 | NPT-0005-S1 | Chỉ mình em nhớ thôi | 📅 chờ đăng |
+| 07 | 02/12 19:30 | NPT-0010-S1 | Về đến nhà em mới khóc | 📅 chờ đăng |
+| 08 | 03/12 12:00 | NPT-0001-S2 | Con muốn về nhà… khi vẫn còn có thể | 📅 chờ đăng |
+| 09 | 03/12 19:30 | NPT-0008-S2 | Mà chẳng nghe anh gọi em | 📅 chờ đăng |
+| 10 | 04/12 12:00 | NPT-0004-S2 | Hóa ra ngày ấy tới rồi | 📅 chờ đăng |
+| 11 | 04/12 19:30 | NPT-0003-S2 | Sao em thấy xa anh quá? | 📅 chờ đăng |
+| 12 | 05/12 12:00 | NPT-0002-S2 | Chỉ cần em cười, và nói: “Đi thôi anh!” | 📅 chờ đăng |
+| 13 | 05/12 19:30 | NPT-0005-S2 | Em tin câu ấy qua mấy mùa đông | 📅 chờ đăng |
+| 14 | 06/12 12:00 | NPT-0010-S2 | Anh vẫn có thời gian | 📅 chờ đăng |
+
+Từ 06/12 trở đi, TikTok chỉ có clip mới khi có MV mới (2 clip/MV).
+
 ## 6. Mục tiêu tạm đặt
 
 | Mốc | Người đăng ký | Giờ xem tích lũy | Bài đơn đã đăng |

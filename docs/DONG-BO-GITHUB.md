@@ -79,3 +79,8 @@ NPT_URL=https://chutieuhamchoi.github.io/Nhac-phong-tra/ python3 tests/kiem_thu_
 
 - Chiều ngược lại (trình duyệt → GitHub) vẫn làm tay: tab **Sao lưu** → **Xuất kho-bai.json**. **Không** commit đè file này khi ChatGPT đang dùng nó: file xuất từ trình duyệt có mã đã đổi do trùng và các trường theo dõi đồng bộ. Muốn đưa thay đổi lên GitHub thì gửi file cho Claude gộp.
 - `index.html` có thể bị trình duyệt giữ bản cũ tối đa khoảng 10 phút sau mỗi lần triển khai (GitHub Pages đặt cache 10 phút). Tải lại cứng (Ctrl+F5) để lấy ngay. Riêng file dữ liệu luôn được tải mới.
+
+
+## Trường TikTok trong shortVideos (29/11/2026)
+
+Mỗi Short có thêm: `tiktokLich` ("YYYY-MM-DDTHH:mm" giờ VN), `tiktokHen` ("x" = đã tải lên TikTok, hẹn giờ hoặc đăng ngay), `tiktokLink` (link bài TikTok khi đã lên), `tiktokMota` (chú thích TikTok). Tí giữ nguyên các trường này khi ghi bài.

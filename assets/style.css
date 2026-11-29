@@ -238,3 +238,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .ts.hen,.badge.hen{background:#6fa8dc22;border-color:#6fa8dc88;color:#c6dcf2}
 .short-card.hen{border-left-color:#6fa8dc}
 .song-links a.lk.hen{background:#6fa8dc22;border-color:#6fa8dc88;color:#c6dcf2}
+
+/* TikTok trong thẻ Short (29/11/2026) */
+.sc-tiktok{margin:.6rem 0;padding:.5rem .6rem;border:1px dashed #c9c2d6;border-radius:8px;background:#faf8fd}
+.song-links .lk.tk{background:#111;color:#fff;border-color:#111}

@@ -338,6 +338,10 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
       else if (tt === 'hen') ra.push(`<a class="lk hen" href="${esc(x.linkYoutube)}" target="_blank" rel="noopener" title="Đã hẹn giờ công khai ${esc(x.lichDang.replace('T', ' '))}">⏰ Short ${ma} · ${ngay}</a>`);
       else if (x.lichDang) ra.push(`<span class="lk ch" title="${esc(x.tieude)}">📅 Short ${ma} · ${esc(x.lichDang.slice(8, 10) + '/' + x.lichDang.slice(5, 7))}</span>`);
       else ra.push(`<span class="lk ch" title="${esc(x.tieude)}">Short ${ma} · chưa đăng</span>`);
+      const tk = N.tiktokTinhTrang(x), nt = (x.tiktokLich || '').slice(8, 10) + '/' + (x.tiktokLich || '').slice(5, 7);
+      if (tk === 'dang') ra.push(linkOk(x.tiktokLink) ? `<a class="lk tk" href="${esc(x.tiktokLink)}" target="_blank" rel="noopener" title="TikTok">♪ TikTok ${ma}</a>` : `<span class="lk tk" title="Đã lên TikTok, chưa ghi link">♪ TikTok ${ma} · ${esc(nt)}</span>`);
+      else if (tk === 'hen') ra.push(`<span class="lk hen" title="Đã hẹn giờ TikTok ${esc((x.tiktokLich || '').replace('T', ' '))}">⏰ TikTok ${ma} · ${esc(nt)}</span>`);
+      else if (tk === 'lich') ra.push(`<span class="lk ch" title="Lịch TikTok dự kiến">📅 TikTok ${ma} · ${esc(nt)}</span>`);
     });
     return ra.length ? `<div class="song-links">${ra.join('')}</div>` : '';
   }
@@ -475,6 +479,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
   const gioClip = s => { const n = +s; return s === '' || s == null || !Number.isFinite(n) ? '—' : `${Math.floor(n / 60)}:${String((n % 60).toFixed(1)).padStart(4, '0')}`; };
   const fmtLich = v => { const m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(v || ''); return m ? `${m[3]}/${m[2]}/${m[1]}${m[4] ? ' ' + m[4] + ':' + m[5] : ''}` : ''; };
   const NHAN_TT_SHORT = { dang: 'Đã đăng', hen: 'Đã hẹn giờ', lich: 'Dự kiến đăng', dung: 'Đã dựng, chưa có lịch' };
+  const NHAN_TT_TIKTOK = { dang: 'Đã lên TikTok', hen: 'Đã hẹn giờ TikTok', lich: 'TikTok dự kiến', chua: 'Chưa có lịch TikTok' };
   function renderShorts() {
     const sv = bai.shortVideos || [];
     const dem = { dang: 0, hen: 0, lich: 0, dung: 0 }; sv.forEach(x => dem[N.shortTinhTrang(x)]++);
@@ -502,6 +507,14 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
           <div><small>File</small>${linkOk(x.linkDrive) ? `<a href="${esc(x.linkDrive)}" target="_blank" rel="noopener">Mở trên Drive</a>` : esc(x.file) || '—'}</div>
         </div>
         ${x.doan ? `<div class="sc-loi"><small>Lời trong clip</small>${esc(x.doan).replace(/ \/ /g, '<br>')}</div>` : ''}
+        <div class="sc-tiktok">
+          <div class="sc-head"><b>♪ TikTok</b><span class="badge ${N.tiktokTinhTrang(x) === 'chua' ? 'dung' : N.tiktokTinhTrang(x)}">${NHAN_TT_TIKTOK[N.tiktokTinhTrang(x)]}${x.tiktokLich ? ' · ' + esc(fmtLich(x.tiktokLich)) : ''}</span></div>
+          <div class="row2">
+            <label>Lịch TikTok (giờ VN) <input type="datetime-local" data-sv="${i}" data-k="tiktokLich" value="${esc((x.tiktokLich || '').slice(0, 16))}"></label>
+            <label>Link TikTok <input data-sv="${i}" data-k="tiktokLink" placeholder="https://www.tiktok.com/@nhac_phongtra_chill/video/…" value="${esc(x.tiktokLink)}"></label>
+          </div>
+          <label>Chú thích TikTok <textarea data-sv="${i}" data-k="tiktokMota" rows="3">${esc(x.tiktokMota)}</textarea></label>
+        </div>
         <label>Ghi chú <textarea data-sv="${i}" data-k="ghiChu" rows="2">${esc(x.ghiChu)}</textarea></label>
       </div>`;
     }).join('') : '<p class="hint">Chưa có Short nào. Tèo dựng clip dọc từ đoạn hay nhất khi bài đã đăng.</p>';

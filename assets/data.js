@@ -266,17 +266,20 @@
   /* ---------- Shorts (Tèo phụ trách, thêm 26/11/2026) ----------
      b.shortVideos: [{ ma, batDau, ketThuc, doan, file, linkDrive, tieude, mota, lichDang, linkYoutube, ngayDang, ghiChu, luc }]
      batDau/ketThuc: giây trên MP3 gốc. ngayDang rỗng = đã dựng, chưa đăng.
-     mota: mô tả riêng của Short; lichDang: lịch đăng dự kiến hoặc giờ hẹn công khai "YYYY-MM-DDTHH:mm" (giờ VN), thêm 27/11/2026. */
+     mota: mô tả riêng của Short; lichDang: lịch đăng dự kiến hoặc giờ hẹn công khai "YYYY-MM-DDTHH:mm" (giờ VN), thêm 27/11/2026.
+     TikTok (thêm 29/11/2026, kênh @nhac_phongtra_chill): tiktokLich "YYYY-MM-DDTHH:mm" giờ VN, tiktokHen "x" = đã tải lên TikTok
+     (hẹn giờ hoặc đăng ngay), tiktokLink link bài TikTok, tiktokMota chú thích TikTok. */
   function chuanShorts(v) {
     return (Array.isArray(v) ? v : []).filter(x => x && typeof x === 'object').map(x => Object.assign({}, x, {
       ma: str(x.ma), doan: str(x.doan), file: str(x.file), linkDrive: str(x.linkDrive), tieude: str(x.tieude),
-      mota: str(x.mota), lichDang: str(x.lichDang), linkYoutube: str(x.linkYoutube), ngayDang: str(x.ngayDang), ghiChu: str(x.ghiChu)
+      mota: str(x.mota), lichDang: str(x.lichDang), linkYoutube: str(x.linkYoutube), ngayDang: str(x.ngayDang), ghiChu: str(x.ghiChu),
+      tiktokLich: str(x.tiktokLich), tiktokHen: str(x.tiktokHen), tiktokLink: str(x.tiktokLink), tiktokMota: str(x.tiktokMota)
     }));
   }
   const shortDaDang = x => !!(x && x.ngayDang && x.linkYoutube);
   /** So sánh shortVideos bỏ qua trường thêm sau (mota, lichDang) khi bên kia còn trống — tránh báo xung đột giả khi nâng cấp. */
   function shortsGiongCot(a, b) {
-    const bo = v => { try { return JSON.stringify(chuanShorts(v ? JSON.parse(v) : []).map(x => { const y = Object.assign({}, x); delete y.mota; delete y.lichDang; return y; })); } catch { return v; } };
+    const bo = v => { try { return JSON.stringify(chuanShorts(v ? JSON.parse(v) : []).map(x => { const y = Object.assign({}, x); delete y.mota; delete y.lichDang; ['tiktokLich', 'tiktokHen', 'tiktokLink', 'tiktokMota'].forEach(k => delete y[k]); return y; })); } catch { return v; } };
     return bo(a) === bo(b);
   }
   const chuanShortsDB = v => { try { return v ? JSON.stringify(chuanShorts(JSON.parse(v))) : ''; } catch { return v; } };
@@ -285,6 +288,14 @@
   const shortTinhTrang = (x, bayGio = Date.now()) => {
     if (shortDaDang(x)) return lucDang(x) !== null && lucDang(x) > bayGio ? 'hen' : 'dang';   // đã hẹn giờ trên YouTube, chưa tới giờ
     return (x && x.lichDang) ? 'lich' : 'dung';
+  };
+  /** Tình trạng TikTok của một Short: 'dang' đã lên · 'hen' đã tải lên, chờ giờ hẹn · 'lich' có lịch dự kiến · 'chua' chưa có kế hoạch. 29/11/2026 */
+  const lucTiktok = x => { const t = Date.parse(((x && x.tiktokLich) || '').slice(0, 16) + ':00+07:00'); return isNaN(t) ? null : t; };
+  const tiktokTinhTrang = (x, bayGio = Date.now()) => {
+    if (!x) return 'chua';
+    if (x.tiktokLink) return 'dang';
+    if (x.tiktokHen) return lucTiktok(x) !== null && lucTiktok(x) > bayGio ? 'hen' : 'dang';
+    return x.tiktokLich ? 'lich' : 'chua';
   };
   function chuanBaiV2(o, kho) {
     const b = Object.assign({}, o);
@@ -666,7 +677,7 @@
     SCHEMA, TRANG_THAI, TT, SERIES, datSeries, TIEU_CHI, TIEU_CHI_CU, NGUONG, datTieuChi, diemToiDa, xepLoai, SO_TUAN, TRUONG_NHAP,
     khoRong, taoBai, themLoi, loiHienTai, chonLoi, themNhac, chonNhac, themStyle, chonStyle, styleHienTai, dongBoStyle, doiTrangThai, canhBaoChuyen,
     datDiem, tongDiem, chuanHoaKho, gopKho, dongBoTuGitHub, giaiXungDot, hienGiaTriDB, NHAN_DB, tachJson, kiemTraNhap, phanTichNhap, timBaiTrung, apNhap, xungDot,
-    CAI_DAT_SUNO, caiDatRong, chuanCaiDat, tomTatCaiDat, datCaiDat, chuanShorts, shortDaDang, shortTinhTrang,
+    CAI_DAT_SUNO, caiDatRong, chuanCaiDat, tomTatCaiDat, datCaiDat, chuanShorts, shortDaDang, shortTinhTrang, tiktokTinhTrang,
     soSanh, goiSaoLuu, docSaoLuu, xuatKho, boDau, fmtId
   };
 })(typeof window !== 'undefined' ? window : globalThis);
