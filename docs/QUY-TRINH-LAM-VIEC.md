@@ -178,6 +178,7 @@ No text, digits, logos, watermarks, borders or storyboard panels.
 ### Bước 6. Duyệt (ông chủ)
 - Ông chủ duyệt video, tiêu đề, mô tả, thẻ, thumbnail.
 - Duyệt xong thì Tèo đổi tên thành `video/final.mp4` và xoá `preview.mp4` cùng các bản nháp.
+- Không tạo thư mục chép Short riêng (`_Short-...`, `_TikTok`). YouTube và TikTok đều lấy thẳng từ `NPT-xxxx/video/short-0N.mp4` (tab TikTok có nút mở thư mục và chép đường dẫn).
 
 ### Bước 7. Đăng YouTube (Tèo, ông chủ chọn file)
 1. Tèo mở YouTube Studio trong trình duyệt của app Claude desktop (đã đăng nhập tài khoản kênh) và bấm Tải lên.
