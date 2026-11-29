@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-29T13:06:41.447Z",
+  "capNhat": "2026-11-29T13:07:59.313Z",
   "nextId": 33,
   "bai": [
     {
@@ -1003,8 +1003,8 @@
       "series": "tinh-yeu",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T13:06:41.447Z",
-      "trangThai": 1,
+      "ngayCapNhat": "2026-11-29T13:07:59.313Z",
+      "trangThai": 2,
       "lichSu": [
         {
           "tu": null,
@@ -1017,6 +1017,12 @@
           "den": 1,
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 2,
+          "luc": "2026-11-29T13:07:59.313Z",
+          "ghiChu": "Ông chủ chốt lời V5. Tí cập nhật Style V3 và thông số đề xuất."
         }
       ],
       "loiVersions": [
@@ -1071,10 +1077,17 @@
           "nguon": "chatgpt",
           "luc": "2026-11-29T03:09:51.213Z",
           "ghiChu": "Tí đề xuất indie pop ballad nữ solo cho lời mới."
+        },
+        {
+          "v": 3,
+          "style": "Vietnamese indie pop ballad, 78 BPM, 4/4, solo female mezzo. Close, restrained verses over felt piano and clean electric guitar. Start each chorus with the title line almost spoken. Leave a short breath after 'nhau', then lift the melody on 'Em nghe xong moi bat dau'. Add soft bass and brushed drums without covering the vocal. Strip the bridge to piano and voice. Let the final chorus swell with a low cello line, then break the accompaniment just before 'Em co muon xa anh dau'. Hold 'dau' naturally. In the outro, return to sparse piano. Sing 'Con em dau den bao gio?' softly and let 'gio' hang over an unresolved final chord. Clear Vietnamese diction, no showy runs. Target 3:40.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-29T13:07:59.313Z",
+          "ghiChu": "Tí chỉnh theo lời V5 và cao trào cuối."
         }
       ],
-      "styleChon": 2,
-      "promptSuno": "Vietnamese indie pop ballad, 78 BPM, 4/4, solo female mezzo. Intimate, conversational verses over felt piano and clean electric guitar. Sing the quoted breakup line plainly, with a short silence after 'nhau'. Let the melody open on 'Sao anh nói vừa một câu', then sustain 'mình' at the end of the chorus. Add warm bass and restrained drums after the first chorus phrase. Strip the bridge to voice and piano. Leave space before 'Từ lâu lắm rồi'. Bring back a fuller final chorus, then close with two nearly spoken lines. Clear Vietnamese diction, natural tonal contours, no showy runs.",
+      "styleChon": 3,
+      "promptSuno": "Vietnamese indie pop ballad, 78 BPM, 4/4, solo female mezzo. Close, restrained verses over felt piano and clean electric guitar. Start each chorus with the title line almost spoken. Leave a short breath after 'nhau', then lift the melody on 'Em nghe xong moi bat dau'. Add soft bass and brushed drums without covering the vocal. Strip the bridge to piano and voice. Let the final chorus swell with a low cello line, then break the accompaniment just before 'Em co muon xa anh dau'. Hold 'dau' naturally. In the outro, return to sparse piano. Sing 'Con em dau den bao gio?' softly and let 'gio' hang over an unresolved final chord. Clear Vietnamese diction, no showy runs. Target 3:40.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1084,16 +1097,23 @@
         "banSac": null
       },
       "thumbnail": "",
-      "tieude": "",
-      "mota": "",
-      "shorts": "",
+      "tieude": "Chúng Mình Không Hợp Nhau | Indie Pop Ballad – Nhạc Phòng Trà",
+      "mota": "Anh nói xong một câu là chuyện hai người kết thúc. Với cô, đó mới là ngày đầu phải tập sống thiếu anh.\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.",
+      "shorts": "S1: Từ «Chúng mình không hợp nhau» đến «Đang cố giữ lấy nhau». S2: Từ «Em muốn hỏi cho đến cùng» tới «Em có muốn xa anh đâu», chọn đoạn liền mạch theo bản thu. Mốc cắt chờ MP3.",
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
       "ghiChu": "Bài số 05 · Indie pop ballad, nữ solo. Cô gái nghe người yêu nói «chúng mình không hợp nhau» và tập quen với cuộc sống sau câu chia tay.",
       "promptChatGPT": "",
       "caiDatSuno": {
-        "giong": "nu"
+        "model": "v6",
+        "giong": "nu",
+        "thoiLuong": "auto",
+        "maxMode": false,
+        "weirdness": 35,
+        "styleInfluence": 80,
+        "variety": "Normal",
+        "personalize": false
       }
     },
     {
