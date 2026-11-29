@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-29T13:07:59.313Z",
+  "capNhat": "2026-11-29T13:30:56.431Z",
   "nextId": 33,
   "bai": [
     {
@@ -1003,7 +1003,7 @@
       "series": "tinh-yeu",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T13:07:59.313Z",
+      "ngayCapNhat": "2026-11-29T13:30:56.431Z",
       "trangThai": 2,
       "lichSu": [
         {
@@ -1084,10 +1084,17 @@
           "nguon": "chatgpt",
           "luc": "2026-11-29T13:07:59.313Z",
           "ghiChu": "Tí chỉnh theo lời V5 và cao trào cuối."
+        },
+        {
+          "v": 4,
+          "style": "Vietnamese slow tango ballad, 76 BPM, 4/4, solo female mezzo. Intimate, clear Vietnamese diction. Open with sparse piano and distant bandoneon. Keep the verse conversational, then sing the title line almost spoken and leave a short breath. Introduce a restrained tango pulse with syncopated piano and soft upright bass on “Em nghe xong mới bắt đầu”. Use short bandoneon replies between lines. Strip the bridge to voice and piano. Build the final chorus with low cello, then drop the accompaniment for one beat before “Em có muốn xa anh đâu”. Sustain “đâu” gently. Close with voice and sparse piano on “Còn em đau đến bao giờ?”, leaving the final chord unresolved. Follow the given lyrics.",
+          "nguon": "chatgpt",
+          "luc": "2026-11-29T13:30:56.431Z",
+          "ghiChu": "Tí cập nhật tango ballad chậm theo yêu cầu Ông chủ, dùng lời V5."
         }
       ],
-      "styleChon": 3,
-      "promptSuno": "Vietnamese indie pop ballad, 78 BPM, 4/4, solo female mezzo. Close, restrained verses over felt piano and clean electric guitar. Start each chorus with the title line almost spoken. Leave a short breath after 'nhau', then lift the melody on 'Em nghe xong moi bat dau'. Add soft bass and brushed drums without covering the vocal. Strip the bridge to piano and voice. Let the final chorus swell with a low cello line, then break the accompaniment just before 'Em co muon xa anh dau'. Hold 'dau' naturally. In the outro, return to sparse piano. Sing 'Con em dau den bao gio?' softly and let 'gio' hang over an unresolved final chord. Clear Vietnamese diction, no showy runs. Target 3:40.",
+      "styleChon": 4,
+      "promptSuno": "Vietnamese slow tango ballad, 76 BPM, 4/4, solo female mezzo. Intimate, clear Vietnamese diction. Open with sparse piano and distant bandoneon. Keep the verse conversational, then sing the title line almost spoken and leave a short breath. Introduce a restrained tango pulse with syncopated piano and soft upright bass on “Em nghe xong mới bắt đầu”. Use short bandoneon replies between lines. Strip the bridge to voice and piano. Build the final chorus with low cello, then drop the accompaniment for one beat before “Em có muốn xa anh đâu”. Sustain “đâu” gently. Close with voice and sparse piano on “Còn em đau đến bao giờ?”, leaving the final chord unresolved. Follow the given lyrics.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1097,13 +1104,13 @@
         "banSac": null
       },
       "thumbnail": "",
-      "tieude": "Chúng Mình Không Hợp Nhau | Indie Pop Ballad – Nhạc Phòng Trà",
+      "tieude": "Chúng Mình Không Hợp Nhau | Tango Ballad – Nhạc Phòng Trà",
       "mota": "Anh nói xong một câu là chuyện hai người kết thúc. Với cô, đó mới là ngày đầu phải tập sống thiếu anh.\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.",
       "shorts": "S1: Từ «Chúng mình không hợp nhau» đến «Đang cố giữ lấy nhau». S2: Từ «Em muốn hỏi cho đến cùng» tới «Em có muốn xa anh đâu», chọn đoạn liền mạch theo bản thu. Mốc cắt chờ MP3.",
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 05 · Indie pop ballad, nữ solo. Cô gái nghe người yêu nói «chúng mình không hợp nhau» và tập quen với cuộc sống sau câu chia tay.",
+      "ghiChu": "Bài số 05 · Tango ballad, nữ solo. Cô gái nghe người yêu nói «chúng mình không hợp nhau» và tập quen với cuộc sống sau câu chia tay.",
       "promptChatGPT": "",
       "caiDatSuno": {
         "model": "v6",
