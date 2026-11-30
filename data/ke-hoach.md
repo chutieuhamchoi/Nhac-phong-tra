@@ -154,7 +154,7 @@ Không kéo dài playlist bằng bài chưa đạt chất lượng. Shorts chọ
 - **Nhịp:** 2 clip/ngày lúc 12:00 và 19:30, không xếp 2 clip của cùng một bài trong một ngày. Short của MV mới đưa lên sớm nhất.
 - **Khi đăng:** bật nhãn "AI-generated content". Chú thích gồm câu hook kèm tên bài, một câu kể chuyện, dòng "Nghe bản đầy đủ trên YouTube", câu khai báo AI và 5 hashtag (#nhacphongtra #<TenBai> #nhacviet #nhactamtrang #nhachaymoingay). Chú thích từng clip lưu trong trường `tiktokMota` của kho bài.
 - **Cách đăng:** TikTok Studio trên web (tiktok.com/tiktokstudio/upload) hoặc điện thoại. Web chỉ nhận 1 file mỗi lần. File lấy thẳng từ `Nhac_Phong_Tra/NPT-xxxx/video/short-0N.mp4` (không còn thư mục chép `_TikTok`).
-- **Theo dõi:** trên web, mở bài → tab **TikTok**: mỗi clip có lịch, tình trạng, chú thích (nút Chép), link bài TikTok, nút 📂 Mở thư mục (mở File Explorer tại `G:\My Drive\Nhac_Phong_Tra\NPT-xxxx\video`, chọn sẵn file Short; cần cài một lần trên máy Windows bằng `cong-cu/windows/cai-mo-thu-muc.ps1`) / ▶ Mở file (Google Drive trên web) / 📋 Chép đường dẫn. Thẻ bài trong Kho bài hiện ♪ TikTok / ⏰ TikTok / 📅 TikTok.
+- **Theo dõi:** trên web, mở bài → tab **TikTok**: mỗi clip có lịch, tình trạng, chú thích (nút Chép), link bài TikTok, nút 📂 Mở thư mục / ▶ Mở file / 📋 Chép đường dẫn. Thẻ bài trong Kho bài hiện ♪ TikTok / ⏰ TikTok / 📅 TikTok.
 - **Phân việc (Ông chủ chốt lại 30/11/2026):** Tí phụ trách toàn bộ TikTok: lịch, hook, chú thích `tiktokMota`, hashtag, đăng clip, ghi `tiktokHen`, `tiktokLink` và bảng kế hoạch này. TikTok dùng lại hai Short YouTube. Tèo chỉ sửa mã trang kế hoạch khi được yêu cầu.
 
 | # | Lịch TikTok | Mã | Hook | Tình trạng |
