@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-29T16:00:51.246Z",
+  "capNhat": "2026-11-30T01:54:06.971Z",
   "nextId": 33,
   "bai": [
     {
@@ -1063,8 +1063,8 @@
       "series": "tinh-yeu",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-29T15:03:43.831Z",
-      "trangThai": 4,
+      "ngayCapNhat": "2026-11-30T01:54:06.971Z",
+      "trangThai": 6,
       "lichSu": [
         {
           "tu": null,
@@ -1089,6 +1089,18 @@
           "den": 4,
           "luc": "2026-11-29T15:03:43.831Z",
           "ghiChu": "Ông chủ gửi bản MP3 để dựng. Tí lưu nhạc chính và chuyển đánh giá."
+        },
+        {
+          "tu": 4,
+          "den": 5,
+          "luc": "2026-11-30T01:54:06.971Z",
+          "ghiChu": "Ông chủ duyệt bản dựng và ảnh bìa."
+        },
+        {
+          "tu": 5,
+          "den": 6,
+          "luc": "2026-11-30T01:54:06.971Z",
+          "ghiChu": "Tí phát hành MV công khai trên YouTube theo yêu cầu của Ông chủ."
         }
       ],
       "loiVersions": [
@@ -1183,8 +1195,8 @@
       "mota": "Anh nói xong một câu là chuyện hai người kết thúc. Với cô, đó mới là ngày đầu phải tập sống thiếu anh.\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.",
       "shorts": "S1: Từ «Chúng mình không hợp nhau» đến «Đang cố giữ lấy nhau». S2: Từ «Em muốn hỏi cho đến cùng» tới «Em có muốn xa anh đâu», chọn đoạn liền mạch theo bản thu. Mốc cắt chờ MP3.",
       "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
+      "linkYoutube": "https://youtu.be/GQczVSNGAPA",
+      "ngayPhatHanh": "2026-11-30",
       "ghiChu": "Bài số 05 · Tango ballad, nữ solo. Cô gái nghe người yêu nói «chúng mình không hợp nhau» và tập quen với cuộc sống sau câu chia tay.",
       "promptChatGPT": "",
       "caiDatSuno": {
