@@ -601,6 +601,11 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
   dlg.addEventListener('input', e => {
     if (e.target.dataset.f || e.target.dataset.sv !== undefined) { dirty = true; $('#d-dirty').textContent = 'Có thay đổi chưa lưu'; }
     if (e.target.dataset.k === 'linkYoutube') { const nut = $(`[data-mo-sv="${e.target.dataset.sv}"]`, dlg); if (nut) nut.disabled = !linkOk(e.target.value.trim()); }
+    if (e.target.dataset.k === 'tiktokLink') {               // dán link TikTok thì tự đánh dấu "Đã tải lên TikTok" (30/11/2026)
+      const i = e.target.dataset.sv, ok = linkOk(e.target.value.trim());
+      const nut = $(`[data-mo-tk="${i}"]`, dlg); if (nut) nut.disabled = !ok;
+      const hop = $(`[data-sv="${i}"][data-k="tiktokHen"]`, dlg); if (hop && ok) hop.checked = true;
+    }
     if (e.target.id === 'd-tieude') capNhatTieuDe();
     if (e.target.id === 'd-thumb') capNhatThumb();
     if (e.target.id === 'd-yt') capNhatNutYT();
@@ -614,6 +619,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
     });
     const sv = bai.shortVideos || [];
     $$('[data-sv]', dlg).forEach(el => { const x = sv[+el.dataset.sv]; if (x) x[el.dataset.k] = el.type === 'checkbox' ? (el.checked ? 'x' : '') : el.value.trim(); });
+    sv.forEach(x => { if (linkOk(x.tiktokLink)) x.tiktokHen = 'x'; });   // có link TikTok tức là đã đăng
     bai.ten = bai.ten.trim() || 'Bài chưa đặt tên';
     bai.ngayCapNhat = new Date().toISOString();
     dirty = false; $('#d-dirty').textContent = '';
