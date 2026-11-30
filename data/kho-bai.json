@@ -1063,7 +1063,7 @@
       "series": "tinh-yeu",
       "tuan": 3,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-30T01:54:06.971Z",
+      "ngayCapNhat": "2026-11-30T02:55:56.154Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -1208,7 +1208,47 @@
         "styleInfluence": 80,
         "variety": "Normal",
         "personalize": false
-      }
+      },
+      "shortVideos": [
+        {
+          "ma": "NPT-0007-S1",
+          "batDau": 46.47,
+          "ketThuc": 80.81,
+          "doan": "Đoạn điệp khúc đầu",
+          "file": "Nhac_Phong_Tra/NPT-0007/video/short-01.mp4",
+          "linkDrive": "https://drive.google.com/file/d/1uDjG9vEgKB-ZGiLUEvJcJ9zEEsw-pdQS/view?usp=drivesdk",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1LjNPjakpZDjWivGp_BYqJOaP0Faxfyu4",
+          "tieude": "Chúng mình không hợp nhau | Chúng Mình Không Hợp Nhau #Shorts",
+          "lichDang": "2026-12-04T12:00",
+          "ngayDang": "2026-12-04",
+          "linkYoutube": "https://youtube.com/shorts/VclapdXkAT4",
+          "ghiChu": "Đã hẹn giờ YouTube. Mốc cắt theo storyboard.",
+          "luc": "2026-11-30T02:55:56.154Z",
+          "tiktokHen": "",
+          "tiktokLink": "",
+          "tiktokMota": "Chúng mình không hợp nhau | Chúng Mình Không Hợp Nhau\nMột câu chia tay khép lại mọi chuyện với anh, còn em mới bắt đầu tập sống thiếu anh.\n🎧 Nghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #ChungMinhKhongHopNhau #nhacviet #nhactamtrang #nhachaymoingay",
+          "tiktokLich": "2026-11-30T16:30"
+        },
+        {
+          "ma": "NPT-0007-S2",
+          "batDau": 183.85,
+          "ketThuc": 222.24,
+          "doan": "Cuối điệp khúc và outro",
+          "file": "Nhac_Phong_Tra/NPT-0007/video/short-02.mp4",
+          "linkDrive": "https://drive.google.com/file/d/165gYInvTWNBqM5wq1TT5_Wo-f0VdCsu4/view?usp=drivesdk",
+          "linkThuMuc": "https://drive.google.com/drive/folders/1LjNPjakpZDjWivGp_BYqJOaP0Faxfyu4",
+          "tieude": "Còn em đau đến bao giờ? | Chúng Mình Không Hợp Nhau #Shorts",
+          "lichDang": "2026-12-05T12:00",
+          "ngayDang": "2026-12-05",
+          "linkYoutube": "https://youtube.com/shorts/bdIVBVycOF8",
+          "ghiChu": "Đã hẹn giờ YouTube. Mốc cắt theo storyboard.",
+          "luc": "2026-11-30T02:55:56.154Z",
+          "tiktokHen": "",
+          "tiktokLink": "",
+          "tiktokMota": "Còn em đau đến bao giờ? | Chúng Mình Không Hợp Nhau\nAnh nói như thể cả hai cùng muốn dừng lại, còn em vẫn đau vì một lời chia tay mình chưa từng muốn.\n🎧 Nghe bản đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill\nLời do kênh sáng tác, nhạc và hình ảnh tạo với sự hỗ trợ của AI.\n#nhacphongtra #ChungMinhKhongHopNhau #nhacviet #nhactamtrang #nhachaymoingay",
+          "tiktokLich": "2026-12-02T16:30"
+        }
+      ]
     },
     {
       "id": "NPT-0008",
