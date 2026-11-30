@@ -55,7 +55,7 @@ Kênh bắt đầu từ tháng 11/2026. Đến 19/11/2026 kênh có 4 người �
 
 Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong giai đoạn 23/11/2026–07/03/2027. Cột Bắt đầu là ngày bắt đầu tuần sản xuất. Ngày bên cạnh bài chưa phát hành là mốc đăng dự kiến, tính theo giờ Việt Nam. MV chỉ xuất bản sau khi nghe và duyệt bản cuối, có thể dời nếu bản dựng chưa đạt.
 
-**Ưu tiên:** Mưa Qua Ô Cửa Sổ đã phát hành ngày 29/11/2026. Chúng Mình Không Hợp Nhau đã chốt lời V5, có MP3 và 13 ảnh trên Drive, đã có bản xem trước MV, đang dựng S1 và S2. Đừng Hẹn Em Kiếp Sau đã có lời biên tập chờ duyệt. Đưa nhóm bài Tết vào tuần 10–11. Ông chủ chốt giữ bốn suất này trong lịch và đổi tên bài Noel thành Noel Này Anh Bên Ai?.
+**Ưu tiên:** Mưa Qua Ô Cửa Sổ đã phát hành ngày 29/11/2026. Chúng Mình Không Hợp Nhau đã chốt lời V5, có MP3 và 13 ảnh trên Drive, đã có bản xem trước MV và 2 bản Short dọc S1 (34,34 giây), S2 (38,40 giây), chờ duyệt. Đừng Hẹn Em Kiếp Sau đã có lời biên tập chờ duyệt. Đưa nhóm bài Tết vào tuần 10–11. Ông chủ chốt giữ bốn suất này trong lịch và đổi tên bài Noel thành Noel Này Anh Bên Ai?.
 
 | Tuần sản xuất | Bắt đầu | Bài 1 | Bài 2 |
 |---|---|---|---|
@@ -82,7 +82,7 @@ Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong
 | Thứ tự còn lại | Mã bài | Bài | Hướng biên tập |
 |---:|---|---|---|
 | 1 | NPT-0010 | Mưa Qua Ô Cửa Sổ | Giữ lời V3 · Đã phát hành ngày 29/11/2026. |
-| 2 | NPT-0007 | Chúng Mình Không Hợp Nhau | Viết mới · Góc nhìn cô gái nghe câu chia tay «chúng mình không hợp nhau». Lời V5 đã chốt. Style V3 và storyboard 13 cảnh đã chuẩn bị. MP3 và 13 ảnh đã có trên Drive, đã có bản xem trước MV, đang dựng S1 và S2. |
+| 2 | NPT-0007 | Chúng Mình Không Hợp Nhau | Viết mới · Góc nhìn cô gái nghe câu chia tay «chúng mình không hợp nhau». Lời V5 đã chốt. Style V3 và storyboard 13 cảnh đã chuẩn bị. MP3 và 13 ảnh đã có trên Drive, đã có bản xem trước MV và 2 bản Short dọc S1 (34,34 giây), S2 (38,40 giây), chờ duyệt. |
 | 3 | NPT-0026 | Đừng Hẹn Em Kiếp Sau | Gọt lời · Giữ câu hỏi Tối thứ Bảy anh có rảnh không? và lựa chọn cô tự có lịch của mình. |
 | 4 | NPT-0019 | Đàn Ông Cũng Biết Khóc | Gọt lời · Cho Ba ơi, khóc cũng được làm hook. Giữ cảnh con kéo ghế ngồi cạnh ba. |
 | 5 | NPT-0012 | Đêm Nay Còn Ai Thức? | Gọt lời · Giữ cảnh cô bán bánh ngân đúng bài người lái xe vừa nghe. Sửa những câu thoại còn cứng. |
