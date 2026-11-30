@@ -43,7 +43,7 @@ Các trường trang tự thêm vào mỗi bài để theo dõi đồng bộ: `r
 Bài thiếu trường vẫn dùng được, trang tự bổ sung giá trị mặc định. Trang cũng nhận lời ghi dạng phẳng `"loi": "..."` và `"style": "..."`.
 
 ## Trường `shortVideos` (Shorts, thêm 26/11/2026)
-Mỗi bài có mảng `shortVideos`, Tèo ghi. Tí không cần sửa trường này.
+Mỗi bài có mảng `shortVideos`. **Từ 30/11/2026 Tí ghi toàn bộ** (dựng, đăng YouTube, TikTok). Tèo chỉ sửa khi đồng bộ dữ liệu hoặc sửa lỗi kỹ thuật theo yêu cầu của Ông chủ.
 
 ```json
 "shortVideos": [{
@@ -83,4 +83,4 @@ NPT_URL=https://chutieuhamchoi.github.io/Nhac-phong-tra/ python3 tests/kiem_thu_
 
 ## Trường TikTok trong shortVideos (29/11/2026)
 
-Mỗi Short có thêm: `tiktokLich` ("YYYY-MM-DDTHH:mm" giờ VN), `tiktokHen` ("x" = đã tải lên TikTok, hẹn giờ hoặc đăng ngay), `tiktokLink` (link bài TikTok khi đã lên), `tiktokMota` (chú thích TikTok). Tí giữ nguyên các trường này khi ghi bài. Trên web, các trường này sửa ở tab **TikTok** của trang chi tiết bài.
+Mỗi Short có thêm: `tiktokLich` ("YYYY-MM-DDTHH:mm" giờ VN), `tiktokHen` ("x" = đã tải lên TikTok, hẹn giờ hoặc đăng ngay), `tiktokLink` (link bài TikTok khi đã lên), `tiktokMota` (chú thích TikTok). Tí ghi các trường này, kể cả `tiktokHen`, `tiktokLink` sau khi đăng. Trên web, các trường này sửa ở tab **TikTok** của trang chi tiết bài.

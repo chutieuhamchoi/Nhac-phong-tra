@@ -118,13 +118,13 @@ Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong
 
 Không kéo dài playlist bằng bài chưa đạt chất lượng. Shorts chọn từ những đoạn có điểm nhớ, không ép đủ số lượng.
 
-### Hạng mục Shorts (Tèo toàn quyền, từ 26/11/2026)
+### Hạng mục Shorts (Tí phụ trách, chốt 30/11/2026)
 
-- **Người làm:** Tèo chọn đoạn, dựng, đăng và theo dõi. Ông chủ chỉ chọn file khi tải lên. Quy trình chi tiết: `docs/QUY-TRINH-LAM-VIEC.md`, bước 9.
+- **Người làm:** Tí chọn đoạn, dựng S1 và S2, soạn tiêu đề, mô tả, hashtag; sau khi Ông chủ duyệt, Tí tải lên, hẹn giờ trên YouTube và TikTok, cập nhật link và trạng thái. Quy trình chi tiết: `docs/QUY-TRINH-LAM-VIEC.md`, bước 9.
 - **Định dạng:** khung dọc 1080×1920, 30–45 giây, đoạn điệp khúc hoặc cao trào, có phụ đề lời và tên bài, cắt từ ảnh cảnh của MV.
 - **Nhịp đăng (Ông chủ chốt 28/11/2026, thay nhịp 1 clip/ngày ngày 27/11):** **2 clip mỗi ngày, 12:00 và 19:30**. Không xếp 2 clip của cùng một bài trong một ngày; Short của MV mới lên sớm nhất. **Mỗi MV chỉ làm đúng 2 Short (S1, S2), không làm S3 (Ông chủ chốt 28/11/2026).** Khi hết clip thì nghỉ đăng Short tới khi có MV mới, không lấy thêm đoạn từ MV cũ. Mỗi bài mới đăng có ít nhất 1 Short trong tuần phát hành, gắn video liên quan là MV đầy đủ (sau khi Ông chủ xác minh kênh).
 - **Nguồn clip:** chỉ từ MV mới, mỗi MV 2 Short (S1 điệp khúc, S2 đoạn hook khác). Với 2 MV/tuần là 4 clip/tuần, nên nhịp 2 clip/ngày chỉ chạy được khoảng 2 ngày sau mỗi MV; những ngày còn lại không có Short. Dựng S1/S2 ngay khi MV đăng và xếp lịch lên sớm nhất.
-- **Cách đăng đỡ việc cho Ông chủ:** mỗi lần Ông chủ ngồi máy, tải lên 3–4 clip một lượt (Ông chủ chọn file từng clip), Tèo đặt **lịch công khai** 12:00/19:30 các ngày tiếp theo. Không cần ngồi máy mỗi tối.
+- **Cách đăng đỡ việc cho Ông chủ:** mỗi lần Ông chủ ngồi máy, tải lên 3–4 clip một lượt (Ông chủ chọn file từng clip), Tí đặt **lịch công khai** 12:00/19:30 các ngày tiếp theo. Không cần ngồi máy mỗi tối.
 - **Ưu tiên khi xếp lịch:** clip của bài vừa phát hành trước; sau đó bài có lượt xem MV tốt (kéo thêm), rồi bài đang yếu.
 - **Quản lý:** từng clip ghi trong `shortVideos` của bài (thư viện Kho bài, tab YouTube). Tab Kế hoạch đếm số Shorts đã đăng mỗi tuần.
 - **Đo hiệu quả (sau 7 ngày):** lượt xem, tỷ lệ xem hết, người đăng ký mới từ Short, lượt chuyển sang MV.
@@ -155,7 +155,7 @@ Không kéo dài playlist bằng bài chưa đạt chất lượng. Shorts chọ
 - **Khi đăng:** bật nhãn "AI-generated content". Chú thích gồm câu hook kèm tên bài, một câu kể chuyện, dòng "Nghe bản đầy đủ trên YouTube", câu khai báo AI và 5 hashtag (#nhacphongtra #<TenBai> #nhacviet #nhactamtrang #nhachaymoingay). Chú thích từng clip lưu trong trường `tiktokMota` của kho bài.
 - **Cách đăng:** TikTok Studio trên web (tiktok.com/tiktokstudio/upload) hoặc điện thoại. Web chỉ nhận 1 file mỗi lần. File lấy thẳng từ `Nhac_Phong_Tra/NPT-xxxx/video/short-0N.mp4` (không còn thư mục chép `_TikTok`).
 - **Theo dõi:** trên web, mở bài → tab **TikTok**: mỗi clip có lịch, tình trạng, chú thích (nút Chép), link bài TikTok, nút 📂 Mở thư mục / ▶ Mở file / 📋 Chép đường dẫn. Thẻ bài trong Kho bài hiện ♪ TikTok / ⏰ TikTok / 📅 TikTok.
-- **Phân việc (Ông chủ chốt 29/11/2026):** Tí soạn và cập nhật nội dung TikTok (lịch, hook, chú thích `tiktokMota`, hashtag, bảng kế hoạch này). Tèo chỉ ghi thông tin sau khi đăng (`tiktokHen`, `tiktokLink`, link Drive) và sửa mã website.
+- **Phân việc (Ông chủ chốt lại 30/11/2026):** Tí phụ trách toàn bộ TikTok: lịch, hook, chú thích `tiktokMota`, hashtag, đăng clip, ghi `tiktokHen`, `tiktokLink` và bảng kế hoạch này. TikTok dùng lại hai Short YouTube. Tèo chỉ sửa mã trang kế hoạch khi được yêu cầu.
 
 | # | Lịch TikTok | Mã | Hook | Tình trạng |
 |---|---|---|---|---|
@@ -192,15 +192,15 @@ Các mốc bài đăng trong bảng là tham chiếu theo nhịp 1 bài/tuần. 
 - **Mô tả:** 2 dòng kể câu chuyện bài hát, lời bài hát, dòng "Lời do kênh sáng tác, nhạc và hình ảnh được tạo với sự hỗ trợ của AI", hashtag.
 - **Thẻ YouTube:** 10–15 thẻ, phân cách bằng dấu phẩy, tổng dưới 500 ký tự.
 
-## 8. Phân công và quy trình sản xuất (chốt 19/11/2026)
+## 8. Phân công và quy trình sản xuất (chốt lại 30/11/2026)
 
 Chi tiết: `docs/PHOI-HOP-CHATGPT-CLAUDE.md`.
 
 | Ai | Việc |
 |---|---|
-| ChatGPT | Đề xuất ý tưởng theo lịch, viết lời, prompt Suno, nhận xét giai điệu và cao trào, storyboard và ảnh, tải ảnh lên Drive, metadata YouTube, cập nhật `kho-bai.json` |
-| Claude | Đọc storyboard và metadata trên GitHub, lấy ảnh và MP3 trên Drive, dựng và kiểm tra video, xuất preview, hoàn thiện video, hỗ trợ đăng YouTube, kiểm tra trong Studio (thẻ, nhãn AI, danh mục, chế độ hiển thị, chất lượng), lấy link; phát triển website và công cụ |
-| Chủ kênh | Chọn ý tưởng, duyệt lời, chọn bản Suno và cung cấp MP3, duyệt video và metadata |
+| Tí (ChatGPT) | Sản xuất và đăng nội dung: ý tưởng, lời, prompt Suno, storyboard và ảnh; dựng MV và hai Short S1, S2; ảnh bìa MV; tiêu đề, mô tả, hashtag, khai báo AI; sau khi Ông chủ duyệt, tải lên, hẹn giờ hoặc xuất bản trên YouTube và TikTok theo lịch đã chốt; cập nhật link, trạng thái trong kho bài và kế hoạch |
+| Tèo (Claude) | Kỹ thuật trang kế hoạch trong repo: sửa lỗi hiển thị, đồng bộ dữ liệu, cải tiến trang khi được yêu cầu; việc phát sinh khác theo yêu cầu cụ thể của Ông chủ |
+| Ông chủ | Chọn ý tưởng, duyệt lời, chọn bản Suno và cung cấp MP3, duyệt MV, Short, ảnh bìa và metadata |
 
 **Quy trình mỗi bài**
 
@@ -208,10 +208,10 @@ Chi tiết: `docs/PHOI-HOP-CHATGPT-CLAUDE.md`.
 2. Sáng tác: ChatGPT viết lời và prompt Suno, sửa đến khi chủ kênh duyệt.
 3. Tạo nhạc: chủ kênh chọn bản Suno, đặt MP3 vào `NPT-xxxx/nhac/`.
 4. Hình ảnh: ChatGPT làm storyboard (`anh/<MA_BAI>/storyboard.json` trên GitHub) và ảnh, tải ảnh vào `NPT-xxxx/anh/`.
-5. Dựng video: Claude kiểm tra tài nguyên, dựng preview vào `NPT-xxxx/video/`.
-6. Duyệt phát hành: chủ kênh duyệt video và metadata.
-7. Đăng YouTube: Claude làm các bước kỹ thuật được phép, kiểm tra trong Studio, lấy URL.
-8. Đồng bộ kho bài: ghi trạng thái, URL, ngày phát hành, lịch sử vào `data/kho-bai.json`.
+5. Dựng: Tí dựng MV, S1, S2 và ảnh bìa vào `NPT-xxxx/video/`, `NPT-xxxx/anh/thumbnail.png`.
+6. Duyệt phát hành: Ông chủ duyệt MV, hai Short, ảnh bìa và metadata.
+7. Đăng: Tí tải lên, hẹn giờ hoặc xuất bản trên YouTube và TikTok, kiểm tra nhãn AI và danh sách phát, lấy URL.
+8. Đồng bộ kho bài (Tí): ghi trạng thái, URL, ngày phát hành, lịch sử vào `data/kho-bai.json`.
 
 Chỉ đánh dấu "Đã đăng YouTube" khi đã xác minh video trên YouTube. Trước khi ghi một file trên GitHub, đọc lại bản mới nhất; ChatGPT và Claude không sửa cùng một file cùng lúc.
 
@@ -234,7 +234,7 @@ Chỉ đánh dấu "Đã đăng YouTube" khi đã xác minh video trên YouTube.
 |---|---|
 | Đầu tuần | Tí triển khai hai bài theo lịch. Ông chủ duyệt lời. |
 | Giữa tuần | Ông chủ thử và chọn bản Suno. Tí phác storyboard sau khi duyệt lời, chuẩn bị ảnh và cập nhật mốc sơ bộ khi có MP3. |
-| Cuối tuần | Tèo chốt mốc theo lời hát thật và dựng preview cho bài đủ tài nguyên. Ông chủ duyệt trước khi xếp lịch đăng. |
+| Cuối tuần | Tí dựng MV, hai Short và ảnh bìa cho bài đủ tài nguyên. Ông chủ duyệt, Tí hẹn giờ đăng YouTube và TikTok. |
 | Chủ Nhật | Xem số liệu và tiến độ sản xuất. |
 
 ## 10. Rủi ro
@@ -246,7 +246,7 @@ Chỉ đánh dấu "Đã đăng YouTube" khi đã xác minh video trên YouTube.
 | Hai bài cùng chủ đề phát hành sát nhau | Xếp lịch theo độ khác biệt về câu chuyện, cảm xúc và thể loại |
 | Bài tạo bằng gói miễn phí | Chỉ dùng bài tạo khi đang có gói Pro |
 | Trùng bài có bản quyền | Không nhắc tên ca sĩ, nhạc sĩ thật; nghe kỹ trước khi đăng |
-| ChatGPT và Claude ghi đè dữ liệu của nhau | Đọc SHA mới nhất trước khi ghi, mỗi bên sửa đúng phần mình phụ trách |
+| Tí và Tèo ghi đè dữ liệu của nhau | Đọc SHA mới nhất trước khi ghi; Tí ghi dữ liệu nội dung, Tèo chỉ sửa mã trang và đồng bộ khi được yêu cầu |
 | Mất động lực | Đánh giá theo giờ xem hằng tuần; dự kiến 9–12 tháng mới bật kiếm tiền |
 
 **Lưu ý kiểm chứng:** Các nhận định về ngưỡng kiếm tiền YouTube cần được đối chiếu lại với chính sách YouTube chính thức trước khi dùng để ra quyết định.

@@ -7,8 +7,10 @@ Bản nháp do **Tèo** (Claude) tổng hợp ngày 22/11/2026, rút từ hai b�
 | Tên gọi | Là ai | Vai trò |
 |---|---|---|
 | **Ông chủ** | Chủ kênh | Quyết định, duyệt, làm nhạc trên Suno |
-| **Tí** | ChatGPT | Sáng tác: ý tưởng, lời, prompt Suno, storyboard, ảnh, metadata |
-| **Tèo** | Claude | Kỹ thuật và phát hành: kiểm tra, dựng video, đăng YouTube, website, công cụ |
+| **Tí** | ChatGPT | Sản xuất và đăng nội dung: ý tưởng, lời, prompt Suno, storyboard, ảnh; dựng MV và hai Short S1/S2, ảnh bìa; tiêu đề, mô tả, hashtag, khai báo AI; đăng YouTube và TikTok; cập nhật kho bài và kế hoạch |
+| **Tèo** | Claude | Kỹ thuật trang kế hoạch (website trong repo): sửa lỗi hiển thị, đồng bộ dữ liệu, cải tiến trang khi được yêu cầu; việc khác theo yêu cầu cụ thể của Ông chủ |
+
+**Phân công chốt 30/11/2026 (Ông chủ):** Tí phụ trách sản xuất và đăng nội dung: dựng MV và hai Short S1, S2 cho mỗi bài, làm ảnh bìa MV, chuẩn bị tiêu đề, mô tả, hashtag và khai báo AI; sau khi Ông chủ duyệt, Tí tải lên, hẹn giờ hoặc xuất bản trên YouTube và TikTok theo lịch đã chốt, rồi cập nhật link và trạng thái trong kho bài và kế hoạch. TikTok dùng lại hai Short YouTube. Tèo phụ trách kỹ thuật trang kế hoạch trong repo (sửa lỗi hiển thị, đồng bộ dữ liệu, cải tiến trang khi được yêu cầu); việc phát sinh khác làm theo yêu cầu cụ thể của Ông chủ.
 
 Trong commit, lịch sử kho bài (`lichSu`) và tin nhắn bàn giao, ghi rõ ai làm: "Tí …", "Tèo …", "Ông chủ …".
 
@@ -29,13 +31,13 @@ Repo chỉ lưu chữ và dữ liệu, không lưu ảnh, nhạc hay video.
 
 | File | Nội dung | Ai sửa |
 |---|---|---|
-| `data/kho-bai.json` | Kho bài: lời, prompt Suno, bản nhạc, trạng thái, metadata YouTube, lịch sử | Tí và Tèo, theo `docs/DONG-BO-GITHUB.md` |
+| `data/kho-bai.json` | Kho bài: lời, prompt Suno, bản nhạc, trạng thái, metadata YouTube, lịch sử | Tí; Tèo chỉ sửa khi đồng bộ dữ liệu hoặc sửa lỗi kỹ thuật, theo `docs/DONG-BO-GITHUB.md` |
 | `data/lich.json` | Lịch 15 tuần | Tí, sau khi ông chủ duyệt |
 | `data/chu-de.json` | Series, tiêu chí sáng tác và duyệt | Tí, sau khi ông chủ duyệt |
-| `data/ke-hoach.md` | Kế hoạch (tab Kế hoạch trên web) | Tí và Tèo |
-| `storyboard/NPT-xxxx.md` | Storyboard dạng đọc: mốc thời gian, đoạn lời, prompt từng cảnh | Tí soạn, Tèo chốt mốc |
-| `anh/NPT-xxxx/storyboard.json` | Storyboard dạng dữ liệu cho công cụ dựng | Tèo tạo từ bản `.md` |
-| `assets/`, `index.html`, `tests/` | Website "Nhạc Phòng Trà Studio" | Tèo |
+| `data/ke-hoach.md` | Kế hoạch (tab Kế hoạch trên web) | Tí |
+| `storyboard/NPT-xxxx.md` | Storyboard dạng đọc: mốc thời gian, đoạn lời, prompt từng cảnh | Tí |
+| `anh/NPT-xxxx/storyboard.json`, `short-NN.json` | Storyboard và spec Short cho công cụ dựng | Tí |
+| `assets/`, `index.html`, `tests/`, `.github/` | Website "Nhạc Phòng Trà Studio" (trang kế hoạch), kiểm thử, workflow | Tèo |
 
 Website: https://chutieuhamchoi.github.io/Nhac-phong-tra/ (tab Kế hoạch, Lịch 15 tuần, Kho bài).
 
@@ -48,8 +50,9 @@ Nhac_Phong_Tra/
 ├── cong-cu/dung_video.py           công cụ dựng video
 └── NPT-xxxx/
     ├── nhac/nhac-chinh.mp3         bản Suno đã chọn (đúng tên này)
-    ├── anh/canh-01.png … canh-NN.png, thumbnail.png, mo-ta.md
-    └── video/final.mp4             chỉ giữ bản cuối, xoá bản nháp sau khi đăng
+    ├── anh/canh-01.png … canh-NN.png, mo-ta.md
+    ├── anh/thumbnail.png           ảnh bìa MV, PNG 1280×720 (Tí)
+    └── video/final.mp4, short-01.mp4, short-02.mp4   (Tí dựng; xoá bản nháp sau khi đăng)
 ```
 
 - Kiểm tra thư mục đã có trước khi tạo, không tạo trùng tên.
@@ -65,11 +68,11 @@ Nhac_Phong_Tra/
 | 3 | Đang tạo nhạc | Có link bản Suno đầu tiên |
 | 4 | Đang đánh giá | Có MP3 đã chọn, đang làm hình và video |
 | 5 | Duyệt phát hành | Ông chủ duyệt video và metadata |
-| 6 | Đã đăng YouTube | Tèo đã xác minh video công khai trên YouTube |
+| 6 | Đã đăng YouTube | Tí đã xác minh video công khai trên YouTube |
 
-- **3 → 4 · Đang đánh giá.** Khi Ông chủ đã chọn bản Suno để đánh giá và MP3 đúng phiên bản đã có tại `nhac/nhac-chinh.mp3`, ghi bản được chọn vào kho rồi chuyển sang 4. Tí có thể chuẩn bị storyboard, ảnh và metadata trong giai đoạn này để Tèo dựng preview.
-- **4 → 5 · Duyệt phát hành.** Tèo gửi preview và kết quả kiểm tra cho Ông chủ. Chấm 4 tiêu chí theo `data/chu-de.json`, tối đa 20 điểm. Từ 17 điểm trở lên là mức đề xuất duyệt. Điểm đánh giá hỗ trợ quyết định của Ông chủ. Chỉ chuyển sang 5 sau khi Ông chủ duyệt bản nhạc, video và metadata, gồm cả thumbnail. Nếu còn yêu cầu sửa, giữ ở 4.
-- **5 → 6 · Đã đăng YouTube.** Tèo xác minh video đã công khai và phát được rồi ghi URL, ngày phát hành và cách xác minh. Video đang riêng tư hoặc chờ lịch công khai vẫn ở 5.
+- **3 → 4 · Đang đánh giá.** Khi Ông chủ đã chọn bản Suno để đánh giá và MP3 đúng phiên bản đã có tại `nhac/nhac-chinh.mp3`, ghi bản được chọn vào kho rồi chuyển sang 4. Tí chuẩn bị storyboard, ảnh, metadata và dựng bản xem trước trong giai đoạn này.
+- **4 → 5 · Duyệt phát hành.** Tí gửi bản xem trước MV, hai Short, ảnh bìa và kết quả kiểm tra cho Ông chủ. Chấm 4 tiêu chí theo `data/chu-de.json`, tối đa 20 điểm. Từ 17 điểm trở lên là mức đề xuất duyệt. Điểm đánh giá hỗ trợ quyết định của Ông chủ. Chỉ chuyển sang 5 sau khi Ông chủ duyệt bản nhạc, video và metadata, gồm cả thumbnail. Nếu còn yêu cầu sửa, giữ ở 4.
+- **5 → 6 · Đã đăng YouTube.** Tí xác minh video đã công khai và phát được rồi ghi URL, ngày phát hành và cách xác minh. Video đang riêng tư hoặc chờ lịch công khai vẫn ở 5.
 - Mỗi lần chuyển, cập nhật `ngayCapNhat` và thêm một dòng `lichSu` với `tu`, `den`, `luc`, `ghiChu` nêu người thực hiện và căn cứ. NPT-0002 từng đi từ 3 lên 6. Từ bài sau, ghi từng mốc 3 → 4 → 5 → 6 khi đủ điều kiện.
 
 ## 4. Quy trình một bài
@@ -104,7 +107,7 @@ Nhac_Phong_Tra/
   - Khi Ông chủ báo bản Suno nào ưng, Tí so thông số thật với đề xuất; thông số nào cho kết quả tốt thì ghi lại để dùng cho bài sau cùng series.
 - Mỗi lần sửa thì ghi một phiên bản mới trong `loiVersions`, giữ bản cũ. Bản đã duyệt ghi vào `loiChon`.
   - **Chốt 22/11/2026:** khi sửa Style, ghi một phiên bản Style mới trong `styleVersions` kèm ghi chú thay đổi; bản đang dùng ở `styleChon`, `promptSuno` luôn là nội dung bản đang dùng. Chỉ thêm `loiVersions` khi lời thực sự thay đổi. Mỗi bản nhạc ghi kèm phiên bản lời và Style đã dùng. Ví dụ NPT-0002: lời V3 + Style V4.
-- Nếu đổi thể loại so với lịch (NPT-0002 đổi từ pop soul/R&B sang acoustic pop rock), ghi lại lý do vào kho bài và báo Tèo để cập nhật kế hoạch.
+- Nếu đổi thể loại so với lịch (NPT-0002 đổi từ pop soul/R&B sang acoustic pop rock), ghi lại lý do vào kho bài và cập nhật kế hoạch.
 - **Tự kiểm tra lời trước khi gửi Ông chủ**
   1. Đếm âm tiết từng dòng, đọc thành tiếng và gõ nhịp theo tempo dự kiến. So các câu có mô-típ tương ứng, rà chỗ dồn chữ, thiếu nhịp lấy hơi hoặc ngắt giữa một cụm ý. Linh hoạt số âm tiết nếu câu vẫn hát tự nhiên.
   2. Đọc các tiếng cuối câu theo cặp để kiểm tra vần và sự tự nhiên của từ ngữ. Ưu tiên đúng ý và dễ hát. Nếu phải đảo từ hoặc chèn từ đệm để ép vần, viết lại câu.
@@ -116,16 +119,16 @@ Nhac_Phong_Tra/
 - **Chốt 22/11/2026:** mỗi bản nhạc tự lưu kèm thông số đề xuất lúc thêm (`nhacVersions[].caiDat`). Nếu Ông chủ đổi thông số khi tạo, ghi vào ô Ghi chú của bản nhạc hoặc báo Tí sửa `caiDatSuno`.
 - Chọn bản ưng ý rồi:
   1. dán link Suno vào thẻ bài trên web, bấm Lưu hoặc Thêm phiên bản (cả hai đều lưu được);
-  2. đặt MP3 vào `NPT-xxxx/nhac/nhac-chinh.mp3`, hoặc gửi file cho Tèo đẩy lên.
+  2. đặt MP3 vào `NPT-xxxx/nhac/nhac-chinh.mp3`, hoặc gửi file cho Tí đẩy lên.
 - Nên đặt tên bài trên Suno trùng với tên trong kho. NPT-0002 trên Suno đang là "Yêu Lại Từ Đầu", lệch với tên kênh dùng.
 
 ### Bước 4. Storyboard và ảnh (Tí)
 
 **Storyboard**
 - Tí viết `storyboard/NPT-xxxx.md` (phác từ lời đã duyệt, cập nhật theo độ dài thật khi có MP3). Mỗi cảnh có số thứ tự, tên cảnh, đoạn lời, mô tả, prompt ảnh, prompt chuyển động.
-  - **Chốt 22/11/2026:** Tí phác storyboard ngay khi lời đã duyệt, không chờ MP3. Cảnh gắn với câu hát, không gắn với giây; mốc ghi rõ là ước lượng. Được tạo ảnh trước. Khi có đúng bản MP3 đã chọn: đo thời lượng, cập nhật mốc sơ bộ, chốt lại số cảnh (mỗi cảnh tối đa 25 giây) và ghi các câu hát cần khớp hình để Tèo chốt mốc theo lời hát thật.
+  - **Chốt 22/11/2026:** Tí phác storyboard ngay khi lời đã duyệt, không chờ MP3. Cảnh gắn với câu hát, không gắn với giây; mốc ghi rõ là ước lượng. Được tạo ảnh trước. Khi có đúng bản MP3 đã chọn: đo thời lượng, cập nhật mốc sơ bộ, chốt lại số cảnh (mỗi cảnh tối đa 25 giây) và ghi các câu hát cần khớp hình để chốt mốc theo lời hát thật.
 - Ghi rõ cảnh nào phải rơi vào câu hát nào. Ví dụ ở NPT-0002: cảnh 10 vào câu "Tối nay anh đón em tan làm".
-- Mốc thời gian của Tí chỉ là bản sơ bộ. **Tèo chốt mốc theo lời hát thật** ở bước 5, vì Suno hay đổi cấu trúc: kéo dài nhạc dạo, chèn đoạn không lời, rút gọn điệp khúc.
+- Mốc thời gian của Tí chỉ là bản sơ bộ. **Tí chốt mốc theo lời hát thật** ở bước 5, vì Suno hay đổi cấu trúc: kéo dài nhạc dạo, chèn đoạn không lời, rút gọn điệp khúc.
 - Mỗi cảnh tối đa 25 giây. Bài khoảng 3,5 phút thì cần ít nhất 9 cảnh; NPT-0002 dùng 16 cảnh.
 
 **Ảnh**
@@ -138,12 +141,10 @@ Nhac_Phong_Tra/
 - Tải ảnh vào `NPT-xxxx/anh/` với tên `canh-01.png`, `canh-02.png`…, ghi đè đúng tên khi làm lại.
   - Sau khi tải, kiểm tra lại trên Drive đủ tên cảnh, đúng kích thước và mở được. So trực quan cả loạt với ảnh chuẩn, chú ý số cảnh ở góc ảnh, biển hiệu, nét mặt và trang phục.
 
-**Thumbnail**
-- 1280×720, có nhân vật chính, cảm xúc rõ.
+**Ảnh bìa MV (Tí)**
+- PNG 1280×720, có nhân vật chính, cảm xúc rõ.
 - Chữ tên bài lớn, đúng dấu, dễ đọc khi xem nhỏ trên điện thoại.
-- Lưu `NPT-xxxx/anh/thumbnail.png`.
-
-**Tí không cần dựng video nháp.** Tèo dựng bản chính thức.
+- Lưu `Nhac_Phong_Tra/NPT-xxxx/anh/thumbnail.png`.
 
 **Mẫu prompt ảnh cho một cảnh**
 
@@ -161,81 +162,79 @@ No text, digits, logos, watermarks, borders or storyboard panels.
 - **Tông màu theo series.** Tra series và màu gợi ý trong `data/chu-de.json`, chọn một tông chủ đạo và một màu nhấn phù hợp câu chuyện. Dùng chúng qua ánh sáng, đạo cụ hoặc hậu cảnh, giữ da người tự nhiên. Ví dụ Tình yêu dùng kem, hổ phách và hồng trầm. Phòng trà đêm mưa dùng xanh xám và ánh đèn vàng. Cà phê sáng dùng kem, vàng nhạt và ánh sáng tự nhiên.
 - **Cảnh hồi tưởng.** Dùng cùng ảnh chuẩn, giữ đường nét khuôn mặt và đặc điểm nhận diện. Có thể cho nhân vật trẻ hơn vừa phải. Dùng thêm dấu hiệu như đạo cụ kỷ niệm, ánh sáng mềm hoặc tông phim ấm hơn hiện tại. Nếu cảnh là hình dung về tuổi già, đổi tuổi và màu tóc nhưng vẫn giữ các nét nhận diện của cùng nhân vật.
 
-### Bước 5. Kiểm tra ảnh, chốt timeline, dựng preview (Tèo)
-> **Từ 28/11/2026 bước này chạy tự động qua GitHub Issue + Actions** khi Tí gắn nhãn "Sẵn sàng dựng" — xem `docs/BAN-GIAO-TU-DONG.md`. Bản xem trước lưu `video/preview-v<phienBan>.mp4`; Tèo vẫn tinh chỉnh mốc theo lời hát thật khi cần (tạo phiên bản mới).
+### Bước 5. Kiểm tra ảnh, chốt timeline, dựng MV và hai Short (Tí, chốt 30/11/2026)
+> Tí dựng MV, S1, S2 và ảnh bìa. Có thể dùng công cụ dựng tự động qua GitHub Issue + Actions (nhãn "Sẵn sàng dựng", `docs/BAN-GIAO-TU-DONG.md`). Yêu cầu kỹ thuật dưới đây giữ nguyên.
 
-1. **Kiểm tra ảnh:** đủ số cảnh, kích thước, độ nét, không chữ hoặc số, nhân vật nhất quán, khớp storyboard. Nếu chưa đạt, Tèo gửi ông chủ một đoạn yêu cầu sửa trong một khung để chuyển cho Tí.
+1. **Kiểm tra ảnh:** đủ số cảnh, kích thước, độ nét, không chữ hoặc số, nhân vật nhất quán, khớp storyboard.
 2. **Chốt timeline theo lời hát thật:**
-   - Tèo dò mốc từng câu trên MP3 bằng nhận dạng giọng hát, sai số khoảng ±0,5 giây.
+   - Dò mốc từng câu trên MP3 bằng nhận dạng giọng hát, sai số khoảng ±0,5 giây.
    - Mốc đầu cảnh đặt sớm hơn câu hát 1,5–2 giây, vì chuyển cảnh (cross dissolve) dài 2 giây bắt đầu tại mốc đầu cảnh.
    - Ghi mốc đầu, mốc cuối và đoạn lời vào `storyboard/NPT-xxxx.md`, rồi tạo `anh/NPT-xxxx/storyboard.json`.
 3. **Dựng video:** `dung_video.py` xuất MP4 H.264 1920×1080, 30 khung hình/giây, AAC 256 kbps, giữ nguyên âm lượng bản gốc.
    - Hiệu ứng từng cảnh: slow zoom in, slow zoom out, slow pan left, slow pan right.
    - Lớp phủ film grain; cảnh cuối mờ dần về đen trong 4 giây.
 4. **Kiểm tra file xuất:** thời lượng, độ phân giải, âm thanh, khung hình tại các mốc quan trọng.
-5. Đặt `video/preview.mp4` lên Drive, báo ông chủ duyệt kèm danh sách điểm còn lưu ý.
+5. Đặt bản xem trước MV, `short-01.mp4`, `short-02.mp4` và `anh/thumbnail.png` lên Drive, báo ông chủ duyệt kèm danh sách điểm còn lưu ý.
 
 ### Bước 6. Duyệt (ông chủ)
-- Ông chủ duyệt video, tiêu đề, mô tả, thẻ, thumbnail.
-- Duyệt xong thì Tèo đổi tên thành `video/final.mp4` và xoá `preview.mp4` cùng các bản nháp.
+- Ông chủ duyệt MV, hai Short, tiêu đề, mô tả, thẻ, ảnh bìa.
+- Duyệt xong thì Tí lưu bản MV thành `video/final.mp4` và xoá bản nháp.
 - Không tạo thư mục chép Short riêng (`_Short-...`, `_TikTok`). YouTube và TikTok đều lấy thẳng từ `NPT-xxxx/video/short-0N.mp4` (tab TikTok có nút mở thư mục và chép đường dẫn).
 
-### Bước 7. Đăng YouTube (Tèo, ông chủ chọn file)
-1. Tèo mở YouTube Studio trong trình duyệt của app Claude desktop (đã đăng nhập tài khoản kênh) và bấm Tải lên.
-2. **Ông chủ bấm "Chọn tệp" và chọn `final.mp4`.** Tèo chưa tự gửi được file lớn qua trình duyệt.
-3. Tèo điền:
+### Bước 7. Đăng YouTube và TikTok (Tí, chốt 30/11/2026)
+Sau khi Ông chủ duyệt, Tí tải lên, hẹn giờ hoặc xuất bản MV và hai Short trên YouTube, hai Short trên TikTok, theo lịch đã chốt.
+1. Tí mở YouTube Studio và tải lên `final.mp4`, `short-01.mp4`, `short-02.mp4` (nếu cần, Ông chủ chọn file trong hộp chọn file).
+2. Gắn ảnh bìa `anh/thumbnail.png` cho MV.
+3. Tí điền và kiểm tra:
    - tiêu đề, mô tả và hashtag lấy từ kho bài;
    - 10–15 thẻ, tổng dưới 500 ký tự;
    - "không dành cho trẻ em", "Có, đã dùng AI", danh mục Nhạc, bật bình luận;
    - danh sách phát của series.
-4. Thumbnail: ông chủ bấm "Tải tệp lên" và chọn `thumbnail.png`.
-5. Đăng theo chế độ ông chủ chọn (công khai, riêng tư hoặc hẹn giờ). Tèo mở trang xem để xác minh video phát được.
-6. **Bắt buộc – đưa bài vào danh sách phát (chốt 23/11/2026).** Sau khi tải lên, Tèo kiểm tra bài đã nằm trong danh sách phát công khai của đúng series (Tình yêu → "Tình Yêu – Nhạc Phòng Trà"; Tuổi thơ → "Tuổi Thơ – Quê Nhà | Nhạc Phòng Trà Hoài Niệm"; series mới thì tạo danh sách mới). Mở trang danh sách phát để xác nhận video có trong đó, rồi ghi tên danh sách vào dòng `lichSu` khi chuyển sang 6. Chưa vào danh sách phát thì chưa coi là đăng xong. NPT-0003 từng bị sót, đã bổ sung 23/11/2026.
+4. Hẹn giờ hoặc xuất bản theo lịch đã chốt trong `data/ke-hoach.md` (MV theo ngày phát hành; Short theo nhịp 12:00/19:30). Mở trang xem để xác minh video phát được.
+5. TikTok: đăng lại S1, S2 theo lịch TikTok, bật nhãn nội dung AI, chú thích và hashtag theo `tiktokMota`.
+6. **Bắt buộc – đưa bài vào danh sách phát (chốt 23/11/2026).** Sau khi tải lên, Tí kiểm tra bài đã nằm trong danh sách phát công khai của đúng series (Tình yêu → "Tình Yêu – Nhạc Phòng Trà"; Tuổi thơ → "Tuổi Thơ – Quê Nhà | Nhạc Phòng Trà Hoài Niệm"; series mới thì tạo danh sách mới). Mở trang danh sách phát để xác nhận video có trong đó, rồi ghi tên danh sách vào dòng `lichSu` khi chuyển sang 6. Chưa vào danh sách phát thì chưa coi là đăng xong. NPT-0003 từng bị sót, đã bổ sung 23/11/2026.
 
-### Bước 8. Đồng bộ (Tèo)
-- `kho-bai.json`: `trangThai` 6, `linkYoutube`, `ngayPhatHanh`, một dòng `lichSu` ghi cách xác minh.
+### Bước 8. Đồng bộ (Tí)
+- `kho-bai.json`: `trangThai` 6, `linkYoutube`, `ngayPhatHanh`, một dòng `lichSu` ghi cách xác minh; `shortVideos`: `linkYoutube`, `ngayDang`, `lichDang`, `tiktokHen`, `tiktokLink`.
+- Theo dõi các lượt phát hành đã hẹn giờ, xác nhận khi công khai.
 - `ke-hoach.md` và `lich.json`: cập nhật mốc phát hành và việc tuần tương ứng.
 - Mở website kiểm tra: tab Kế hoạch tự tính bài đã đăng là xong.
 
-### Bước 9. Shorts (Tèo toàn quyền, chốt 26/11/2026)
-Ông chủ giao Tèo toàn quyền làm Shorts: chọn đoạn, dựng, đăng, theo dõi. Không cần chờ duyệt từng clip.
-1. **Chọn đoạn.** Sau khi bài đã đăng (trạng thái 6), Tèo chọn đoạn cao trào hoặc đoạn có điểm nhớ, thường là điệp khúc hoặc điệp khúc cuối, dài 30–45 giây. Bắt đầu 1–1,5 giây trước câu đầu, kết ở chỗ câu hát khép ý. Cột `shorts` trong kho (Tí ghi) là gợi ý, Tèo được chọn đoạn khác nếu hay hơn.
-2. **Khóa mốc.** Dò mốc từng câu trên MP3 đã phát hành bằng nhận dạng giọng hát (sai số ±0,5 giây). Phụ đề chép đúng lời trong kho bài.
-3. **Dựng.** Ghi file `anh/NPT-xxxx/short-NN.json` (đoạn, cảnh, phụ đề) rồi chạy `cong-cu/dung_short.py`:
-   - khung dọc 1080×1920, 30 khung hình/giây, H.264 + AAC 192 kbps, cắt dọc từ ảnh cảnh 16:9 và trượt ngang nhẹ theo nhân vật;
-   - chuyển cảnh mờ chồng 0,8 giây; âm thanh nguyên bản, mờ vào 0,3 giây, mờ ra 1,5 giây;
-   - chữ: tên bài + "NHẠC PHÒNG TRÀ" ở trên, phụ đề lời ở giữa dưới (tránh vùng nút của YouTube ở đáy và cạnh phải).
-   - Shorts được phép có chữ (phụ đề, tên bài); MV dài vẫn giữ nguyên tắc không chèn chữ.
-4. **Lưu.** `Nhac_Phong_Tra/NPT-xxxx/video/short-NN.mp4` trên Drive.
-5. **Đăng.** Tiêu đề theo mẫu ở mục 5, mô tả 1–2 câu + câu khai báo AI + hashtag (#Shorts, tên bài, #NhacPhongTra), nhãn AI = Có, không dành cho trẻ em, gắn **video liên quan** là MV đầy đủ của bài. Ông chủ chỉ chọn file khi tải lên. Nhịp đăng (chốt 28/11/2026): **2 clip mỗi ngày, 12:00 và 19:30**, không xếp 2 clip cùng bài trong một ngày. Ông chủ tải lên 3–4 clip một lượt (chọn file), Tèo đặt lịch công khai cho các ngày tiếp theo. Mỗi MV làm đúng 2 Short (S1, S2), không làm S3 từ MV cũ (chốt 28/11/2026); dựng ngay khi MV đăng. Ông chủ chọn file trong thư mục `<MA>/video/` của từng bài (không gom bản sao). Lưu ý Studio: không bấm Esc trong hộp tải lên (đóng hộp, video thành bản nháp); hashtag gõ trong ô tiêu đề/mô tả có thể bị gợi ý tự thay.
-6. **Ghi kho.** Thêm một mục vào `shortVideos` của bài (xem `docs/DONG-BO-GITHUB.md`): mã, đoạn, file, link Drive, tiêu đề, link YouTube, ngày đăng. Tab Kế hoạch tự đếm Shorts đã đăng trong tuần.
-7. **Theo dõi.** Sau 7 ngày xem lượt xem, tỷ lệ xem hết, người đăng ký từ Short. Clip nào giữ chân tốt thì làm thêm đoạn khác của cùng bài.
+### Bước 9. Shorts (Tí làm trọn, chốt 30/11/2026)
+Thay cho quy định "Tèo toàn quyền Shorts" ngày 26/11/2026.
+1. **Chọn đoạn.** Mỗi MV đúng 2 Short: S1 điệp khúc hoặc cao trào, S2 một hook khác, dài 30–45 giây. Bắt đầu 1–1,5 giây trước câu đầu, kết ở chỗ câu hát khép ý.
+2. **Khóa mốc.** Dò mốc từng câu trên MP3 đã phát hành (sai số ±0,5 giây). Phụ đề chép đúng lời trong kho bài.
+3. **Dựng.** Khung dọc 1080×1920, 30 khung hình/giây, H.264 + AAC 192 kbps, cắt dọc từ ảnh cảnh 16:9 và trượt ngang nhẹ theo nhân vật (công cụ có sẵn: `cong-cu/dung_short.py` với spec `anh/NPT-xxxx/short-NN.json`). Chữ: tên bài + "NHẠC PHÒNG TRÀ" ở trên, phụ đề lời ở giữa dưới. MV dài vẫn không chèn chữ.
+4. **Lưu.** `Nhac_Phong_Tra/NPT-xxxx/video/short-01.mp4`, `short-02.mp4`, dùng chung cho YouTube và TikTok.
+5. **Đăng.** Sau khi Ông chủ duyệt: tiêu đề theo mẫu ở mục 5, mô tả 1–2 câu + "Nghe bản đầy đủ: <link MV>" + câu khai báo AI + hashtag (#Shorts, tên bài, #NhacPhongTra), nhãn AI = Có, không dành cho trẻ em, cùng danh sách phát với MV. Hẹn giờ theo lịch đã chốt (mặc định 2 clip/ngày, 12:00 và 19:30, không xếp 2 clip cùng bài một ngày). Đăng lại trên TikTok theo lịch TikTok. Lưu ý Studio: không bấm Esc trong hộp tải lên; hashtag gõ trong ô tiêu đề/mô tả có thể bị gợi ý tự thay.
+6. **Ghi kho.** Ghi mục `shortVideos` của bài (xem `docs/DONG-BO-GITHUB.md`) và bảng Shorts/TikTok trong `data/ke-hoach.md`.
+7. **Theo dõi.** Theo dõi lượt phát hành đã hẹn giờ; sau 7 ngày xem lượt xem, tỷ lệ xem hết, người đăng ký từ Short.
 
 ## 5. Metadata YouTube
 
 - **Tiêu đề (chốt 22/11/2026, Ông chủ chọn phương án A):** `<Tên bài> | <Thể loại> – Nhạc Phòng Trà`. Ví dụ: `Yêu Nhau Lại Từ Đầu | Acoustic Pop Rock – Nhạc Phòng Trà`.
-  - Mẫu chính thức, áp dụng từ bài tiếp theo (sau NPT-0002). Tí đặt tiêu đề theo mẫu này trong kho bài; Tèo kiểm tra lại khi đăng.
+  - Mẫu chính thức, áp dụng từ bài tiếp theo (sau NPT-0002). Tí đặt tiêu đề theo mẫu này trong kho bài và kiểm tra lại khi đăng.
   - Giữ nguyên tiêu đề các video đã phát hành, kể cả NPT-0002 ("Yêu Nhau Lại Từ Đầu | Acoustic Pop Rock Việt | Nhạc Phòng Trà").
   - Lý do chọn: gọn, dùng được cho mọi thể loại, ít bị cắt trên điện thoại. Phương án B (`<Tên bài> | <Thể loại> Việt | Nhạc Phòng Trà`) không dùng.
 - **Mô tả:** đoạn giới thiệu câu chuyện, khẩu hiệu kênh, câu khai báo AI, 3–5 hashtag.
 - **Thẻ:** 10–15 thẻ gồm tên bài, thể loại, chủ đề, "nhạc phòng trà", "nhạc phòng trà cà phê chill".
   - Tí chuẩn bị thẻ phân cách bằng dấu phẩy, tổng dưới 500 ký tự. Hashtag nằm riêng trong mô tả.
 - **Danh sách phát YouTube theo series:** "Tuổi Thơ – Quê Nhà | Nhạc Phòng Trà Hoài Niệm", "Tình Yêu – Nhạc Phòng Trà". Series mới thì tạo danh sách mới. Danh sách cá nhân của ông chủ để Riêng tư.
-- **Shorts từ hook.** Tí chọn câu hook và 1–3 câu liền kề đủ ý, ghi vào `shorts` trong kho bài. Đề xuất trích đoạn dọc khoảng 30–60 giây, gồm đoạn vào câu và điểm kết tự nhiên. Gửi kèm câu mở, câu kết và gợi ý cảnh để Tèo xác nhận mốc trên bản nhạc đã chọn và dựng clip. Nếu dùng phụ đề, chép đúng lời thực tế trên bản Suno.
+- **Shorts từ hook.** Tí chọn câu hook và 1–3 câu liền kề đủ ý, ghi vào `shorts` trong kho bài. Đề xuất trích đoạn dọc khoảng 30–60 giây, gồm đoạn vào câu và điểm kết tự nhiên. Tí dùng các đoạn này để dựng S1 và S2. Nếu dùng phụ đề, chép đúng lời thực tế trên bản Suno.
 - **Mẫu tiêu đề Shorts.** `<Câu hook ngắn> | <Tên bài> #Shorts`. Nếu hook trùng tên bài, dùng `<Tên bài> | <Cụm tạo bối cảnh> #Shorts`. Ví dụ: `Yêu Nhau Lại Từ Đầu | Hẹn hò như ngày xưa #Shorts`.
 
 ## 6. Quy tắc phối hợp trên GitHub
 
 - Trước khi ghi một file, đọc lại bản mới nhất trên `main`. Nếu bên kia vừa đẩy thay đổi thì gộp lên trên, không ghi đè.
-- Tí và Tèo không sửa cùng một file cùng lúc. Mỗi commit ghi mã bài và người làm.
+- Tí và Tèo không sửa cùng một file cùng lúc. Tèo chỉ sửa dữ liệu khi đồng bộ hoặc sửa lỗi kỹ thuật. Mỗi commit ghi mã bài và người làm.
 - Bài đã phát hành giữ nguyên lời, trạng thái, ngày phát hành, URL.
 - Sau khi sửa dữ liệu chạy `node --test tests/data.test.js`.
 
 ## 7. Bàn giao giữa Tí và Tèo
 
-**Bàn giao dựng video:** qua GitHub Issue của bài (khối ```ban-giao```, nhãn Sẵn sàng dựng → Đang dựng → Chờ duyệt / Cần xử lý), Actions tự dựng và phản hồi — xem `docs/BAN-GIAO-TU-DONG.md`.
+**Công cụ dựng tự động (Tí dùng khi cần):** qua GitHub Issue của bài (khối ```ban-giao```, nhãn Sẵn sàng dựng → Đang dựng → Chờ duyệt / Cần xử lý), Actions tự dựng và phản hồi — xem `docs/BAN-GIAO-TU-DONG.md`.
 
-Các việc khác, Ông chủ là người chuyển lời giữa Tí và Tèo. Mỗi lần bàn giao ghi đủ:
+Khi cần Tèo sửa trang kế hoạch hoặc làm việc phát sinh, Ông chủ chuyển yêu cầu cụ thể cho Tèo. Mỗi lần bàn giao ghi đủ:
 
 - mã bài và tên bài;
 - những gì đã xong, kèm đường dẫn file trên Drive hoặc GitHub và mã commit;
@@ -246,11 +245,11 @@ Tin nhắn cần chuyển cho bên kia thì đặt **trong một khung duy nhấ
 
 ## 8. Việc còn tồn (cập nhật 25/11/2026)
 
-- Danh sách phát "Tình Yêu – Nhạc Phòng Trà" (3 bài): chuyển sang xếp theo ngày đăng. Tèo chưa mở được trang cài đặt danh sách phát trong trình duyệt tích hợp.
+- Danh sách phát "Tình Yêu – Nhạc Phòng Trà" (3 bài): chuyển sang xếp theo ngày đăng (Tí phụ trách từ 30/11/2026).
 - NPT-0001: bổ sung link bản Suno đã chọn (`nhacChon`) vào kho.
 - NPT-0003, NPT-0004: xác nhận Style và thông số Suno thực tế đã dùng (`caiDat` hiện là bộ đề xuất lúc ghi kho).
 - "Cánh Diều Tuổi Thơ": kiểm tra nhãn AI và gói Suno, bật bình luận, thêm thẻ, cho vào danh sách phát Tuổi Thơ.
-- Shorts: Tèo đã dựng 5 clip đầu (NPT-0001–0004, NPT-0008) ngày 26/11/2026, theo dõi trạng thái đăng trong `shortVideos` của từng bài. TikTok chưa làm.
+- Shorts (lịch sử): Tèo đã dựng 5 clip đầu (NPT-0001–0004, NPT-0008) ngày 26/11/2026, theo dõi trạng thái đăng trong `shortVideos` của từng bài. TikTok chưa làm.
 - Tab Kế hoạch: ô đếm "việc trong lịch đã xong" chưa phản ánh tiến độ.
 - Hiệu ứng mưa: cần video lớp phủ mưa có giấy phép sử dụng.
 - Dọn file thử trên Drive: `NPT-0001/kiem-thu-anh-that.png`, `kiem-thu-claude.mp4`, `NPT-0001-anh-nen.zip`, `video/kiem-thu-37mb.mp4`.

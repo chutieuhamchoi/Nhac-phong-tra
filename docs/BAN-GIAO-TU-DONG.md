@@ -1,5 +1,7 @@
 # Bàn giao tự động Tí → Tèo (chốt 28/11/2026)
 
+> **Cập nhật 30/11/2026:** Tí phụ trách dựng MV, Short và ảnh bìa. Quy trình Issue + Actions dưới đây là công cụ dựng tự động Tí dùng khi cần; "Tèo (tự động)" là GitHub Actions. Tèo bảo trì mã workflow khi Ông chủ yêu cầu.
+
 GitHub lưu **thông tin bàn giao** (issue của bài). Google Drive lưu **media** (ảnh, MP3, video).
 Khi Tí đánh dấu bài sẵn sàng, GitHub Actions tự chạy phần việc dựng của Tèo và phản hồi vào issue.
 Ông chủ duyệt video trước khi phát hành.
@@ -64,7 +66,7 @@ Chạy lại bằng tay: tab **Actions** → *Bàn giao · dựng bản xem trư
 ## 4. Việc của từng người
 
 - **Tí:** tạo issue theo mẫu, ghi khối bàn giao, tự kiểm 3 mục trong mẫu, rồi gắn **Sẵn sàng dựng**. Có thay đổi đầu vào thì tăng `phienBan`. Mốc cảnh trong storyboard của Tí là mốc sơ bộ đã căn theo MP3 đã chọn; Tèo tinh chỉnh khi duyệt nếu cần.
-- **Tèo (tự động):** kiểm tra, dựng, lưu Drive, phản hồi, đổi nhãn. Tèo (trong phiên trò chuyện) theo dõi các issue **Cần xử lý** và lỗi hệ thống.
+- **GitHub Actions (tự động):** kiểm tra, dựng, lưu Drive, phản hồi, đổi nhãn. Tí theo dõi các issue **Cần xử lý**; lỗi của workflow thì Ông chủ báo Tèo sửa.
 - **Ông chủ:** xem bản xem trước trong issue, duyệt hoặc góp ý bằng bình luận. Chưa duyệt thì không phát hành.
 
 ## 5. Cài đặt (Ông chủ làm một lần)

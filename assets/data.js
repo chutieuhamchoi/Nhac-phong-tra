@@ -263,7 +263,7 @@
     return b;
   }
   /** Bổ sung trường còn thiếu cho bài v2 (giữ nguyên mọi trường lạ). */
-  /* ---------- Shorts (Tèo phụ trách, thêm 26/11/2026) ----------
+  /* ---------- Shorts (Tí phụ trách từ 30/11/2026, thêm 26/11/2026) ----------
      b.shortVideos: [{ ma, batDau, ketThuc, doan, file, linkDrive, tieude, mota, lichDang, linkYoutube, ngayDang, ghiChu, luc }]
      batDau/ketThuc: giây trên MP3 gốc. ngayDang rỗng = đã dựng, chưa đăng.
      mota: mô tả riêng của Short; lichDang: lịch đăng dự kiến hoặc giờ hẹn công khai "YYYY-MM-DDTHH:mm" (giờ VN), thêm 27/11/2026.

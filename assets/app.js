@@ -493,7 +493,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
   }
   /* ---------- Shorts: tab con "Video ngắn" (27/11/2026) ----------
      Mỗi clip một thẻ riêng, sửa được: tiêu đề, mô tả, giờ hẹn, link YouTube, ngày đăng, ghi chú.
-     Phần kỹ thuật (đoạn nhạc, lời, file) chỉ xem — Tèo ghi qua GitHub. */
+     Phần kỹ thuật (đoạn nhạc, lời, file) chỉ xem — Tí ghi qua GitHub. */
   const gioClip = s => { const n = +s; return s === '' || s == null || !Number.isFinite(n) ? '—' : `${Math.floor(n / 60)}:${String((n % 60).toFixed(1)).padStart(4, '0')}`; };
   const fmtLich = v => { const m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(v || ''); return m ? `${m[3]}/${m[2]}/${m[1]}${m[4] ? ' ' + m[4] + ':' + m[5] : ''}` : ''; };
   const NHAN_TT_SHORT = { dang: 'Đã đăng', hen: 'Đã hẹn giờ', lich: 'Dự kiến đăng', dung: 'Đã dựng, chưa có lịch' };
@@ -527,7 +527,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
         ${x.doan ? `<div class="sc-loi"><small>Lời trong clip</small>${esc(x.doan).replace(/ \/ /g, '<br>')}</div>` : ''}
         <label>Ghi chú <textarea data-sv="${i}" data-k="ghiChu" rows="2">${esc(x.ghiChu)}</textarea></label>
       </div>`;
-    }).join('') : '<p class="hint">Chưa có Short nào. Tèo dựng clip dọc từ đoạn hay nhất khi bài đã đăng.</p>';
+    }).join('') : '<p class="hint">Chưa có Short nào. Tí dựng S1, S2 từ đoạn hay nhất của MV.</p>';
   }
   /* ---------- tab TikTok (29/11/2026): quản lý bài đăng TikTok của từng Short ---------- */
   const KENH_TIKTOK = 'https://www.tiktok.com/@nhac_phongtra_chill';
