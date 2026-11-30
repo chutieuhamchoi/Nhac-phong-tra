@@ -26,6 +26,23 @@
   const seriesOf = id => CHUDE.series.find(s => s.id === id) || { ten: id, mau: '#E8A74A', goiY: '' };
   const ttPill = t => `<span class="tt tt-${t}">${esc(N.TRANG_THAI[t])}</span>`;
   const linkOk = u => /^https?:\/\//i.test(u || '');
+  /* Mở thư mục video của bài trong File Explorer (30/11/2026). Trình duyệt không được mở thư mục trên máy,
+     nên dùng giao thức nptmo: do cong-cu/windows/cai-mo-thu-muc.ps1 đăng ký (cài một lần, không cần quyền quản trị). */
+  const CAI_MO_THU_MUC = 'cong-cu/windows/cai-mo-thu-muc.ps1';
+  function maThuMuc(x) { const m = /(NPT-\d{4})\/video\/([\w.-]+)$/.exec((x && x.file) || '') || /^(NPT-\d{4})/.exec((x && x.ma) || ''); return m ? { ma: m[1], tep: m[2] || '' } : null; }
+  function moThuMucMay(x) {
+    const t = maThuMuc(x); if (!t) return;
+    let roi = false; const khiRoi = () => { roi = true; };
+    window.addEventListener('blur', khiRoi, { once: true });
+    location.href = 'nptmo:' + t.ma + (t.tep ? '/' + t.tep : '');
+    setTimeout(() => {
+      window.removeEventListener('blur', khiRoi);
+      if (roi || document.hidden) return;
+      toast('Máy này chưa cài trình mở thư mục. Tải ' + CAI_MO_THU_MUC + ', bấm chuột phải → Run with PowerShell (một lần) rồi thử lại.' +
+        (linkOk(x.linkThuMuc) ? ' Tạm thời mở thư mục trên Google Drive.' : ''));
+      if (linkOk(x.linkThuMuc)) window.open(x.linkThuMuc, '_blank', 'noopener');
+    }, 1500);
+  }
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); return true; }
     catch {
@@ -554,7 +571,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
         <div class="sc-file">
           <span><small>File</small> ${esc(x.file) || '—'} · ${gioClip(x.batDau)} – ${gioClip(x.ketThuc)}</span>
           <span class="btns-file">
-            <button type="button" class="mini" data-thu-muc="${i}" ${linkOk(x.linkThuMuc) ? '' : 'disabled'} title="Mở thư mục video của bài trên Google Drive">📂 Mở thư mục</button>
+            <button type="button" class="mini" data-thu-muc="${i}" ${maThuMuc(x) ? '' : 'disabled'} title="Mở thư mục video của bài trong File Explorer trên máy Windows (cần cài một lần: cong-cu/windows/cai-mo-thu-muc.ps1)">📂 Mở thư mục</button>
             <button type="button" class="mini" data-mo-file="${i}" ${linkOk(x.linkDrive) ? '' : 'disabled'} title="Mở file Short trên Google Drive (tải về để đăng từ điện thoại)">▶ Mở file</button>
             <button type="button" class="mini" data-chep-dd="${i}" ${x.file ? '' : 'disabled'} title="Chép đường dẫn trên máy để dán vào ô Tên tệp khi chọn file">📋 Chép đường dẫn</button>
           </span>
@@ -564,7 +581,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
   }
   $('#d-ds-tiktok').addEventListener('click', e => {
     const sv = bai.shortVideos || [], d = e.target.dataset;
-    if (d.thuMuc !== undefined) { e.preventDefault(); const u = (sv[+d.thuMuc] || {}).linkThuMuc; if (linkOk(u)) window.open(u, '_blank', 'noopener'); return; }
+    if (d.thuMuc !== undefined) { e.preventDefault(); moThuMucMay(sv[+d.thuMuc] || {}); return; }
     if (d.moFile !== undefined) { e.preventDefault(); const u = (sv[+d.moFile] || {}).linkDrive; if (linkOk(u)) window.open(u, '_blank', 'noopener'); return; }
     if (d.chepDd !== undefined) {
       e.preventDefault(); const f = (sv[+d.chepDd] || {}).file || '', dd = 'G:\\My Drive\\' + f.replace(/\//g, '\\');
