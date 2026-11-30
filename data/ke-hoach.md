@@ -55,13 +55,13 @@ Kênh bắt đầu từ tháng 11/2026. Đến 19/11/2026 kênh có 4 người �
 
 Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong giai đoạn 23/11/2026–07/03/2027. Cột Bắt đầu là ngày bắt đầu tuần sản xuất. Ngày bên cạnh bài chưa phát hành là mốc đăng dự kiến, tính theo giờ Việt Nam. MV chỉ xuất bản sau khi nghe và duyệt bản cuối, có thể dời nếu bản dựng chưa đạt.
 
-**Ưu tiên:** Mưa Qua Ô Cửa Sổ đã phát hành ngày 29/11/2026. Chúng Mình Không Hợp Nhau đã chốt lời V5, có MP3 và 13 ảnh trên Drive, chờ dựng MV và 2 Short. Đừng Hẹn Em Kiếp Sau đã có lời biên tập chờ duyệt. Đưa nhóm bài Tết vào tuần 10–11. Ông chủ chốt giữ bốn suất này trong lịch và đổi tên bài Noel thành Noel Này Anh Bên Ai?.
+**Ưu tiên:** Mưa Qua Ô Cửa Sổ đã phát hành ngày 29/11/2026. Chúng Mình Không Hợp Nhau đã chốt lời V5, có MP3 và 13 ảnh trên Drive, đã có bản xem trước MV, đang dựng S1 và S2. Đừng Hẹn Em Kiếp Sau đã có lời biên tập chờ duyệt. Đưa nhóm bài Tết vào tuần 10–11. Ông chủ chốt giữ bốn suất này trong lịch và đổi tên bài Noel thành Noel Này Anh Bên Ai?.
 
 | Tuần sản xuất | Bắt đầu | Bài 1 | Bài 2 |
 |---|---|---|---|
 | 1 | 23/11/2026 | Lúc Nào Anh Cũng Bận (NPT-0003) · Đã phát hành 23/11/2026 | Em Đã Thôi Kể Về Anh (NPT-0004) · Đã phát hành 23/11/2026 |
 | 2 | 30/11/2026 | Em Thuộc Về Biển (NPT-0008) · Đã phát hành 26/11/2026 | Mưa Qua Ô Cửa Sổ (NPT-0010) · Đã phát hành 29/11/2026 |
-| 3 | 07/12/2026 | Tháng Mười Hai Có Hẹn (NPT-0005) · Đã phát hành 28/11/2026 | Chúng Mình Không Hợp Nhau (NPT-0007) · Lời V5 đã chốt · có MP3 và 13 ảnh · chờ dựng MV · dự kiến 11/12/2026 |
+| 3 | 07/12/2026 | Tháng Mười Hai Có Hẹn (NPT-0005) · Đã phát hành 28/11/2026 | Chúng Mình Không Hợp Nhau (NPT-0007) · Lời V5 đã chốt · có MP3 và 13 ảnh · đã có bản xem trước MV · dự kiến 11/12/2026 |
 | 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Lời V3 · chờ duyệt · dự kiến 18/12/2026 | Đàn Ông Cũng Biết Khóc (NPT-0019) · Lời V3 · chờ duyệt · dự kiến 20/12/2026 |
 | 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Lời V3 · chờ duyệt · dự kiến 22/12/2026 | Noel Này Anh Bên Ai? (NPT-0011) · Lời V3 · chờ duyệt · dự kiến 24/12/2026 |
 | 6 | 28/12/2026 | Còn Kịp Yêu Nhau (NPT-0013) · Lời V3 · chờ duyệt · dự kiến 31/12/2026 | Cho Tôi Buồn Một Lát (NPT-0014) · Lời V3 · chờ duyệt · dự kiến 03/01/2027 |
@@ -82,7 +82,7 @@ Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong
 | Thứ tự còn lại | Mã bài | Bài | Hướng biên tập |
 |---:|---|---|---|
 | 1 | NPT-0010 | Mưa Qua Ô Cửa Sổ | Giữ lời V3 · Đã phát hành ngày 29/11/2026. |
-| 2 | NPT-0007 | Chúng Mình Không Hợp Nhau | Viết mới · Góc nhìn cô gái nghe câu chia tay «chúng mình không hợp nhau». Lời V5 đã chốt. Style V3 và storyboard 13 cảnh đã chuẩn bị. MP3 và 13 ảnh đã có trên Drive, chờ dựng MV và 2 Short. |
+| 2 | NPT-0007 | Chúng Mình Không Hợp Nhau | Viết mới · Góc nhìn cô gái nghe câu chia tay «chúng mình không hợp nhau». Lời V5 đã chốt. Style V3 và storyboard 13 cảnh đã chuẩn bị. MP3 và 13 ảnh đã có trên Drive, đã có bản xem trước MV, đang dựng S1 và S2. |
 | 3 | NPT-0026 | Đừng Hẹn Em Kiếp Sau | Gọt lời · Giữ câu hỏi Tối thứ Bảy anh có rảnh không? và lựa chọn cô tự có lịch của mình. |
 | 4 | NPT-0019 | Đàn Ông Cũng Biết Khóc | Gọt lời · Cho Ba ơi, khóc cũng được làm hook. Giữ cảnh con kéo ghế ngồi cạnh ba. |
 | 5 | NPT-0012 | Đêm Nay Còn Ai Thức? | Gọt lời · Giữ cảnh cô bán bánh ngân đúng bài người lái xe vừa nghe. Sửa những câu thoại còn cứng. |
