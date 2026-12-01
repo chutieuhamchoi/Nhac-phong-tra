@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-01T17:07:07.709Z",
+  "capNhat": "2026-12-01T17:09:39.470Z",
   "nextId": 33,
   "bai": [
     {
@@ -1446,7 +1446,7 @@
       "series": "tinh-yeu",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-01T17:07:07.709Z",
+      "ngayCapNhat": "2026-12-01T17:09:39.470Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -1588,7 +1588,47 @@
         "styleInfluence": 80,
         "variety": "Normal",
         "personalize": false
-      }
+      },
+      "shortVideos": [
+        {
+          "ma": "NPT-0026-S1",
+          "batDau": 63.5,
+          "ketThuc": 95.5,
+          "doan": "Đoạn điệp khúc",
+          "file": "NPT-0026-short-01.mp4",
+          "linkDrive": "",
+          "linkThuMuc": "",
+          "tieude": "Đừng Hẹn Em Kiếp Sau | Điệp khúc #Shorts",
+          "lichDang": "2026-12-06T19:30",
+          "ngayDang": "2026-12-06",
+          "linkYoutube": "https://youtube.com/shorts/igzAp5j2PR0",
+          "ghiChu": "YouTube Studio đã xác nhận lịch. TikTok chờ lên lịch.",
+          "luc": "2026-12-01T17:09:39.470Z",
+          "tiktokHen": "",
+          "tiktokLink": "",
+          "tiktokMota": "Đừng Hẹn Em Kiếp Sau\nCó lời hẹn chỉ được nói ra lúc chia tay.\nNghe MV đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n#nhacphongtra #DungHenEmKiepSau #pianoballad #nhactamtrang",
+          "tiktokLich": ""
+        },
+        {
+          "ma": "NPT-0026-S2",
+          "batDau": 199,
+          "ketThuc": 234,
+          "doan": "Cao trào và lời kết",
+          "file": "NPT-0026-short-02.mp4",
+          "linkDrive": "",
+          "linkThuMuc": "",
+          "tieude": "Đời này với em đã đủ | Đừng Hẹn Em Kiếp Sau #Shorts",
+          "lichDang": "2026-12-07T19:30",
+          "ngayDang": "2026-12-07",
+          "linkYoutube": "https://youtube.com/shorts/wWUwq0T6RyI",
+          "ghiChu": "YouTube Studio đã xác nhận lịch. TikTok chờ lên lịch.",
+          "luc": "2026-12-01T17:09:39.470Z",
+          "tiktokHen": "",
+          "tiktokLink": "",
+          "tiktokMota": "Đừng Hẹn Em Kiếp Sau\nEm đã thương anh một đời. Đời này với em đã đủ.\nNghe MV đầy đủ trên YouTube: Nhạc Phòng Trà – Cà Phê Chill\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n#nhacphongtra #DungHenEmKiepSau #pianoballad #nhactamtrang",
+          "tiktokLich": ""
+        }
+      ]
     },
     {
       "id": "NPT-0019",
