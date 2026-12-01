@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-01T16:03:45.109Z",
+  "capNhat": "2026-12-01T16:55:50.922Z",
   "nextId": 33,
   "bai": [
     {
@@ -1446,8 +1446,8 @@
       "series": "tinh-yeu",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-01T16:03:45.109Z",
-      "trangThai": 1,
+      "ngayCapNhat": "2026-12-01T16:55:50.922Z",
+      "trangThai": 5,
       "lichSu": [
         {
           "tu": null,
@@ -1466,6 +1466,30 @@
           "den": 1,
           "luc": "2026-12-01T16:03:45.109Z",
           "ghiChu": "Ông chủ chốt lời V4. Tí lưu Style Suno V1 và cấu hình đề xuất để thử nhạc."
+        },
+        {
+          "tu": 1,
+          "den": 2,
+          "luc": "2026-12-01T16:55:50.922Z",
+          "ghiChu": "Ông chủ chốt lời V4, chọn phối piano ballad 6/8."
+        },
+        {
+          "tu": 2,
+          "den": 3,
+          "luc": "2026-12-01T16:55:50.922Z",
+          "ghiChu": "Ông chủ gửi bản Suno 6/8."
+        },
+        {
+          "tu": 3,
+          "den": 4,
+          "luc": "2026-12-01T16:55:50.922Z",
+          "ghiChu": "Tí lưu MP3, storyboard, 12 ảnh, MV, hai Short và thumbnail."
+        },
+        {
+          "tu": 4,
+          "den": 5,
+          "luc": "2026-12-01T16:55:50.922Z",
+          "ghiChu": "Ông chủ yêu cầu đăng. Tí tải MV lên YouTube Studio, đang kiểm tra: https://youtu.be/ARni36BnNT8"
         }
       ],
       "loiVersions": [
@@ -1506,26 +1530,42 @@
           "nguon": "chatgpt",
           "luc": "2026-12-01T16:03:45.109Z",
           "ghiChu": "Tí đề xuất slow tango ballad phòng trà, nữ solo, 76 BPM."
+        },
+        {
+          "v": 2,
+          "style": "Intimate Vietnamese piano ballad in 6/8, dotted-quarter = 58 BPM. Warm low female solo vocal with clear Vietnamese diction and natural phrasing. Felt piano carries a gentle rolling pulse, with sparse cello and soft upright bass. Keep the verses close and conversational, leaving space between lines. Open the melody in the chorus and let “kiếp sau” linger. Strip the bridge back to piano and voice, then let the cello swell into the final chorus. Make “Em đã thương anh một đời” the vocal peak. For the two-line outro, leave only piano and voice. Sing “Đời này với em đã đủ” softly, with a descending melody and a quiet pause after the final word.",
+          "nguon": "chatgpt",
+          "luc": "2026-12-01T16:55:50.922Z",
+          "ghiChu": "Tí lưu bản piano ballad 6/8 dùng để dựng MV."
         }
       ],
-      "styleChon": 1,
-      "promptSuno": "Vietnamese slow tango ballad, 76 BPM, 4/4, minor key, intimate late-night lounge. Warm low female solo vocal, close-miked, clear Vietnamese diction and natural tones. Felt piano, sparse bandoneon, upright bass and lightly brushed drums. Verses are restrained and conversational, with space between phrases. Give “Đừng hẹn em kiếp sau” a short, memorable melody, then rise on “Kiếp này anh còn nỡ xa.” Strip back to piano and voice at the bridge. Let cello and bandoneon build into the final chorus, with the vocal peak on “Em đã thương anh một đời.” Drop the rhythm for the two-line outro. Sing “Đời này với em đã đủ” softly, with a gentle fall and no ad-libs.",
-      "nhacVersions": [],
-      "nhacChon": null,
+      "styleChon": 2,
+      "promptSuno": "Intimate Vietnamese piano ballad in 6/8, dotted-quarter = 58 BPM. Warm low female solo vocal with clear Vietnamese diction and natural phrasing. Felt piano carries a gentle rolling pulse, with sparse cello and soft upright bass. Keep the verses close and conversational, leaving space between lines. Open the melody in the chorus and let “kiếp sau” linger. Strip the bridge back to piano and voice, then let the cello swell into the final chorus. Make “Em đã thương anh một đời” the vocal peak. For the two-line outro, leave only piano and voice. Sing “Đời này với em đã đủ” softly, with a descending melody and a quiet pause after the final word.",
+      "nhacVersions": [
+        {
+          "v": 1,
+          "link": "https://chatgpt.com/library?file_id=libfile_b3ec39047ec08191b1044024b948a174&account_id=personal",
+          "ghiChu": "MP3 Ông chủ gửi, 242,424 giây, phối piano ballad 6/8.",
+          "luc": "2026-12-01T16:55:50.922Z",
+          "loiV": 4,
+          "styleV": 2
+        }
+      ],
+      "nhacChon": 1,
       "diem": {
         "cauChuyen": null,
         "diemCham": null,
         "giaiDieu": null,
         "banSac": null
       },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
+      "thumbnail": "https://chatgpt.com/library?file_id=libfile_486d20cb1d04819182da996e77dd4862&account_id=personal",
+      "tieude": "Đừng Hẹn Em Kiếp Sau | Piano Ballad 6/8 – Nhạc Phòng Trà",
+      "mota": "Có lời hẹn chỉ được nói ra lúc chia tay. Với em, đời này đã đủ.\n\nĐừng Hẹn Em Kiếp Sau là một bản piano ballad 6/8 của Nhạc Phòng Trà – Cà Phê Chill.\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#DungHenEmKiepSau #NhacPhongTra #PianoBallad",
       "shorts": "",
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 24 · Slow tango ballad, nữ solo. Khi chia tay, anh hẹn sẽ trả nợ tình vào kiếp sau. Cô khép lại bằng câu «Đời này với em đã đủ».",
+      "ghiChu": "Bài số 24 · Piano ballad 6/8, nữ solo. Lời V4 · Style V2. Storyboard và ảnh: https://chatgpt.com/library?file_id=libfile_1df9ae88ce1c8191b18a7cc11a91a48c&account_id=personal\nMV: https://chatgpt.com/library?file_id=libfile_7333c6133f708191a71b6449b0491498&account_id=personal\nShort 01: https://chatgpt.com/library?file_id=libfile_aa3fc420ab5c8191a7925e73e835218b&account_id=personal\nShort 02: https://chatgpt.com/library?file_id=libfile_a0ee6bea467c8191882ac157c5f26dbd&account_id=personal",
       "promptChatGPT": "",
       "caiDatSuno": {
         "model": "v6",
