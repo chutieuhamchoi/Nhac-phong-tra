@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-01T16:59:22.609Z",
+  "capNhat": "2026-12-01T17:07:07.709Z",
   "nextId": 33,
   "bai": [
     {
@@ -1446,7 +1446,7 @@
       "series": "tinh-yeu",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-01T16:59:22.609Z",
+      "ngayCapNhat": "2026-12-01T17:07:07.709Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -1496,6 +1496,12 @@
           "den": 6,
           "luc": "2026-12-01T16:59:22.609Z",
           "ghiChu": "Tí phát hành công khai MV, YouTube Studio xác nhận xuất bản ngày 01/12/2026 và kiểm tra không phát hiện vấn đề. Hai Short đã tải lên, đang riêng tư: https://youtube.com/shorts/igzAp5j2PR0 và https://youtube.com/shorts/wWUwq0T6RyI."
+        },
+        {
+          "tu": 6,
+          "den": 6,
+          "luc": "2026-12-01T17:07:07.709Z",
+          "ghiChu": "Ông chủ duyệt lịch. Tí lên lịch hai YouTube Short: S1 lúc 19:30 ngày 06/12/2026 (UTC+7), https://youtube.com/shorts/igzAp5j2PR0; S2 lúc 19:30 ngày 07/12/2026 (UTC+7), https://youtube.com/shorts/wWUwq0T6RyI. YouTube Studio xác nhận đã lưu."
         }
       ],
       "loiVersions": [
