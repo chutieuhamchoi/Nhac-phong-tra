@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-11-30T02:55:56.154Z",
+  "capNhat": "2026-12-01T16:03:45.109Z",
   "nextId": 33,
   "bai": [
     {
@@ -1446,7 +1446,7 @@
       "series": "tinh-yeu",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
+      "ngayCapNhat": "2026-12-01T16:03:45.109Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -1460,6 +1460,12 @@
           "den": 1,
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-12-01T16:03:45.109Z",
+          "ghiChu": "Ông chủ chốt lời V4. Tí lưu Style Suno V1 và cấu hình đề xuất để thử nhạc."
         }
       ],
       "loiVersions": [
@@ -1483,12 +1489,27 @@
           "nguon": "chatgpt",
           "luc": "2026-11-28T18:09:27.532Z",
           "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
+        },
+        {
+          "v": 4,
+          "loi": "[Verse 1]\nSao người ta khi chia tay\nHay nhắc đến một kiếp sau?\nNgười thì hẹn sẽ tìm nhau\nNgười thì hứa trả nợ tình\n\nEm từng nghe anh nói thế\nCứ ngỡ anh còn thương em\nMãi sau em mới hiểu được\nCó lời hẹn để rời nhau\n\n[Chorus]\nĐừng hẹn em kiếp sau\nKiếp này anh còn nỡ xa\nKiếp sau lấy gì làm tin\nMà anh dặn em đợi anh?\n\nĐừng hẹn em kiếp sau\nEm có đòi anh trả đâu\nNhững năm tháng em thương anh\nLà những năm em thật lòng\n\n[Verse 2]\nCó người nghe câu hẹn ấy\nMà qua được một đêm dài\nRồi bao nhiêu đêm sau đó\nVẫn ngỡ người sẽ quay lại\n\nEm cũng từng tin như thế\nTừng sợ anh quên lời anh\nGiờ chỉ mong mình quên được\nCái ngày em tin lời anh\n\n[Bridge]\nNếu mai có một kiếp khác\nVà mình lại bước qua nhau\nEm mong em đừng nhớ nữa\nMình đã từng yêu thế nào\n\n[Final Chorus]\nĐừng hẹn em kiếp sau\nKiếp này anh còn nỡ xa\nKiếp sau lấy gì làm tin\nMà anh dặn em đợi anh?\n\nĐừng hẹn em kiếp sau\nEm có đòi anh trả đâu\nEm đã thương anh một đời\nMột đời là đủ rồi anh\n\n[Outro]\nĐừng hẹn em kiếp sau\nĐời này với em đã đủ",
+          "nguon": "chatgpt",
+          "luc": "2026-12-01T16:03:45.109Z",
+          "ghiChu": "Ông chủ chốt lời V4."
         }
       ],
-      "loiChon": 3,
-      "styleVersions": [],
-      "styleChon": null,
-      "promptSuno": "",
+      "loiChon": 4,
+      "styleVersions": [
+        {
+          "v": 1,
+          "style": "Vietnamese slow tango ballad, 76 BPM, 4/4, minor key, intimate late-night lounge. Warm low female solo vocal, close-miked, clear Vietnamese diction and natural tones. Felt piano, sparse bandoneon, upright bass and lightly brushed drums. Verses are restrained and conversational, with space between phrases. Give “Đừng hẹn em kiếp sau” a short, memorable melody, then rise on “Kiếp này anh còn nỡ xa.” Strip back to piano and voice at the bridge. Let cello and bandoneon build into the final chorus, with the vocal peak on “Em đã thương anh một đời.” Drop the rhythm for the two-line outro. Sing “Đời này với em đã đủ” softly, with a gentle fall and no ad-libs.",
+          "nguon": "chatgpt",
+          "luc": "2026-12-01T16:03:45.109Z",
+          "ghiChu": "Tí đề xuất slow tango ballad phòng trà, nữ solo, 76 BPM."
+        }
+      ],
+      "styleChon": 1,
+      "promptSuno": "Vietnamese slow tango ballad, 76 BPM, 4/4, minor key, intimate late-night lounge. Warm low female solo vocal, close-miked, clear Vietnamese diction and natural tones. Felt piano, sparse bandoneon, upright bass and lightly brushed drums. Verses are restrained and conversational, with space between phrases. Give “Đừng hẹn em kiếp sau” a short, memorable melody, then rise on “Kiếp này anh còn nỡ xa.” Strip back to piano and voice at the bridge. Let cello and bandoneon build into the final chorus, with the vocal peak on “Em đã thương anh một đời.” Drop the rhythm for the two-line outro. Sing “Đời này với em đã đủ” softly, with a gentle fall and no ad-libs.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1504,8 +1525,18 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 24 · Tango pop. Cô đáp lời hẹn kiếp sau bằng câu hỏi anh có rảnh tối thứ Bảy này không.",
-      "promptChatGPT": ""
+      "ghiChu": "Bài số 24 · Slow tango ballad, nữ solo. Khi chia tay, anh hẹn sẽ trả nợ tình vào kiếp sau. Cô khép lại bằng câu «Đời này với em đã đủ».",
+      "promptChatGPT": "",
+      "caiDatSuno": {
+        "model": "v6",
+        "giong": "nu",
+        "thoiLuong": "auto",
+        "maxMode": false,
+        "weirdness": 30,
+        "styleInfluence": 80,
+        "variety": "Normal",
+        "personalize": false
+      }
     },
     {
       "id": "NPT-0019",
