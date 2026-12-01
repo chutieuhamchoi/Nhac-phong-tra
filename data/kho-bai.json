@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-01T16:55:50.922Z",
+  "capNhat": "2026-12-01T16:59:22.609Z",
   "nextId": 33,
   "bai": [
     {
@@ -1446,8 +1446,8 @@
       "series": "tinh-yeu",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-01T16:55:50.922Z",
-      "trangThai": 5,
+      "ngayCapNhat": "2026-12-01T16:59:22.609Z",
+      "trangThai": 6,
       "lichSu": [
         {
           "tu": null,
@@ -1490,6 +1490,12 @@
           "den": 5,
           "luc": "2026-12-01T16:55:50.922Z",
           "ghiChu": "Ông chủ yêu cầu đăng. Tí tải MV lên YouTube Studio, đang kiểm tra: https://youtu.be/ARni36BnNT8"
+        },
+        {
+          "tu": 5,
+          "den": 6,
+          "luc": "2026-12-01T16:59:22.609Z",
+          "ghiChu": "Tí phát hành công khai MV, YouTube Studio xác nhận xuất bản ngày 01/12/2026 và kiểm tra không phát hiện vấn đề. Hai Short đã tải lên, đang riêng tư: https://youtube.com/shorts/igzAp5j2PR0 và https://youtube.com/shorts/wWUwq0T6RyI."
         }
       ],
       "loiVersions": [
@@ -1563,8 +1569,8 @@
       "mota": "Có lời hẹn chỉ được nói ra lúc chia tay. Với em, đời này đã đủ.\n\nĐừng Hẹn Em Kiếp Sau là một bản piano ballad 6/8 của Nhạc Phòng Trà – Cà Phê Chill.\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#DungHenEmKiepSau #NhacPhongTra #PianoBallad",
       "shorts": "",
       "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
+      "linkYoutube": "https://youtu.be/ARni36BnNT8",
+      "ngayPhatHanh": "2026-12-01",
       "ghiChu": "Bài số 24 · Piano ballad 6/8, nữ solo. Lời V4 · Style V2. Storyboard và ảnh: https://chatgpt.com/library?file_id=libfile_1df9ae88ce1c8191b18a7cc11a91a48c&account_id=personal\nMV: https://chatgpt.com/library?file_id=libfile_7333c6133f708191a71b6449b0491498&account_id=personal\nShort 01: https://chatgpt.com/library?file_id=libfile_aa3fc420ab5c8191a7925e73e835218b&account_id=personal\nShort 02: https://chatgpt.com/library?file_id=libfile_a0ee6bea467c8191882ac157c5f26dbd&account_id=personal",
       "promptChatGPT": "",
       "caiDatSuno": {
