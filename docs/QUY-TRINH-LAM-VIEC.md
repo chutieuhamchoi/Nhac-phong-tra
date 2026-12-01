@@ -83,6 +83,8 @@ Nhac_Phong_Tra/
 - Tí đối chiếu cả tên bài, tình huống, chủ đề và câu hook với kho bài để tránh trùng ý. Mỗi đề xuất nêu nhân vật, tình huống, chuyển biến cảm xúc và hướng hook để Ông chủ chọn. Chỉ tạo bản ghi khi Ông chủ yêu cầu sau khi chọn.
 
 ### Bước 2. Lời và prompt Suno (Tí, ông chủ duyệt)
+
+**Khi Ông chủ nói “chốt lời”**, Tí lưu bản lời đã chốt, đề xuất Style Suno (tối đa 1.000 ký tự) và đủ 8 thông số Advanced, rồi lưu cả ba vào bài tương ứng trong `data/kho-bai.json` ngay trong lần xử lý đó. Tí ghi và chọn đúng phiên bản lời, Style, cập nhật `promptSuno` và `caiDatSuno`, rồi kiểm tra bản cập nhật trên website và gửi link Kho bài để Ông chủ sao chép. Style và thông số là đề xuất cho đến khi Ông chủ duyệt.
 - **Chọn góc kể trước khi viết.** Tìm điều khó nói nhất của nhân vật và một tình huống cụ thể làm điều đó hiện ra. Viết thử ba hook thật sự khác góc nhìn hoặc cảm xúc. Tự loại câu có thể chuyển nguyên sang bài khác, rồi phát triển bản mạnh nhất.
 - **Viết theo nhịp hát.** Thử chỗ lấy hơi, tiếng rơi vào phách mạnh, thanh điệu và tiếng cần ngân. Khi có bản Suno thử, nghe lại các chỗ nuốt chữ, ép dấu hoặc ngắt sai nghĩa rồi sửa câu có vấn đề.
 - **Biên tập đường cảm xúc.** Verse đưa thêm tình huống hoặc thông tin. Điệp khúc nói điều nhân vật chưa nói được. Bridge chỉ dùng khi có bước ngoặt. Điệp khúc cuối giữ nguyên nếu diễn biến trước đó làm câu hát có thêm nghĩa, hoặc đổi có chủ đích khi nhân vật đã thay đổi.
