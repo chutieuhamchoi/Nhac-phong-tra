@@ -62,8 +62,8 @@ Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong
 | 1 | 23/11/2026 | Lúc Nào Anh Cũng Bận (NPT-0003) · Đã phát hành 23/11/2026 | Em Đã Thôi Kể Về Anh (NPT-0004) · Đã phát hành 23/11/2026 |
 | 2 | 30/11/2026 | Em Thuộc Về Biển (NPT-0008) · Đã phát hành 26/11/2026 | Mưa Qua Ô Cửa Sổ (NPT-0010) · Đã phát hành 29/11/2026 |
 | 3 | 07/12/2026 | Tháng Mười Hai Có Hẹn (NPT-0005) · Đã phát hành 28/11/2026 | Chúng Mình Không Hợp Nhau (NPT-0007) · Đã phát hành 30/11/2026 · [xem trên YouTube](https://youtu.be/GQczVSNGAPA) |
-| 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Lời V3 · chờ duyệt · dự kiến 18/12/2026 | Đàn Ông Cũng Biết Khóc (NPT-0019) · Lời V3 · chờ duyệt · dự kiến 20/12/2026 |
-| 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Lời V3 · chờ duyệt · dự kiến 22/12/2026 | Noel Này Anh Bên Ai? (NPT-0011) · Lời V3 · chờ duyệt · dự kiến 24/12/2026 |
+| 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Lời V3 · chờ duyệt · dự kiến 18/12/2026 | Noel Này Anh Bên Ai? (NPT-0011) · Lời V3 · chờ duyệt · dự kiến 20/12/2026 |
+| 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Lời V3 · chờ duyệt · dự kiến 22/12/2026 | Đàn Ông Cũng Biết Khóc (NPT-0019) · Lời V3 · chờ duyệt · dự kiến 24/12/2026 |
 | 6 | 28/12/2026 | Còn Kịp Yêu Nhau (NPT-0013) · Lời V3 · chờ duyệt · dự kiến 31/12/2026 | Cho Tôi Buồn Một Lát (NPT-0014) · Lời V3 · chờ duyệt · dự kiến 03/01/2027 |
 | 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Lời V4 · chờ duyệt · dự kiến 08/01/2027 | Cà Phê Đắng, Em Ngọt (NPT-0015) · Lời V3 · chờ duyệt · dự kiến 10/01/2027 |
 | 8 | 11/01/2027 | Em Không Cần Một Người Hoàn Hảo (NPT-0009) · Lời V2 · chờ duyệt · dự kiến 15/01/2027 | Thành Phố Thức Cùng Tôi (NPT-0020) · Lời V3 · chờ duyệt · dự kiến 17/01/2027 |
@@ -84,9 +84,9 @@ Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong
 | 1 | NPT-0010 | Mưa Qua Ô Cửa Sổ | Giữ lời V3 · Đã phát hành ngày 29/11/2026. |
 | 2 | NPT-0007 | Chúng Mình Không Hợp Nhau | Viết mới · Góc nhìn cô gái nghe câu chia tay «chúng mình không hợp nhau». Lời V5 đã chốt. Style V3 và storyboard 13 cảnh đã chuẩn bị. MP3 và 13 ảnh đã có trên Drive, MV đã phát hành ngày 30/11/2026 và hai Short đã hẹn giờ YouTube: [S1](https://youtube.com/shorts/VclapdXkAT4) 04/12/2026 12:00 và [S2](https://youtube.com/shorts/bdIVBVycOF8) 05/12/2026 12:00 (giờ Việt Nam). |
 | 3 | NPT-0026 | Đừng Hẹn Em Kiếp Sau | Gọt lời · Giữ câu hỏi Tối thứ Bảy anh có rảnh không? và lựa chọn cô tự có lịch của mình. |
-| 4 | NPT-0019 | Đàn Ông Cũng Biết Khóc | Gọt lời · Cho Ba ơi, khóc cũng được làm hook. Giữ cảnh con kéo ghế ngồi cạnh ba. |
+| 4 | NPT-0011 | Noel Này Anh Bên Ai? | Sửa lời · Chốt tên mới. Viết lại hook theo câu hỏi Noel này anh bên ai. |
 | 5 | NPT-0012 | Đêm Nay Còn Ai Thức? | Gọt lời · Giữ cảnh cô bán bánh ngân đúng bài người lái xe vừa nghe. Sửa những câu thoại còn cứng. |
-| 6 | NPT-0011 | Noel Này Anh Bên Ai? | Sửa lời · Chốt tên mới. Viết lại hook theo câu hỏi Noel này anh bên ai. |
+| 6 | NPT-0019 | Đàn Ông Cũng Biết Khóc | Gọt lời · Cho Ba ơi, khóc cũng được làm hook. Giữ cảnh con kéo ghế ngồi cạnh ba. |
 | 7 | NPT-0013 | Còn Kịp Yêu Nhau | Viết lại · Làm rõ hai giọng đáp nhau và giữ cảm giác rung động trở lại; giảm phần đếm bước nhảy. |
 | 8 | NPT-0014 | Cho Tôi Buồn Một Lát | Viết lại · Đưa câu hỏi muốn kể hay cứ ngồi cạnh nhau lên sớm, gọt điệp khúc để có chỗ thở. |
 | 9 | NPT-0006 | Đi Thêm Một Đoạn | Viết lại · Hiện chỉ có bốn câu hook. Viết verse từ khoảnh khắc cả hai đã đến chỗ phải chào nhau. |
