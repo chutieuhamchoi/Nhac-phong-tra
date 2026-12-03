@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-03T16:43:39.779Z",
+  "capNhat": "2026-12-03T16:54:02.677Z",
   "nextId": 33,
   "bai": [
     {
@@ -1789,7 +1789,7 @@
       "series": "mua",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-03T16:43:39.779Z",
+      "ngayCapNhat": "2026-12-03T16:54:02.677Z",
       "trangThai": 2,
       "lichSu": [
         {
@@ -1815,6 +1815,12 @@
           "den": 2,
           "luc": "2026-12-03T16:43:39.779Z",
           "ghiChu": "Tí lưu thông số Suno đề xuất cho lượt tạo đầu: giọng nữ, Weirdness 25%, Style Influence 80%."
+        },
+        {
+          "tu": 2,
+          "den": 2,
+          "luc": "2026-12-03T16:54:02.677Z",
+          "ghiChu": "Ông chủ gửi lời và style mới, lưu nguyên văn."
         }
       ],
       "loiVersions": [
@@ -1845,9 +1851,16 @@
           "nguon": "chatgpt",
           "luc": "2026-12-03T16:37:51.723Z",
           "ghiChu": "Ông chủ chốt lời rap tự sự, điệp khúc hát và style 92 BPM."
+        },
+        {
+          "v": 5,
+          "loi": "[Verse 1]\nĐêm Noel phố đầy ánh đèn\nCòn em ngồi đây ôm nỗi nhớ\nTuyết không rơi nhưng lòng lạnh giá\nHình bóng anh vẫn chưa phai mờ\n\nNăm ngoái mình còn bên nhau\nCùng đếm sao dưới ánh nến lung linh\nNăm nay chỉ còn lại bóng tối\nVà câu hỏi day dứt trong tim\n\n[Chorus]\nNoel này anh bên ai?\nCó còn nhớ đến em không anh?\nĐêm đông này anh cười với ai\nTrong khi em vẫn đang chờ anh?\n\nNoel này anh bên ai?\nCó ấm áp hơn khi bên em không?\nHay anh cũng đang nhớ về em\nNhư em đang nhớ anh từng giây?\n\n[Rap 1]\nYeah…\nĐêm nay ngoài kia người ta cười đùa\nCòn em thì ngồi đây, ôm cái lạnh của mùa\nÁnh đèn Noel sáng lòa cả phố\nNhưng trong lòng em chỉ còn một màu tối\n\nAnh có biết không?\nCái lời hứa năm ngoái anh nói với em\n“Noel sau mình vẫn bên nhau như thế”\nGiờ thì sao? Lời hứa đó bay đi đâu mất rồi?\n\nEm vẫn giữ cái khăn anh từng cho\nVẫn để nguyên chỗ ngồi anh hay ngồi\nQuà Noel năm nay em mua sẵn\nNhưng người nhận thì đã biến mất từ lâu\n\nĐừng nói là “mình vẫn là bạn”\nĐừng nói là “em nên quên đi”\nEm không cần lời an ủi rẻ tiền\nEm chỉ muốn biết… Noel này anh đang bên ai?\n\n[Chorus]\nNoel này anh bên ai?\nCó còn nhớ đến em không anh?\nĐêm đông này anh cười với ai\nTrong khi em vẫn đang chờ anh?\n\nNoel này anh bên ai?\nCó ấm áp hơn khi bên em không?\nHay anh cũng đang nhớ về em\nNhư em đang nhớ anh từng giây?\n\n[Rap 2]\nCó phải người đó làm anh cười nhiều hơn không?\nCó phải người đó ôm anh ấm hơn không?\nHay anh cũng đang ngồi một mình như em\nNhìn ra ngoài cửa sổ… nhớ về nhau?\n\nEm không đòi anh phải quay lại\nEm chỉ muốn nghe sự thật một lần thôi\nVì mỗi lần nghe “Merry Christmas”\nLà mỗi lần em lại tự hỏi trong im lặng\n\nNoel này… anh bên ai?\nCâu hỏi đơn giản nhưng trả lời thì khó\nEm vẫn ngồi đây, vẫn yêu anh\nDù biết câu trả lời có thể rất đau\n\n[Bridge]\nNếu anh đang hạnh phúc\nThì em cũng sẽ cố mỉm cười\nChỉ mong anh đừng quên\nRằng từng có một người\nĐã yêu anh đến thế…\n\n[Final Chorus]\nNoel này anh bên ai?\nDù câu trả lời có đau thế nào\nEm vẫn ngồi đây, vẫn yêu anh\nTrong đêm Noel vắng bóng người\n\nNoel này… anh bên ai?\nEm chỉ biết hỏi trong im lặng…",
+          "nguon": "user",
+          "luc": "2026-12-03T16:54:02.677Z",
+          "ghiChu": "Ông chủ gửi lời và style mới, lưu nguyên văn."
         }
       ],
-      "loiChon": 4,
+      "loiChon": 5,
       "styleVersions": [
         {
           "v": 1,
@@ -1862,10 +1875,17 @@
           "nguon": "chatgpt",
           "luc": "2026-12-03T16:37:51.723Z",
           "ghiChu": "Ông chủ chốt lời rap tự sự, điệp khúc hát và style 92 BPM."
+        },
+        {
+          "v": 3,
+          "style": "Female Vietnamese singer, emotional Christmas ballad mixed with soft female rap, melancholic and heartfelt, slow tempo around 90-95 BPM, warm piano, soft strings, subtle trap beat under the rap parts, winter night atmosphere, Vietnamese lyrics, sad but beautiful, high quality studio vocal",
+          "nguon": "user",
+          "luc": "2026-12-03T16:54:02.677Z",
+          "ghiChu": "Ông chủ gửi lời và style mới, lưu nguyên văn."
         }
       ],
-      "styleChon": 2,
-      "promptSuno": "Vietnamese melodic rap with a dark, intimate Christmas jazz-rap arrangement.\n92 BPM, 4/4, minor key. One warm low female lead throughout.\nClose-miked conversational rap in the verses, clear Vietnamese diction\nand relaxed phrasing. Sing the chorus with a simple, memorable melody.\nHold the final vowel in “Noel này anh bên ai?” and leave a beat of space.\n\nUse mellow electric piano, round bass, a dry kick and snare,\nsparse hi-hats, and a soft celesta motif. Add a distant church bell\nin the intro and outro. Let the final chorus lift with subtle harmonies,\nthen strip back to voice and piano for the last two lines.\nKeep the performance wistful and restrained.",
+      "styleChon": 3,
+      "promptSuno": "Female Vietnamese singer, emotional Christmas ballad mixed with soft female rap, melancholic and heartfelt, slow tempo around 90-95 BPM, warm piano, soft strings, subtle trap beat under the rap parts, winter night atmosphere, Vietnamese lyrics, sad but beautiful, high quality studio vocal",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1881,7 +1901,7 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 09 · Rap tự sự Noel, điệp khúc hát · Lời V4 và Style V2 đã chốt. Chờ tạo bản Suno.\nSuno · Custom, có lời · Không dùng audio mẫu (bỏ qua Audio Influence).\nExclude Styles: EDM drops, aggressive trap, cheerful Christmas pop, choir, male vocals, heavy vocal effects.",
+      "ghiChu": "Bài số 09 · Christmas ballad pha rap nữ, 90–95 BPM · Lời V5 và Style V3 theo bản ông chủ gửi.\nSuno · Custom, có lời · Không dùng audio mẫu (bỏ qua Audio Influence).\nExclude Styles: EDM drops, aggressive trap, cheerful Christmas pop, choir, male vocals, heavy vocal effects.",
       "promptChatGPT": "",
       "caiDatSuno": {
         "model": "v6",
