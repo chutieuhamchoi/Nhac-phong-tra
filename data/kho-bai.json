@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-03T16:37:51.723Z",
+  "capNhat": "2026-12-03T16:43:39.779Z",
   "nextId": 33,
   "bai": [
     {
@@ -1789,7 +1789,7 @@
       "series": "mua",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-03T16:37:51.723Z",
+      "ngayCapNhat": "2026-12-03T16:43:39.779Z",
       "trangThai": 2,
       "lichSu": [
         {
@@ -1809,6 +1809,12 @@
           "den": 2,
           "luc": "2026-12-03T16:37:51.723Z",
           "ghiChu": "Ông chủ chốt lời rap tự sự, điệp khúc hát và style 92 BPM."
+        },
+        {
+          "tu": 2,
+          "den": 2,
+          "luc": "2026-12-03T16:43:39.779Z",
+          "ghiChu": "Tí lưu thông số Suno đề xuất cho lượt tạo đầu: giọng nữ, Weirdness 25%, Style Influence 80%."
         }
       ],
       "loiVersions": [
@@ -1875,8 +1881,18 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 09 · Rap tự sự Noel, điệp khúc hát · Lời V4 và Style V2 đã chốt. Chờ tạo bản Suno.",
-      "promptChatGPT": ""
+      "ghiChu": "Bài số 09 · Rap tự sự Noel, điệp khúc hát · Lời V4 và Style V2 đã chốt. Chờ tạo bản Suno.\nSuno · Custom, có lời · Không dùng audio mẫu (bỏ qua Audio Influence).\nExclude Styles: EDM drops, aggressive trap, cheerful Christmas pop, choir, male vocals, heavy vocal effects.",
+      "promptChatGPT": "",
+      "caiDatSuno": {
+        "model": "v6",
+        "giong": "nu",
+        "thoiLuong": "auto",
+        "maxMode": false,
+        "weirdness": 25,
+        "styleInfluence": 80,
+        "variety": "Normal",
+        "personalize": false
+      }
     },
     {
       "id": "NPT-0013",
