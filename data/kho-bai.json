@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-03T16:54:02.677Z",
+  "capNhat": "2026-12-03T17:07:32.199Z",
   "nextId": 33,
   "bai": [
     {
@@ -1789,8 +1789,8 @@
       "series": "mua",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-03T16:54:02.677Z",
-      "trangThai": 2,
+      "ngayCapNhat": "2026-12-03T17:07:32.199Z",
+      "trangThai": 3,
       "lichSu": [
         {
           "tu": null,
@@ -1821,6 +1821,12 @@
           "den": 2,
           "luc": "2026-12-03T16:54:02.677Z",
           "ghiChu": "Ông chủ gửi lời và style mới, lưu nguyên văn."
+        },
+        {
+          "tu": 2,
+          "den": 3,
+          "luc": "2026-12-03T17:07:32.199Z",
+          "ghiChu": "Đã nhận MP3 ông chủ gửi và chọn bản nhạc để dựng MV."
         }
       ],
       "loiVersions": [
@@ -1886,8 +1892,17 @@
       ],
       "styleChon": 3,
       "promptSuno": "Female Vietnamese singer, emotional Christmas ballad mixed with soft female rap, melancholic and heartfelt, slow tempo around 90-95 BPM, warm piano, soft strings, subtle trap beat under the rap parts, winter night atmosphere, Vietnamese lyrics, sad but beautiful, high quality studio vocal",
-      "nhacVersions": [],
-      "nhacChon": null,
+      "nhacVersions": [
+        {
+          "v": 1,
+          "link": "https://chatgpt.com/library?file_id=libfile_5913bf8760448191a3d1ecc92d8bab81&account_id=personal",
+          "ghiChu": "MP3 ông chủ gửi để dựng MV · NPT-0011-noel-nay-anh-ben-ai.mp3. Chưa đối chiếu lời và style thực tế trong bản thu.",
+          "luc": "2026-12-03T17:07:32.199Z",
+          "loiV": null,
+          "styleV": null
+        }
+      ],
+      "nhacChon": 1,
       "diem": {
         "cauChuyen": null,
         "diemCham": null,
