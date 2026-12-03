@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-01T17:09:39.470Z",
+  "capNhat": "2026-12-03T16:37:51.723Z",
   "nextId": 33,
   "bai": [
     {
@@ -1789,8 +1789,8 @@
       "series": "mua",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-11-28T18:09:27.532Z",
-      "trangThai": 1,
+      "ngayCapNhat": "2026-12-03T16:37:51.723Z",
+      "trangThai": 2,
       "lichSu": [
         {
           "tu": null,
@@ -1803,6 +1803,12 @@
           "den": 1,
           "luc": "2026-11-22T11:55:00.544Z",
           "ghiChu": "Tí rà lại bối cảnh, cách xưng hô và lời ăn tiếng nói theo câu chuyện. Bản nháp chờ Ông chủ duyệt."
+        },
+        {
+          "tu": 1,
+          "den": 2,
+          "luc": "2026-12-03T16:37:51.723Z",
+          "ghiChu": "Ông chủ chốt lời rap tự sự, điệp khúc hát và style 92 BPM."
         }
       ],
       "loiVersions": [
@@ -1826,9 +1832,16 @@
           "nguon": "chatgpt",
           "luc": "2026-11-28T18:09:27.532Z",
           "ghiChu": "Tí biên tập theo kế hoạch rà lời. Bản đề xuất chờ Ông chủ duyệt."
+        },
+        {
+          "v": 4,
+          "loi": "[Verse 1 – Rap]\n“Merry Christmas” vang lên ở góc phố\nEm suýt quay sang chúc anh như mọi năm\nNoel trước, mình đi cùng nhau qua đó\nAnh nói năm sau mình lại đi cùng nhau\n\nMón quà em gói từ khi mình còn hẹn\nĐến tối nay em vẫn để dưới cây thông\nBạn hỏi lễ này em có đi đâu nữa\nEm bảo chắc về, ngoài phố cũng đông\n\n[Chorus – Hát]\nNoel này anh bên ai?\nAi nghe anh chúc đêm lành?\nLúc tiếng chuông ngân qua phố\nAnh có một thoáng nhớ em?\n\nNoel này anh bên ai?\nHay anh cũng một mình đêm nay?\n\n[Verse 2 – Rap]\nEm đã gõ một câu chúc rồi xóa\nChỉ sợ anh hỏi lại em, dạo này sao?\nEm biết mình sẽ nói em vẫn ổn\nRồi lại nhìn màn hình, chờ anh nhắn thêm\n\nEm cứ nghĩ anh đang vui bên người khác\nCòn em đem chuyện cũ ra đếm từng mùa\nRồi chợt nghĩ, biết đâu anh cũng vậy\nCũng gõ một câu, rồi thôi chẳng gửi qua\n\n[Final Chorus – Hát]\nNoel này anh bên ai?\nAi nghe anh chúc đêm lành?\nLúc tiếng chuông ngân qua phố\nAnh có một thoáng nhớ em?\n\nNoel này anh bên ai?\nHay anh cũng một mình đêm nay?\nNếu anh cũng đang định nhắn\nEm vẫn còn thức, anh à.",
+          "nguon": "chatgpt",
+          "luc": "2026-12-03T16:37:51.723Z",
+          "ghiChu": "Ông chủ chốt lời rap tự sự, điệp khúc hát và style 92 BPM."
         }
       ],
-      "loiChon": 3,
+      "loiChon": 4,
       "styleVersions": [
         {
           "v": 1,
@@ -1836,10 +1849,17 @@
           "nguon": "chatgpt",
           "luc": "2026-11-22T06:27:01.567Z",
           "ghiChu": "Tí soạn Style nháp V1."
+        },
+        {
+          "v": 2,
+          "style": "Vietnamese melodic rap with a dark, intimate Christmas jazz-rap arrangement.\n92 BPM, 4/4, minor key. One warm low female lead throughout.\nClose-miked conversational rap in the verses, clear Vietnamese diction\nand relaxed phrasing. Sing the chorus with a simple, memorable melody.\nHold the final vowel in “Noel này anh bên ai?” and leave a beat of space.\n\nUse mellow electric piano, round bass, a dry kick and snare,\nsparse hi-hats, and a soft celesta motif. Add a distant church bell\nin the intro and outro. Let the final chorus lift with subtle harmonies,\nthen strip back to voice and piano for the last two lines.\nKeep the performance wistful and restrained.",
+          "nguon": "chatgpt",
+          "luc": "2026-12-03T16:37:51.723Z",
+          "ghiChu": "Ông chủ chốt lời rap tự sự, điệp khúc hát và style 92 BPM."
         }
       ],
-      "styleChon": 1,
-      "promptSuno": "Vietnamese Christmas jazz ballad, 70 BPM. Intimate female alto, brushed drums, upright bass, warm piano and occasional celesta. Keep the verse grounded in the city at night. Lift the question in the chorus, then let the second half settle. Leave a pause before the final unresolved line.",
+      "styleChon": 2,
+      "promptSuno": "Vietnamese melodic rap with a dark, intimate Christmas jazz-rap arrangement.\n92 BPM, 4/4, minor key. One warm low female lead throughout.\nClose-miked conversational rap in the verses, clear Vietnamese diction\nand relaxed phrasing. Sing the chorus with a simple, memorable melody.\nHold the final vowel in “Noel này anh bên ai?” and leave a beat of space.\n\nUse mellow electric piano, round bass, a dry kick and snare,\nsparse hi-hats, and a soft celesta motif. Add a distant church bell\nin the intro and outro. Let the final chorus lift with subtle harmonies,\nthen strip back to voice and piano for the last two lines.\nKeep the performance wistful and restrained.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -1855,7 +1875,7 @@
       "tag": "",
       "linkYoutube": "",
       "ngayPhatHanh": "",
-      "ghiChu": "Bài số 09 · Jazz ballad. Đi xem đèn Noel với bạn, cô ngang chỗ hẹn cũ và gõ một câu hỏi rồi thôi.",
+      "ghiChu": "Bài số 09 · Rap tự sự Noel, điệp khúc hát · Lời V4 và Style V2 đã chốt. Chờ tạo bản Suno.",
       "promptChatGPT": ""
     },
     {
