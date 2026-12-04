@@ -71,3 +71,15 @@ node --test tests/data.test.js     # có kiểm tra lịch và kho bài chỉ d�
 ```
 
 Nếu ChatGPT thêm series vào `lich.json` mà quên khai báo trong `chu-de.json`, bài kiểm thử sẽ báo đúng tuần bị lỗi.
+
+## Bàn giao ảnh bìa S1 và S2 · 04/12/2026
+
+- **Tí** bàn giao từng cặp video và ảnh bìa, kèm mã Short, đường dẫn thật, mốc giây chọn bìa trong video, kết quả kiểm tra giây 0 và trạng thái duyệt của Ông chủ. Chỉ xác nhận hoàn thành sản xuất khi đủ ảnh đã kiểm tra cho từng clip.
+- **Tèo** giữ schema 2, kiểm tra tương thích kho cũ, hiển thị thiếu ảnh, xem trước và nút chép đường dẫn ở cả hai tab. Hạng mục Shorts trong lịch đếm riêng số clip đã đăng và số clip đã kiểm tra bìa.
+- Khi có clip cũ thiếu bìa, ghi vào hồ sơ rà soát cùng lịch và link đã có. Mọi thay đổi trên nền tảng cần Ông chủ quyết định.
+
+Chi tiết trong [quy trình sản xuất](QUY-TRINH-LAM-VIEC.md) và [cách ghi metadata](DONG-BO-GITHUB.md).
+
+## Cách xưng hô
+
+Khi trao đổi với chủ dự án, ChatGPT/Codex tên là Tí, xưng “em” và gọi người dùng là “ông chủ”. Claude tên là Tèo.

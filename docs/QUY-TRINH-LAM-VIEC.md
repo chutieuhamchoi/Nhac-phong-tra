@@ -257,3 +257,12 @@ Tin nhắn cần chuyển cho bên kia thì đặt **trong một khung duy nhấ
 - Dọn file thử trên Drive: `NPT-0001/kiem-thu-anh-that.png`, `kiem-thu-claude.mp4`, `NPT-0001-anh-nen.zip`, `video/kiem-thu-37mb.mp4`.
 - ~~Thống nhất mẫu tiêu đề video.~~ Đã chốt 22/11/2026: phương án A (mục 5), áp dụng từ bài tiếp theo.
 - ~~NPT-0003 vào danh sách phát Tình Yêu.~~ Tèo bổ sung 23/11/2026.
+
+## Ảnh bìa bắt buộc cho mỗi Short
+
+1. Tí làm hai ảnh bìa riêng cho S1 và S2. Xuất PNG dọc **1080×1920**, tên bài đúng dấu, nhận diện **NHẠC PHÒNG TRÀ**, chữ đọc được trên điện thoại. Lưu cùng thư mục ảnh của bài theo số clip: `NPT-xxxx/anh/short-01-cover.png` và `NPT-xxxx/anh/short-02-cover.png`.
+2. Kiểm tra bản MP4 xuất cuối. Từ giây 0 phải có hình, tránh fade-in từ đen. Bố trí một khung có tên bài và nhận diện trong chính video, ghi mốc giây tính từ đầu Short. Chọn khung đó làm bìa trong ứng dụng YouTube. Với TikTok, dùng file ảnh khi màn hình đăng cho phép tải ảnh, hoặc chọn khung trong clip.
+3. Trong Kho → YouTube → Video ngắn, ghi đường dẫn file thật, mốc giây và URL ảnh trực tiếp nếu có. Chỉ tích xác nhận sau khi đã mở file kiểm tra kích thước, nội dung, giây 0 và khung YouTube. Thiếu ảnh hoặc thiếu xác nhận thì chưa hoàn thành sản xuất. Gửi cả hai video và hai ảnh cho Ông chủ duyệt trước khi đăng.
+4. Tèo kiểm tra hiển thị và sao chép đường dẫn ở cả Video ngắn lẫn TikTok. Giữ nguyên mã Short, lịch, link và trạng thái phát hành cũ. Ghi những clip thiếu ảnh để rà soát. Mọi việc sửa video đã lên hoặc đã hẹn cần Ông chủ quyết định.
+
+[Hướng dẫn chọn khung hình trong ứng dụng YouTube](https://support.google.com/youtube/answer/10343433?hl=vi)

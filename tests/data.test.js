@@ -460,3 +460,19 @@ test('TikTok: tình trạng theo lịch, đã tải lên, link (29/11/2026)', ()
   const sv = N.chuanShorts([{ ma: 'NPT-0001-S1', tiktokLich: '2026-11-30T12:00', tiktokHen: 'x' }]);
   assert.equal(sv[0].tiktokHen, 'x'); assert.equal(sv[0].tiktokLink, '');
 });
+
+test('Ảnh bìa Short từ GitHub xuất hiện dù trình duyệt đã sửa mô tả', () => {
+  const ma = 'NPT-0009-S1';
+  const fileBia = 'D:/OneDrive/NPT-0009/anh/short-01-cover.png';
+  const kho = N.khoRong();
+  const bai = { id: 'NPT-0009', ten: 'A', loiVersions: [], ngayCapNhat: '2026-12-03T00:00:00Z', shortVideos: [{ ma, mota: 'Cũ' }] };
+  N.dongBoTuGitHub(kho, { schema: 2, bai: [bai] });
+  kho.bai[0].shortVideos[0].mota = 'Đã sửa trong trình duyệt';
+  const banMoi = { ...bai, ngayCapNhat: '2026-12-04T00:00:00Z', shortVideos: [{ ma, mota: 'Cũ', fileBia, giayBiaYoutube: '0.6' }] };
+  N.dongBoTuGitHub(kho, { schema: 2, bai: [banMoi] });
+  const short = kho.bai[0].shortVideos[0];
+  assert.equal(short.mota, 'Đã sửa trong trình duyệt');
+  assert.equal(short.fileBia, fileBia);
+  assert.equal(short.giayBiaYoutube, '0.6');
+  assert.equal(N.dongBoTuGitHub(kho, { schema: 2, bai: [banMoi] }).doi, false);
+});

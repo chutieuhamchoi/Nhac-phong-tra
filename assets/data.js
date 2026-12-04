@@ -272,10 +272,22 @@
      linkThuMuc: link thư mục video của bài trên Google Drive; linkDrive: link file Short trên Drive. */
   function chuanShorts(v) {
     return (Array.isArray(v) ? v : []).filter(x => x && typeof x === 'object').map(x => Object.assign({}, x, {
+      fileBia: str(x.fileBia).trim(), linkXemBia: str(x.linkXemBia).trim(),
+      giayBiaYoutube: str(x.giayBiaYoutube ?? '').trim(), biaDaKiemTra: x.biaDaKiemTra === 'x' ? 'x' : '',
       ma: str(x.ma), doan: str(x.doan), file: str(x.file), linkDrive: str(x.linkDrive), tieude: str(x.tieude),
       mota: str(x.mota), lichDang: str(x.lichDang), linkYoutube: str(x.linkYoutube), ngayDang: str(x.ngayDang), ghiChu: str(x.ghiChu),
       tiktokLich: str(x.tiktokLich), tiktokHen: str(x.tiktokHen), tiktokLink: str(x.tiktokLink), tiktokMota: str(x.tiktokMota), linkThuMuc: str(x.linkThuMuc)
     }));
+  }
+  function duongDanBiaShort(file) {
+    const f = str(file).trim().replace(/\//g, '\\');
+    if (!/\.(png|jpe?g)$/i.test(f)) return '';
+    if (/^(?:[a-z]:\\|\\\\[^\\]+\\[^\\]+\\)/i.test(f)) return f;
+    return /^Nhac_Phong_Tra\\/i.test(f) ? 'G:\\My Drive\\' + f : '';
+  }
+  function shortXongSanXuat(x) {
+    return !!(x && x.file && duongDanBiaShort(x.fileBia) && /^\d+(\.\d+)?$/.test(x.giayBiaYoutube)
+      && x.biaDaKiemTra === 'x');
   }
   const shortDaDang = x => !!(x && x.ngayDang && x.linkYoutube);
   /** So sánh shortVideos bỏ qua trường thêm sau (mota, lichDang) khi bên kia còn trống — tránh báo xung đột giả khi nâng cấp. */
@@ -532,6 +544,19 @@
         xd.push(f);
         (l.xungDotGitHub = l.xungDotGitHub || {})[f] = { github: vr, trinhDuyet: vl, luc: now() };
       }
+      // Nhận ảnh bìa mới theo mã Short mà không làm mất chỉnh sửa lịch hay mô tả trong trình duyệt.
+      for (const short of r.shortVideos) {
+        if (!short.ma || !short.fileBia) continue;
+        const localShort = l.shortVideos.find(x => x.ma === short.ma);
+        if (localShort?.fileBia) continue;
+        if (!localShort) {
+          l.shortVideos.push({ ...short });
+        } else {
+          const { fileBia, linkXemBia, giayBiaYoutube, biaDaKiemTra } = short;
+          Object.assign(localShort, { fileBia, linkXemBia, giayBiaYoutube, biaDaKiemTra });
+        }
+        doi = true;
+      }
       if (xd.length) kq.xungDot.push(`${l.id} "${l.ten}": ${xd.map(f => NHAN_DB[f]).join(', ')} khác nhau giữa GitHub và trình duyệt. Đang giữ bản trong trình duyệt; bản GitHub được lưu kèm trong bài.`);
       l.gocGitHub = chupGoc(r); l.remoteNgayCapNhat = r.ngayCapNhat;
       if (doi) { kq.capNhat++; cham(l); }
@@ -678,7 +703,7 @@
     SCHEMA, TRANG_THAI, TT, SERIES, datSeries, TIEU_CHI, TIEU_CHI_CU, NGUONG, datTieuChi, diemToiDa, xepLoai, SO_TUAN, TRUONG_NHAP,
     khoRong, taoBai, themLoi, loiHienTai, chonLoi, themNhac, chonNhac, themStyle, chonStyle, styleHienTai, dongBoStyle, doiTrangThai, canhBaoChuyen,
     datDiem, tongDiem, chuanHoaKho, gopKho, dongBoTuGitHub, giaiXungDot, hienGiaTriDB, NHAN_DB, tachJson, kiemTraNhap, phanTichNhap, timBaiTrung, apNhap, xungDot,
-    CAI_DAT_SUNO, caiDatRong, chuanCaiDat, tomTatCaiDat, datCaiDat, chuanShorts, shortDaDang, shortTinhTrang, tiktokTinhTrang,
+    CAI_DAT_SUNO, caiDatRong, chuanCaiDat, tomTatCaiDat, datCaiDat, chuanShorts, duongDanBiaShort, shortXongSanXuat, shortDaDang, shortTinhTrang, tiktokTinhTrang,
     soSanh, goiSaoLuu, docSaoLuu, xuatKho, boDau, fmtId
   };
 })(typeof window !== 'undefined' ? window : globalThis);

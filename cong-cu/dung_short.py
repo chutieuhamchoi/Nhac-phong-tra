@@ -146,7 +146,6 @@ def main():
         for i in range(1, n):
             off = moc[i]
             fc.append(f"{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]"); prev = f"[x{i}]"
-        fc.append(f"{prev}fade=t=in:st=0:d=0.3[b0]"); prev = "[b0]"
         for j, (p, a_, b_) in enumerate(lop):
             inp += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", p]
             k = n + j; fd = 0.25 if j else 0.4

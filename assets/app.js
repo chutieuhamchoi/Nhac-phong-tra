@@ -111,23 +111,24 @@
     return Math.min(Math.max(Math.floor(d / 7) + 1, 1), LICH.tuan.length);
   }
   /** Số Shorts đã đăng trong tuần lịch w (theo ngayDang trong kho bài). */
-  function soShortTuan(w) {
+  function soShortTuan(w, daKiemTra = false) {
     const a = tuanStart(w.so), b = addDays(a, 7);
-    return kho.bai.reduce((n, x) => n + (x.shortVideos || []).filter(s => N.shortDaDang(s) && new Date(s.ngayDang + 'T12:00:00') >= a && new Date(s.ngayDang + 'T12:00:00') < b).length, 0);
+    return kho.bai.reduce((n, x) => n + (x.shortVideos || []).filter(s => N.shortDaDang(s) && (!daKiemTra || N.shortXongSanXuat(s)) && new Date(s.ngayDang + 'T12:00:00') >= a && new Date(s.ngayDang + 'T12:00:00') < b).length, 0);
   }
   function itemsOf(w) {
     const it = w.baiDon.map((t, k) => ({ id: `b${k}`, kind: 'Bài đơn', t, bai: true }));
     if (w.playlist) it.push({ id: 'pl', kind: 'Playlist', t: w.playlist });
     const can = w.so >= 12 ? 5 : 4, co = soShortTuan(w);
-    it.push({ id: 'sh', kind: 'Shorts', t: `${can} Shorts trong tuần (đã đăng ${co})`, can, co });
+    const dat = soShortTuan(w, true);
+    it.push({ id: 'sh', kind: 'Shorts', t: `${can} Shorts trong tuần (${co} đã đăng, ${dat} đã kiểm tra bìa)`, can, dat });
     w.viec.forEach((t, k) => it.push({ id: `v${k}`, kind: 'Việc', t }));
     return it;
   }
   // Việc coi là xong: đã tích trên trình duyệt này, hoặc là bài đơn/playlist đã đăng YouTube trong kho (đồng bộ mọi máy).
   function daXong(w, it) {
+    if (it.id === 'sh') return it.dat >= it.can;
     if (tick[`${w.so}:${it.id}`]) return true;
     if (it.bai) { const b = baiCuaLich(it.t); return !!b && b.trangThai === N.TT.DA_DANG; }
-    if (it.id === 'sh') return it.co >= it.can;
     if (it.id === 'pl') return kho.bai.some(b => b.loai === 'playlist' && b.trangThai === N.TT.DA_DANG && N.boDau(b.ten) === N.boDau(it.t));
     return false;
   }
@@ -155,7 +156,7 @@
         <ul class="items">${its.map(it => {
           const k = `${w.so}:${it.id}`, b = it.bai ? baiCuaLich(it.t) : null;
           const x = daXong(w, it);
-          return `<li class="${x ? 'xong' : ''}"><input type="checkbox" data-k="${k}" ${x ? 'checked' : ''}>
+          return `<li class="${x ? 'xong' : ''}"><input type="checkbox" data-k="${k}" ${x ? 'checked' : ''} ${it.id === 'sh' ? 'disabled' : ''}>
             <span class="t"><span class="kind">${it.kind}</span>${esc(it.t)}${b ? `<br><a href="#" class="mini-link" data-mo="${b.id}">${b.id}</a> ${ttPill(b.trangThai)}` : ''}</span>
             ${it.bai ? `<button class="mini" data-tao="${w.so}|${esc(it.t)}">Sáng tác</button>` : ''}</li>`;
         }).join('')}</ul></div>`;
@@ -498,6 +499,18 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
   const fmtLich = v => { const m = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/.exec(v || ''); return m ? `${m[3]}/${m[2]}/${m[1]}${m[4] ? ' ' + m[4] + ':' + m[5] : ''}` : ''; };
   const NHAN_TT_SHORT = { dang: 'Đã đăng', hen: 'Đã hẹn giờ', lich: 'Dự kiến đăng', dung: 'Đã dựng, chưa có lịch' };
   const NHAN_TT_TIKTOK = { dang: 'Đã lên TikTok', hen: 'Đã hẹn giờ TikTok', lich: 'TikTok dự kiến', chua: 'Chưa có lịch TikTok' };
+  const linkBiaOk = u => linkOk(u) || /^anh\/NPT-\d{4}\/short-\d{2}-cover-preview\.jpg$/.test(u || '');
+  function tomTatBia(x, i) {
+    const duongDan = N.duongDanBiaShort(x.fileBia);
+    const trangThai = !duongDan ? 'Thiếu ảnh bìa' : N.shortXongSanXuat(x) ? 'Sản xuất đã hoàn thành' : 'Ảnh bìa chưa kiểm tra đủ';
+    return `<div class="sc-cover">
+      ${linkBiaOk(x.linkXemBia) ? `<a href="${esc(x.linkXemBia)}" target="_blank" rel="noopener noreferrer"><img src="${esc(x.linkXemBia)}" alt="Ảnh bìa ${esc(x.ma || 'Short')}" loading="lazy" referrerpolicy="no-referrer"></a>` : ''}
+      <div><b>${trangThai}</b>
+        ${duongDan ? `<div class="m sc-cover-path">${esc(duongDan)}</div>` : ''}
+        <button type="button" class="mini" data-chep-bia="${i}" ${duongDan ? '' : 'disabled'}>📋 Chép đường dẫn ảnh bìa</button>
+      </div>
+    </div>`;
+  }
   function renderShorts() {
     const sv = bai.shortVideos || [];
     const dem = { dang: 0, hen: 0, lich: 0, dung: 0 }; sv.forEach(x => dem[N.shortTinhTrang(x)]++);
@@ -524,6 +537,15 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
           <div><small>Đoạn nhạc</small>${gioClip(x.batDau)} – ${gioClip(x.ketThuc)}</div>
           <div><small>File</small>${linkOk(x.linkDrive) ? `<a href="${esc(x.linkDrive)}" target="_blank" rel="noopener">Mở trên Drive</a>` : esc(x.file) || '—'}</div>
         </div>
+        ${tomTatBia(x, i)}
+        <label>Xem ảnh bìa trên máy <input type="file" accept="image/png,image/jpeg" data-xem-bia="${i}"></label>
+        <div class="sc-cover" data-bia-cuc-bo="${i}" hidden><img alt="Ảnh bìa trên máy"><span></span></div>
+        <label>Đường dẫn file ảnh bìa <input data-sv="${i}" data-k="fileBia" value="${esc(x.fileBia)}"></label>
+        <div class="row2">
+          <label>URL hoặc đường dẫn ảnh xem trước <input data-sv="${i}" data-k="linkXemBia" value="${esc(x.linkXemBia)}"></label>
+          <label>Khung hình bìa YouTube (giây từ đầu Short) <input type="number" min="0" step="any" data-sv="${i}" data-k="giayBiaYoutube" value="${esc(x.giayBiaYoutube)}"></label>
+        </div>
+        <label class="chk"><input type="checkbox" data-sv="${i}" data-k="biaDaKiemTra" ${x.biaDaKiemTra ? 'checked' : ''}> Đã kiểm tra file bìa 1080×1920, tên bài, nhận diện, hình ở giây 0 và khung hình YouTube</label>
         ${x.doan ? `<div class="sc-loi"><small>Lời trong clip</small>${esc(x.doan).replace(/ \/ /g, '<br>')}</div>` : ''}
         <label>Ghi chú <textarea data-sv="${i}" data-k="ghiChu" rows="2">${esc(x.ghiChu)}</textarea></label>
       </div>`;
@@ -551,6 +573,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
         </div>
         <label class="chk"><input type="checkbox" data-sv="${i}" data-k="tiktokHen" ${x.tiktokHen ? 'checked' : ''}> Đã tải lên TikTok (đăng ngay hoặc đã hẹn giờ)</label>
         <label>Chú thích TikTok <span class="cnt">${mota.length}/4000</span> <button type="button" class="mini" data-chep-tk="${i}">📋 Chép</button><textarea data-sv="${i}" data-k="tiktokMota" rows="5">${esc(mota)}</textarea></label>
+        ${tomTatBia(x, i)}
         <div class="sc-file">
           <span><small>File</small> ${esc(x.file) || '—'} · ${gioClip(x.batDau)} – ${gioClip(x.ketThuc)}</span>
           <span class="btns-file">
@@ -562,12 +585,31 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
       </div>`;
     }).join('') : '<p class="hint">Chưa có Short nào để đăng TikTok. Mỗi MV có 2 Short (S1, S2), đăng lại lên TikTok theo kế hoạch.</p>';
   }
+  $('#d-ds-shorts').addEventListener('change', e => {
+    const i = e.target.dataset.xemBia, file = e.target.files?.[0];
+    if (i === undefined || !file) return;
+    const khung = $(`[data-bia-cuc-bo="${i}"]`, dlg), anh = $('img', khung), nhan = $('span', khung);
+    const url = URL.createObjectURL(file);
+    anh.onload = anh.onerror = () => {
+      URL.revokeObjectURL(url);
+      nhan.textContent = anh.naturalWidth ? `${file.name} · ${anh.naturalWidth}×${anh.naturalHeight}` : 'Không đọc được ảnh';
+    };
+    khung.hidden = false;
+    anh.src = url;
+  });
+  dlg.addEventListener('click', e => {
+    const i = e.target.dataset.chepBia;
+    if (i === undefined) return;
+    const o = $(`[data-sv="${i}"][data-k="fileBia"]`, dlg);
+    const duongDan = N.duongDanBiaShort(o.value);
+    if (duongDan) chep(duongDan, 'đường dẫn ảnh bìa', e.target);
+  });
   $('#d-ds-tiktok').addEventListener('click', e => {
     const sv = bai.shortVideos || [], d = e.target.dataset;
     if (d.thuMuc !== undefined) { e.preventDefault(); const u = (sv[+d.thuMuc] || {}).linkThuMuc; if (linkOk(u)) window.open(u, '_blank', 'noopener'); return; }
     if (d.moFile !== undefined) { e.preventDefault(); const u = (sv[+d.moFile] || {}).linkDrive; if (linkOk(u)) window.open(u, '_blank', 'noopener'); return; }
     if (d.chepDd !== undefined) {
-      e.preventDefault(); const f = (sv[+d.chepDd] || {}).file || '', dd = 'G:\\My Drive\\' + f.replace(/\//g, '\\');
+      e.preventDefault(); const f = (sv[+d.chepDd] || {}).file || '', dd = /^[a-z]:[\\/]/i.test(f) ? f.replace(/\//g, '\\') : 'G:\\My Drive\\' + f.replace(/\//g, '\\');
       copy(dd).then(ok => { baoNut(e.target, ok); toast(ok ? 'Đã chép đường dẫn: ' + dd : 'Không chép được, đường dẫn là: ' + dd); }); return;
     }
     const m = e.target.dataset.moTk, c = e.target.dataset.chepTk;
@@ -600,6 +642,11 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
   function capNhatThumb() { const u = $('#d-thumb').value.trim(), img = $('#d-thumb-img'); img.hidden = !linkOk(u); if (linkOk(u)) img.src = u; }
   dlg.addEventListener('input', e => {
     if (e.target.dataset.f || e.target.dataset.sv !== undefined) { dirty = true; $('#d-dirty').textContent = 'Có thay đổi chưa lưu'; }
+    const { k, sv } = e.target.dataset;
+    if (k === 'fileBia' || k === 'giayBiaYoutube') {
+      $(`[data-sv="${sv}"][data-k="biaDaKiemTra"]`, dlg).checked = false;
+      if (k === 'fileBia') $$(`[data-chep-bia="${sv}"]`, dlg).forEach(nut => { nut.disabled = !N.duongDanBiaShort(e.target.value); });
+    }
     if (e.target.dataset.k === 'linkYoutube') { const nut = $(`[data-mo-sv="${e.target.dataset.sv}"]`, dlg); if (nut) nut.disabled = !linkOk(e.target.value.trim()); }
     if (e.target.dataset.k === 'tiktokLink') {               // dán link TikTok thì tự đánh dấu "Đã tải lên TikTok" (30/11/2026)
       const i = e.target.dataset.sv, ok = linkOk(e.target.value.trim());
@@ -619,7 +666,10 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
     });
     const sv = bai.shortVideos || [];
     $$('[data-sv]', dlg).forEach(el => { const x = sv[+el.dataset.sv]; if (x) x[el.dataset.k] = el.type === 'checkbox' ? (el.checked ? 'x' : '') : el.value.trim(); });
-    sv.forEach(x => { if (linkOk(x.tiktokLink)) x.tiktokHen = 'x'; });   // có link TikTok tức là đã đăng
+    sv.forEach(x => {
+      if (linkOk(x.tiktokLink)) x.tiktokHen = 'x';
+      if (!N.shortXongSanXuat(x)) x.biaDaKiemTra = '';
+    });   // có link TikTok tức là đã đăng
     bai.ten = bai.ten.trim() || 'Bài chưa đặt tên';
     bai.ngayCapNhat = new Date().toISOString();
     dirty = false; $('#d-dirty').textContent = '';
@@ -627,7 +677,7 @@ ${DINH_DANG(s.id, w.so, 'playlist')}`;
   $('#d-luu').onclick = () => {
     const v = themNhacTuO();                                 // link Suno còn nằm trong ô: thêm luôn, không để mất
     if (v < 0) return;
-    luuTruong(); if (luuKho()) { renderBai(); renderLich(); renderVietLai(); toast(v ? `Đã lưu (thêm nhạc v${v})` : 'Đã lưu'); }
+    luuTruong(); if (luuKho()) { renderBai(); renderLich(); renderTienDo(); renderVietLai(); toast(v ? `Đã lưu (thêm nhạc v${v})` : 'Đã lưu'); }
   };
   function dong() {
     if (dirty && !confirm('Có thay đổi chưa lưu ở các ô thông tin/YouTube. Đóng mà không lưu?')) return;

@@ -249,3 +249,8 @@ label.chk input{width:auto;margin:0}
 button.chep-ok{background:#2e7d4f!important;color:#fff!important;border-color:#2e7d4f!important}
 button.chep-loi{background:#b3402e!important;color:#fff!important;border-color:#b3402e!important}
 dialog #toast{position:fixed}
+
+.sc-cover { display: flex; gap: .75rem; align-items: center; margin: .65rem 0; }
+.sc-cover img { display: block; width: 64px; aspect-ratio: 9 / 16; object-fit: contain; }
+.sc-cover-path { overflow-wrap: anywhere; }
+.sc-cover[hidden] { display: none; }

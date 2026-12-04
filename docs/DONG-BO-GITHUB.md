@@ -84,3 +84,17 @@ NPT_URL=https://chutieuhamchoi.github.io/Nhac-phong-tra/ python3 tests/kiem_thu_
 ## Trường TikTok trong shortVideos (29/11/2026)
 
 Mỗi Short có thêm: `tiktokLich` ("YYYY-MM-DDTHH:mm" giờ VN), `tiktokHen` ("x" = đã tải lên TikTok, hẹn giờ hoặc đăng ngay), `tiktokLink` (link bài TikTok khi đã lên), `tiktokMota` (chú thích TikTok). Tí ghi các trường này, kể cả `tiktokHen`, `tiktokLink` sau khi đăng. Trên web, các trường này sửa ở tab **TikTok** của trang chi tiết bài.
+
+## Metadata ảnh bìa trong `shortVideos` · 04/12/2026
+
+Bốn trường tùy chọn trong schema 2. Bản cũ mặc định rỗng và hiển thị thiếu ảnh. Giữ lịch, trạng thái phát hành, link và các trường khác của Short.
+
+| Trường | Giá trị |
+| --- | --- |
+| `fileBia` | Đường dẫn tệp PNG/JPEG có thật. Dán đường dẫn Windows tuyệt đối từ OneDrive hoặc dùng đường dẫn Drive bắt đầu bằng `Nhac_Phong_Tra/` theo quy ước video. Đường dẫn dạng Drive được chép với tiền tố `G:\My Drive\`. |
+| `linkXemBia` | URL HTTP(S) trả về nội dung ảnh trực tiếp để hiển thị trên thẻ. Có thể bỏ trống nếu ảnh chỉ lưu trên máy. |
+| `giayBiaYoutube` | Chuỗi số giây không âm tính từ đầu bản Short, ví dụ `"0"` hoặc `"1.2"`. |
+| `biaDaKiemTra` | `"x"` khi Tí đã mở file và kiểm tra đủ theo quy trình. Trình duyệt không tự xác minh tệp trên ổ đĩa. |
+
+Chép đường dẫn dùng `fileBia` đã ghi. Khi sửa đường dẫn hoặc mốc trong Kho, xác nhận lại. Sau khi cập nhật metadata từ repo, cập nhật cả `ngayCapNhat`. Bản sao lưu khôi phục các trường này.
+`Xem ảnh bìa trên máy` cho phép chọn ảnh cục bộ để xem kích thước ngay trong Video ngắn. Lượt xem tạm thời này không tải ảnh lên và không thay cho việc ghi đường dẫn thật.
