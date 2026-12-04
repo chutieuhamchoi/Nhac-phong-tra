@@ -101,4 +101,4 @@ NPT-0005 · Tháng Mười Hai Có Hẹn — khi đã có MP3 đã chọn và st
 
 ## Điều kiện bàn giao Short · 04/12/2026
 
-Bản xem trước MV do Actions dựng vẫn chỉ là bản xem trước MV. Khi bàn giao S1/S2, Tí gửi kèm ảnh bìa PNG 1080×1920 riêng cho từng clip, đường dẫn thật, mốc khung hình bìa YouTube và kết quả kiểm tra giây 0. Tèo kiểm tra siêu dữ liệu và hiển thị trong Kho khi nhận yêu cầu kỹ thuật. Xem [quy trình ảnh bìa](QUY-TRINH-LAM-VIEC.md#ảnh-bìa-bắt-buộc-cho-mỗi-short).
+Bản xem trước MV do Actions dựng vẫn chỉ là bản xem trước MV. Khi bàn giao S1/S2, Tí gửi kèm ảnh bìa PNG 1080×1920 riêng cho từng clip, đường dẫn thật, mốc khung mở đầu dùng làm bìa TikTok và kết quả kiểm tra giây 0. PNG dùng cùng thiết kế với khung mở đầu và được tải riêng lên YouTube Studio. Tèo kiểm tra siêu dữ liệu và hiển thị trong Kho khi nhận yêu cầu kỹ thuật. Xem [quy trình ảnh bìa](QUY-TRINH-LAM-VIEC.md#ảnh-bìa-bắt-buộc-cho-mỗi-short).

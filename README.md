@@ -52,4 +52,4 @@ Kho bài lưu trong trình duyệt đang dùng; trang không tự ghi lên GitHu
 
 ## Ảnh bìa Shorts
 
-Mỗi Short cần một ảnh bìa dọc riêng và một khung hình có thể chọn trong video. Kho có trạng thái kiểm tra bìa và nút chép đường dẫn trong cả Video ngắn và TikTok. Xem [quy trình sản xuất](docs/QUY-TRINH-LAM-VIEC.md) và [cách ghi metadata](docs/DONG-BO-GITHUB.md).
+Mỗi Short dùng một thiết kế bìa từ giây 0. Tải PNG 1080×1920 từ thiết kế đó lên YouTube Studio và chọn khung mở đầu làm bìa TikTok. Kho có trạng thái kiểm tra bìa và nút chép đường dẫn trong cả Video ngắn và TikTok. Xem [quy trình sản xuất](docs/QUY-TRINH-LAM-VIEC.md) và [cách ghi metadata](docs/DONG-BO-GITHUB.md).

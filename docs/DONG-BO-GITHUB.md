@@ -98,3 +98,5 @@ Bốn trường tùy chọn trong schema 2. Bản cũ mặc định rỗng và h
 
 Chép đường dẫn dùng `fileBia` đã ghi. Khi sửa đường dẫn hoặc mốc trong Kho, xác nhận lại. Sau khi cập nhật metadata từ repo, cập nhật cả `ngayCapNhat`. Bản sao lưu khôi phục các trường này.
 `Xem ảnh bìa trên máy` cho phép chọn ảnh cục bộ để xem kích thước ngay trong Video ngắn. Lượt xem tạm thời này không tải ảnh lên và không thay cho việc ghi đường dẫn thật.
+
+Từ 05/12/2026, mốc trong `giayBiaYoutube` ghi khung bìa mở đầu trong MP4 để chọn trên TikTok. Giữ tên trường để đọc được kho cũ. Trên YouTube Studio, tải PNG cùng thiết kế qua đường dẫn `fileBia`.

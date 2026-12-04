@@ -74,7 +74,7 @@ Nếu ChatGPT thêm series vào `lich.json` mà quên khai báo trong `chu-de.js
 
 ## Bàn giao ảnh bìa S1 và S2 · 04/12/2026
 
-- **Tí** bàn giao từng cặp video và ảnh bìa, kèm mã Short, đường dẫn thật, mốc giây chọn bìa trong video, kết quả kiểm tra giây 0 và trạng thái duyệt của Ông chủ. Chỉ xác nhận hoàn thành sản xuất khi đủ ảnh đã kiểm tra cho từng clip.
+- **Tí** dùng một thiết kế bìa cho mỗi Short. Đặt bìa ở đầu MP4 để chọn trên TikTok và xuất PNG 1080×1920 cùng thiết kế để tải riêng lên YouTube Studio. Bàn giao từng cặp MP4/PNG, mã Short, đường dẫn thật, mốc khung trong MP4, kết quả kiểm tra giây 0 và trạng thái duyệt của ông chủ. Chỉ xác nhận hoàn thành sản xuất khi đủ ảnh đã kiểm tra cho từng clip.
 - **Tèo** giữ schema 2, kiểm tra tương thích kho cũ, hiển thị thiếu ảnh, xem trước và nút chép đường dẫn ở cả hai tab. Hạng mục Shorts trong lịch đếm riêng số clip đã đăng và số clip đã kiểm tra bìa.
 - Khi có clip cũ thiếu bìa, ghi vào hồ sơ rà soát cùng lịch và link đã có. Mọi thay đổi trên nền tảng cần Ông chủ quyết định.
 
