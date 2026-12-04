@@ -1889,8 +1889,8 @@
       "series": "mua",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-04T22:52:24+07:00",
-      "trangThai": 3,
+      "ngayCapNhat": "2026-12-04T17:32:44.379Z",
+      "trangThai": 6,
       "lichSu": [
         {
           "tu": null,
@@ -1927,6 +1927,12 @@
           "den": 3,
           "luc": "2026-12-03T17:07:32.199Z",
           "ghiChu": "Đã nhận MP3 ông chủ gửi và chọn bản nhạc để dựng MV."
+        },
+        {
+          "tu": 3,
+          "den": 6,
+          "luc": "2026-12-04T17:32:44.379Z",
+          "ghiChu": "Tí cập nhật Kho theo hồ sơ bàn giao đã xác nhận trong YouTube Studio: MV công khai ngày 04/12/2026 (giờ Việt Nam)."
         }
       ],
       "loiVersions": [
@@ -2014,8 +2020,8 @@
       "mota": "",
       "shorts": "",
       "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
+      "linkYoutube": "https://youtu.be/G8zWuze4W60",
+      "ngayPhatHanh": "2026-12-04",
       "ghiChu": "Bài số 09 · Christmas ballad pha rap nữ, 90–95 BPM · Lời V5 và Style V3 theo bản ông chủ gửi.\nSuno · Custom, có lời · Không dùng audio mẫu (bỏ qua Audio Influence).\nExclude Styles: EDM drops, aggressive trap, cheerful Christmas pop, choir, male vocals, heavy vocal effects.",
       "promptChatGPT": "",
       "caiDatSuno": {
