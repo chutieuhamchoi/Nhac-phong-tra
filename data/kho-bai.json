@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-05T16:32:27.682Z",
+  "capNhat": "2026-12-05T16:38:03.797Z",
   "nextId": 33,
   "bai": [
     {
@@ -2283,7 +2283,7 @@
       "series": "ca-phe-sang",
       "tuan": 7,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-05T16:32:27.682Z",
+      "ngayCapNhat": "2026-12-05T16:38:03.797Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2309,6 +2309,12 @@
           "den": 1,
           "luc": "2026-12-05T16:32:27.682Z",
           "ghiChu": "Đổi Style sang Rap Việt V3, 104 BPM; điều chỉnh Weirdness và Style Influence."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-12-05T16:38:03.797Z",
+          "ghiChu": "Chọn Style V4: acoustic pop pha soul nhẹ, 96 BPM, và lưu thông số Suno đề xuất."
         }
       ],
       "loiVersions": [
@@ -2363,10 +2369,17 @@
           "nguon": "chatgpt",
           "luc": "2026-12-05T16:32:27.682Z",
           "ghiChu": "Theo yêu cầu Ông chủ: Rap Việt 104 BPM, kể chuyện nhanh hơn và ưu tiên rõ lời."
+        },
+        {
+          "v": 4,
+          "style": "Vietnamese acoustic pop with a light soul groove, 96 BPM. Fingerpicked acoustic guitar, warm melodic bass, soft rim clicks, and sparse Rhodes. Intimate male lead with clear Vietnamese diction and natural phrasing. Sing the verses in a relaxed, conversational melody. Let the pre-chorus rise gently, then give “Cà phê đắng, em ngọt” a bright, memorable tune with a small pause between the two phrases. In Verse 2, leave a brief gap for a warm female spoken reply: “Anh cứ giận, em ngồi đây nhé.” Bring the bridge down to guitar and voice, then bring back the groove with soft backing harmonies for the final chorus. End quietly.",
+          "nguon": "chatgpt",
+          "luc": "2026-12-05T16:38:03.797Z",
+          "ghiChu": "Acoustic pop pha soul nhẹ, 96 BPM, theo yêu cầu Ông chủ."
         }
       ],
-      "styleChon": 3,
-      "promptSuno": "Contemporary Vietnamese storytelling rap, 104 BPM. Tight boom-bap drums, punchy bass, and sparse warm electric piano. Dry, upfront male rap vocal with clear Vietnamese pronunciation, natural lexical tones, clean syllable onsets, and audible word endings. Use a brisk, steady conversational flow in both verses, with a short breath after each line. Keep the beat sparse under the words. Build momentum in the pre-chorus with rhythmic spoken delivery, then use a short melodic hook on “Cà phê đắng, em ngọt.” Briefly drop the beat before the woman's spoken reply in Verse 2. Pull back for the bridge, then return to the full beat for the final chorus. Warm, playful, and intimate.",
+      "styleChon": 4,
+      "promptSuno": "Vietnamese acoustic pop with a light soul groove, 96 BPM. Fingerpicked acoustic guitar, warm melodic bass, soft rim clicks, and sparse Rhodes. Intimate male lead with clear Vietnamese diction and natural phrasing. Sing the verses in a relaxed, conversational melody. Let the pre-chorus rise gently, then give “Cà phê đắng, em ngọt” a bright, memorable tune with a small pause between the two phrases. In Verse 2, leave a brief gap for a warm female spoken reply: “Anh cứ giận, em ngồi đây nhé.” Bring the bridge down to guitar and voice, then bring back the groove with soft backing harmonies for the final chorus. End quietly.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -2390,7 +2403,7 @@
         "thoiLuong": "auto",
         "maxMode": false,
         "weirdness": 25,
-        "styleInfluence": 80,
+        "styleInfluence": 75,
         "variety": "Normal",
         "personalize": false
       }
