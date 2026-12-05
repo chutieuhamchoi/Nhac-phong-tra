@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-05T16:38:03.797Z",
+  "capNhat": "2026-12-05T16:52:27.089Z",
   "nextId": 33,
   "bai": [
     {
@@ -2283,7 +2283,7 @@
       "series": "ca-phe-sang",
       "tuan": 7,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-05T16:38:03.797Z",
+      "ngayCapNhat": "2026-12-05T16:52:27.089Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2315,6 +2315,12 @@
           "den": 1,
           "luc": "2026-12-05T16:38:03.797Z",
           "ghiChu": "Chọn Style V4: acoustic pop pha soul nhẹ, 96 BPM, và lưu thông số Suno đề xuất."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-12-05T16:52:27.089Z",
+          "ghiChu": "Ông chủ đồng ý thử Style V5 với lời V4."
         }
       ],
       "loiVersions": [
@@ -2376,10 +2382,17 @@
           "nguon": "chatgpt",
           "luc": "2026-12-05T16:38:03.797Z",
           "ghiChu": "Acoustic pop pha soul nhẹ, 96 BPM, theo yêu cầu Ông chủ."
+        },
+        {
+          "v": 5,
+          "style": "Vietnamese storytelling rap over an easy 86 BPM hip-hop beat. Use a soft piano loop, warm bass, and sparse kick and snare. Close male vocal with natural Vietnamese tones, clear vowels, and audible word endings. Rap the verses briskly in short conversational bursts over the steady beat, with space to breathe between phrases. In Verse 2, deliver the first three lines as one thought, then leave half a beat before a woman speaks the final line in a casual voice. Give only the title line in each chorus a short sung melody, then return to rhythmic speech for the remaining lines. Pull the drums down for the bridge and restore the groove for the last chorus. Keep the story warm, intimate, and lightly playful.",
+          "nguon": "chatgpt",
+          "luc": "2026-12-05T16:52:27.089Z",
+          "ghiChu": "Bản thử rap kể chuyện trên beat 86 BPM, đi chữ nhanh theo cụm và hát gọn câu tựa."
         }
       ],
-      "styleChon": 4,
-      "promptSuno": "Vietnamese acoustic pop with a light soul groove, 96 BPM. Fingerpicked acoustic guitar, warm melodic bass, soft rim clicks, and sparse Rhodes. Intimate male lead with clear Vietnamese diction and natural phrasing. Sing the verses in a relaxed, conversational melody. Let the pre-chorus rise gently, then give “Cà phê đắng, em ngọt” a bright, memorable tune with a small pause between the two phrases. In Verse 2, leave a brief gap for a warm female spoken reply: “Anh cứ giận, em ngồi đây nhé.” Bring the bridge down to guitar and voice, then bring back the groove with soft backing harmonies for the final chorus. End quietly.",
+      "styleChon": 5,
+      "promptSuno": "Vietnamese storytelling rap over an easy 86 BPM hip-hop beat. Use a soft piano loop, warm bass, and sparse kick and snare. Close male vocal with natural Vietnamese tones, clear vowels, and audible word endings. Rap the verses briskly in short conversational bursts over the steady beat, with space to breathe between phrases. In Verse 2, deliver the first three lines as one thought, then leave half a beat before a woman speaks the final line in a casual voice. Give only the title line in each chorus a short sung melody, then return to rhythmic speech for the remaining lines. Pull the drums down for the bridge and restore the groove for the last chorus. Keep the story warm, intimate, and lightly playful.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -2403,7 +2416,7 @@
         "thoiLuong": "auto",
         "maxMode": false,
         "weirdness": 25,
-        "styleInfluence": 75,
+        "styleInfluence": 80,
         "variety": "Normal",
         "personalize": false
       }
