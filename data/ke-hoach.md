@@ -2,6 +2,10 @@
 
 Tí cập nhật lời biên tập và lịch phát dự kiến ngày 29/11/2026 · Kênh: [youtube.com/@nhac-phongtra](https://www.youtube.com/@nhac-phongtra) · Giai đoạn sản xuất mới: 23/11/2026 – 07/03/2027 (15 tuần)
 
+## Ưu tiên phát hành cập nhật ngày 05/12/2026
+
+**Ưu tiên 1 — NPT-0015 · Cà Phê Đắng, Em Ngọt.** Mục tiêu phát hành MV ngày **06/12/2026 (giờ Việt Nam)**. Lời V3 chờ ông chủ duyệt. Cần chốt bản nhạc, dựng MV và duyệt bản phát hành trước khi hẹn giờ.
+
 ## 1. Tình hình và mốc quan trọng
 
 Kênh bắt đầu từ tháng 11/2026. Đến 19/11/2026 kênh có 4 người đăng ký và 2 video công khai: "Cánh Diều Tuổi Thơ" (16/11/2026) và NPT-0001 "Có Những Ngày Chỉ Muốn Về Nhà" (19/11/2026, [xem trên YouTube](https://www.youtube.com/watch?v=aV9Z0ukc9vo)). NPT-0001 là video đầu tiên làm theo quy trình ở mục 8. Ngày 22/11/2026 kênh đăng thêm NPT-0002 "Yêu Nhau Lại Từ Đầu" ([xem trên YouTube](https://www.youtube.com/watch?v=gM4ctyrqMK4)), bài đầu tiên theo định hướng đa sắc, nâng số video công khai lên 3. Ngày 23/11/2026 kênh đăng NPT-0003 "Lúc Nào Anh Cũng Bận" ([xem trên YouTube](https://www.youtube.com/watch?v=mDeTht2Utls)), bài mở màn tuần sản xuất 1, nâng số video công khai lên 4. Cùng ngày kênh đăng NPT-0004 "Em Đã Thôi Kể Về Anh" ([xem trên YouTube](https://www.youtube.com/watch?v=53CRqEMaMVg)), bài thứ hai của tuần 1, nâng số video công khai lên 5. Ngày 26/11/2026 kênh đăng NPT-0008 "Em Thuộc Về Biển" ([xem trên YouTube](https://www.youtube.com/watch?v=cTFc99A1xIE)), bài mở màn tuần 2, nâng số video công khai lên 6. Ngày 28/11/2026 kênh đăng NPT-0005 "Tháng Mười Hai Có Hẹn" ([xem trên YouTube](https://www.youtube.com/watch?v=W_TeVjkJDd4)), bài đầu tiên của series Chuyện kể đô thị, đăng sớm hơn lịch tuần 3, nâng số video công khai lên 7. Ngày 29/11/2026 kênh đăng NPT-0010 "Mưa Qua Ô Cửa Sổ" ([xem trên YouTube](https://www.youtube.com/watch?v=0gZRtb5fNiA)), nâng số video công khai lên 8. Từ tuần 2 kênh chuyển sang định hướng đa sắc. Ba điều quyết định cách làm:
@@ -65,7 +69,7 @@ Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong
 | 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Lời V3 · chờ duyệt · dự kiến 18/12/2026 | Noel Này Anh Bên Ai? (NPT-0011) · Lời V3 · chờ duyệt · dự kiến 20/12/2026 |
 | 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Lời V3 · chờ duyệt · dự kiến 22/12/2026 | Đàn Ông Cũng Biết Khóc (NPT-0019) · Lời V3 · chờ duyệt · dự kiến 24/12/2026 |
 | 6 | 28/12/2026 | Còn Kịp Yêu Nhau (NPT-0013) · Lời V3 · chờ duyệt · dự kiến 31/12/2026 | Cho Tôi Buồn Một Lát (NPT-0014) · Lời V3 · chờ duyệt · dự kiến 03/01/2027 |
-| 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Lời V4 · chờ duyệt · dự kiến 08/01/2027 | Cà Phê Đắng, Em Ngọt (NPT-0015) · Lời V3 · chờ duyệt · dự kiến 10/01/2027 |
+| 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Lời V4 · chờ duyệt · dự kiến 08/01/2027 | NPT-0015 đã chuyển sang mục tiêu 06/12/2026 |
 | 8 | 11/01/2027 | Em Không Cần Một Người Hoàn Hảo (NPT-0009) · Lời V2 · chờ duyệt · dự kiến 15/01/2027 | Thành Phố Thức Cùng Tôi (NPT-0020) · Lời V3 · chờ duyệt · dự kiến 17/01/2027 |
 | 9 | 18/01/2027 | Một Căn Phòng Có Nắng (NPT-0018) · Lời V2 · chờ duyệt · dự kiến 22/01/2027 | Hẹn Nhau Ở Tuổi Sáu Mươi (NPT-0023) · Lời V3 · chờ duyệt · dự kiến 24/01/2027 |
 | 10 | 25/01/2027 | Tết Này Con Về Sớm (NPT-0021) · Lời V3 · chờ duyệt · dự kiến 29/01/2027 | Tết Ở Phòng Trọ (NPT-0022) · Lời V3 · chờ duyệt · dự kiến 31/01/2027 |
