@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "capNhat": "2026-12-05T15:58:27.034Z",
+  "capNhat": "2026-12-05T16:32:27.682Z",
   "nextId": 33,
   "bai": [
     {
@@ -2283,7 +2283,7 @@
       "series": "ca-phe-sang",
       "tuan": 7,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-05T15:58:27.034Z",
+      "ngayCapNhat": "2026-12-05T16:32:27.682Z",
       "trangThai": 1,
       "lichSu": [
         {
@@ -2303,6 +2303,12 @@
           "den": 1,
           "luc": "2026-12-05T15:58:27.034Z",
           "ghiChu": "Ông chủ chốt lời V4. Đã lưu Style Rap V2 và 8 thông số Suno đề xuất, chờ duyệt Style và thông số."
+        },
+        {
+          "tu": 1,
+          "den": 1,
+          "luc": "2026-12-05T16:32:27.682Z",
+          "ghiChu": "Đổi Style sang Rap Việt V3, 104 BPM; điều chỉnh Weirdness và Style Influence."
         }
       ],
       "loiVersions": [
@@ -2350,10 +2356,17 @@
           "nguon": "chatgpt",
           "luc": "2026-12-05T15:58:27.034Z",
           "ghiChu": "Style Rap jazz-hop 90 BPM đề xuất, có câu đáp giọng nữ ở Verse 2."
+        },
+        {
+          "v": 3,
+          "style": "Contemporary Vietnamese storytelling rap, 104 BPM. Tight boom-bap drums, punchy bass, and sparse warm electric piano. Dry, upfront male rap vocal with clear Vietnamese pronunciation, natural lexical tones, clean syllable onsets, and audible word endings. Use a brisk, steady conversational flow in both verses, with a short breath after each line. Keep the beat sparse under the words. Build momentum in the pre-chorus with rhythmic spoken delivery, then use a short melodic hook on “Cà phê đắng, em ngọt.” Briefly drop the beat before the woman's spoken reply in Verse 2. Pull back for the bridge, then return to the full beat for the final chorus. Warm, playful, and intimate.",
+          "nguon": "chatgpt",
+          "luc": "2026-12-05T16:32:27.682Z",
+          "ghiChu": "Theo yêu cầu Ông chủ: Rap Việt 104 BPM, kể chuyện nhanh hơn và ưu tiên rõ lời."
         }
       ],
-      "styleChon": 2,
-      "promptSuno": "Vietnamese melodic rap, warm jazz-hop, 90 BPM. Lightly swung boom-bap drums, mellow Rhodes, upright bass, and soft nylon guitar. Male lead with relaxed storytelling rap, clear Vietnamese diction, and room to breathe at the end of each line. Sing the pre-chorus lightly. Make “Cà phê đắng, em ngọt” the melodic hook, with a short pause between the two phrases. In Verse 2, briefly drop the drums for a soft female spoken reply: “Anh cứ giận, em ngồi đây nhé.” Strip the bridge back to Rhodes and voice, then bring back the full groove and warm harmonies for the final chorus. End with a quiet sung outro.",
+      "styleChon": 3,
+      "promptSuno": "Contemporary Vietnamese storytelling rap, 104 BPM. Tight boom-bap drums, punchy bass, and sparse warm electric piano. Dry, upfront male rap vocal with clear Vietnamese pronunciation, natural lexical tones, clean syllable onsets, and audible word endings. Use a brisk, steady conversational flow in both verses, with a short breath after each line. Keep the beat sparse under the words. Build momentum in the pre-chorus with rhythmic spoken delivery, then use a short melodic hook on “Cà phê đắng, em ngọt.” Briefly drop the beat before the woman's spoken reply in Verse 2. Pull back for the bridge, then return to the full beat for the final chorus. Warm, playful, and intimate.",
       "nhacVersions": [],
       "nhacChon": null,
       "diem": {
@@ -2376,8 +2389,8 @@
         "giong": "nam",
         "thoiLuong": "auto",
         "maxMode": false,
-        "weirdness": 30,
-        "styleInfluence": 75,
+        "weirdness": 25,
+        "styleInfluence": 80,
         "variety": "Normal",
         "personalize": false
       }
