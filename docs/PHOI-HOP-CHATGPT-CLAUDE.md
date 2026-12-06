@@ -46,6 +46,7 @@ Chốt lại ngày 30/11/2026 (Ông chủ).
 6. **Duyệt phát hành.** Chủ kênh duyệt MV, hai Short, ảnh bìa và metadata.
 7. **Đăng (ChatGPT).** Sau mỗi MV hoặc Short lưu thành công trên YouTube Studio, cập nhật ngay metadata, URL và trạng thái hoặc lịch hẹn trong Kho, rồi mở lại tab YouTube để đối chiếu. Tải lên, hẹn giờ hoặc xuất bản MV và hai Short trên YouTube, hai Short trên TikTok, theo lịch đã chốt; đưa vào danh sách phát của series.
    - **Cập nhật cả hai tab trong cùng lượt.** Ngay sau khi ghi một YouTube Short vào Kho, mở tab TikTok của đúng mã S1/S2 và lưu chú thích riêng kèm hashtag, đường dẫn MP4 thực tế, ảnh bìa PNG và mốc khung bìa. Ghi lịch dự kiến nếu đã có. Chỉ ghi trạng thái đã hẹn, đã đăng hoặc URL TikTok khi đã xác minh trên TikTok. Mở lại tab TikTok, kiểm tra nút chép chú thích và đường dẫn tệp. Chỉ bàn giao lượt cập nhật Short khi đã kiểm tra cả hai tab.
+   - **Kiểm tra mô tả từng YouTube Short.** Trước khi bấm Lưu, Xuất bản hoặc Lên lịch, kiểm tra ô Mô tả có 1–2 câu riêng cho clip, link MV, khai báo AI khi áp dụng và hashtag. Sau khi lưu, mở lại Chi tiết video trong Studio, đọc mô tả đã lưu và chép nguyên văn vào trường Mô tả Short (`shortVideos[].mota`) ở tab YouTube của Kho. Mở lại Kho để xác nhận khớp trước khi bàn giao.
 8. **Đồng bộ (ChatGPT).** Ghi link, trạng thái, ngày phát hành, lịch đăng và lịch sử vào `data/kho-bai.json` và `data/ke-hoach.md`.
 
 **Chỉ đánh dấu "Đã đăng YouTube" khi đã xác minh video trên YouTube** (Studio hoặc trang xem), và ghi cách xác minh vào `lichSu`.
