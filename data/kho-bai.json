@@ -1868,7 +1868,8 @@
           "fileBia": "D:\\OneDrive\\Documents\\ChatGPT\\Nhạc-Phòng-Trà\\NPT-0011\\anh\\short-01-cover.png",
           "linkXemBia": "anh/NPT-0011/short-01-cover-preview.jpg",
           "giayBiaYoutube": "15",
-          "biaDaKiemTra": ""
+          "biaDaKiemTra": "",
+          "tieude": "Noel này anh bên ai? | Điệp khúc #Shorts"
         },
         {
           "ma": "NPT-0011-S2",
@@ -1881,7 +1882,8 @@
           "fileBia": "D:\\OneDrive\\Documents\\ChatGPT\\Nhạc-Phòng-Trà\\NPT-0011\\anh\\short-02-cover.png",
           "linkXemBia": "anh/NPT-0011/short-02-cover-preview.jpg",
           "giayBiaYoutube": "10",
-          "biaDaKiemTra": ""
+          "biaDaKiemTra": "",
+          "tieude": "Có phải người đó làm anh cười nhiều hơn? | Đoạn rap #Shorts"
         }
       ],
       "loai": "bai",
@@ -1889,7 +1891,7 @@
       "series": "mua",
       "tuan": 4,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-04T17:32:44.379Z",
+      "ngayCapNhat": "2026-12-06T12:28:45.554Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -1933,6 +1935,12 @@
           "den": 6,
           "luc": "2026-12-04T17:32:44.379Z",
           "ghiChu": "Tí cập nhật Kho theo hồ sơ bàn giao đã xác nhận trong YouTube Studio: MV công khai ngày 04/12/2026 (giờ Việt Nam)."
+        },
+        {
+          "tu": 6,
+          "den": 6,
+          "luc": "2026-12-06T12:28:45.554Z",
+          "ghiChu": "Đồng bộ thông tin MV và Shorts đã xác nhận trong YouTube Studio."
         }
       ],
       "loiVersions": [
@@ -2015,9 +2023,9 @@
         "giaiDieu": null,
         "banSac": null
       },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
+      "thumbnail": "https://i.ytimg.com/vi/G8zWuze4W60/hqdefault.jpg",
+      "tieude": "Noel Này Anh Bên Ai? | Nhạc Phòng Trà",
+      "mota": "Noel này anh bên ai? Một câu hỏi còn ở lại giữa ánh đèn Giáng sinh. Lời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI. #NhacPhongTra #Noel #NoelNayAnhBenAi #NhacGiangSinh",
       "shorts": "",
       "tag": "",
       "linkYoutube": "https://youtu.be/G8zWuze4W60",
@@ -2283,8 +2291,8 @@
       "series": "ca-phe-sang",
       "tuan": 7,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-05T16:52:27.089Z",
-      "trangThai": 1,
+      "ngayCapNhat": "2026-12-06T12:28:45.556Z",
+      "trangThai": 6,
       "lichSu": [
         {
           "tu": null,
@@ -2321,6 +2329,12 @@
           "den": 1,
           "luc": "2026-12-05T16:52:27.089Z",
           "ghiChu": "Ông chủ đồng ý thử Style V5 với lời V4."
+        },
+        {
+          "tu": 1,
+          "den": 6,
+          "luc": "2026-12-06T12:28:45.556Z",
+          "ghiChu": "Đồng bộ thông tin MV và Shorts đã xác nhận trong YouTube Studio."
         }
       ],
       "loiVersions": [
@@ -2401,13 +2415,13 @@
         "giaiDieu": null,
         "banSac": null
       },
-      "thumbnail": "",
-      "tieude": "",
-      "mota": "",
+      "thumbnail": "https://i.ytimg.com/vi/OA2pYeFwBqU/hqdefault.jpg",
+      "tieude": "Cà Phê Đắng, Em Ngọt | Nhạc Phòng Trà",
+      "mota": "Sau một lần cãi nhau, anh ra quán cũ và ngồi bàn khác. Em bưng ly tới, kéo ghế ngồi: “Anh cứ giận, em ngồi đây nhé.”\n\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n\n#NhacPhongTra #CaPheDangEmNgot #NhacViet",
       "shorts": "",
-      "tag": "",
-      "linkYoutube": "",
-      "ngayPhatHanh": "",
+      "tag": "Cà Phê Đắng Em Ngọt, Nhạc Phòng Trà, Nhạc Việt, Cà Phê Chill, nhạc tình yêu, nhạc cà phê, nhạc kể chuyện, nhạc chill Việt, ca phe dang em ngot, NPT-0015",
+      "linkYoutube": "https://youtu.be/OA2pYeFwBqU",
+      "ngayPhatHanh": "2026-12-06",
       "ghiChu": "Bài số 01 · Bossa nova. Cả hai uống cà phê đen và cố giấu cái nhăn mặt.",
       "promptChatGPT": "",
       "caiDatSuno": {
@@ -2419,7 +2433,35 @@
         "styleInfluence": 80,
         "variety": "Normal",
         "personalize": false
-      }
+      },
+      "shortVideos": [
+        {
+          "ma": "NPT-0015-S1",
+          "tieude": "Cà phê đắng, em ngọt | Nhạc Phòng Trà #Shorts",
+          "mota": "Cà phê vẫn đắng, nhưng chỉ cần em ngồi đối diện, buổi sáng bỗng dịu đi.\n\nXem MV đầy đủ: https://youtu.be/OA2pYeFwBqU\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n#Shorts #NhacPhongTra #CaPheDangEmNgot",
+          "linkYoutube": "https://youtube.com/shorts/gsX-F5JB9aE",
+          "lichDang": "2026-12-08T12:00",
+          "ngayDang": "",
+          "batDau": 37.5,
+          "ketThuc": 71.5,
+          "giayBiaYoutube": "0",
+          "file": "NPT-0015/video/short-01.mp4",
+          "fileBia": "NPT-0015/anh/short-01-cover.png"
+        },
+        {
+          "ma": "NPT-0015-S2",
+          "tieude": "Anh cứ giận, em ngồi đây nhé | Cà Phê Đắng, Em Ngọt #Shorts",
+          "mota": "Hôm ấy hai đứa mới cãi nhau. Anh đổi bàn, em vẫn bưng ly qua ngồi cạnh.\n\nXem MV đầy đủ: https://youtu.be/OA2pYeFwBqU\nLời do kênh sáng tác. Nhạc và hình ảnh được tạo với sự hỗ trợ của AI.\n#Shorts #NhacPhongTra #CaPheDangEmNgot",
+          "linkYoutube": "https://youtube.com/shorts/bC9cblxxxAw",
+          "lichDang": "2026-12-09T19:30",
+          "ngayDang": "",
+          "batDau": 77,
+          "ketThuc": 112,
+          "giayBiaYoutube": "0",
+          "file": "NPT-0015/video/short-02.mp4",
+          "fileBia": "NPT-0015/anh/short-02-cover.png"
+        }
+      ]
     },
     {
       "id": "NPT-0009",
