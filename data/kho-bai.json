@@ -2297,7 +2297,7 @@
       "series": "ca-phe-sang",
       "tuan": 7,
       "ngayTao": "2026-11-22T06:27:01.567Z",
-      "ngayCapNhat": "2026-12-06T12:28:45.556Z",
+      "ngayCapNhat": "2026-12-06T13:12:17.293Z",
       "trangThai": 6,
       "lichSu": [
         {
@@ -2451,8 +2451,9 @@
           "batDau": 37.5,
           "ketThuc": 71.5,
           "giayBiaYoutube": "0",
-          "file": "NPT-0015/video/short-01.mp4",
-          "fileBia": "NPT-0015/anh/short-01-cover.png"
+          "file": "D:\\OneDrive\\Documents\\ChatGPT\\Nhạc-Phòng-Trà\\NPT-0015\\video\\short-01.mp4",
+          "fileBia": "D:\\OneDrive\\Documents\\ChatGPT\\Nhạc-Phòng-Trà\\NPT-0015\\anh\\short-01-cover.png",
+          "tiktokMota": "Cà phê đắng, em ngọt ☕\nLy đen vẫn đắng. Có em ngồi đối diện, buổi sáng bỗng dịu đi.\n🎧 Xem MV đầy đủ trên YouTube Nhạc Phòng Trà – Cà Phê Chill.\nNhạc và hình ảnh có hỗ trợ AI.\n#NhacPhongTra #CaPheDangEmNgot #NhacViet #TinhYeu"
         },
         {
           "ma": "NPT-0015-S2",
@@ -2464,8 +2465,9 @@
           "batDau": 77,
           "ketThuc": 112,
           "giayBiaYoutube": "0",
-          "file": "NPT-0015/video/short-02.mp4",
-          "fileBia": "NPT-0015/anh/short-02-cover.png"
+          "file": "D:\\OneDrive\\Documents\\ChatGPT\\Nhạc-Phòng-Trà\\NPT-0015\\video\\short-02.mp4",
+          "fileBia": "D:\\OneDrive\\Documents\\ChatGPT\\Nhạc-Phòng-Trà\\NPT-0015\\anh\\short-02-cover.png",
+          "tiktokMota": "“Anh cứ giận, em ngồi đây nhé.” ☕\nHai đứa mới cãi nhau. Anh đổi bàn, em vẫn bưng ly qua ngồi cạnh.\n🎧 Xem MV đầy đủ trên YouTube Nhạc Phòng Trà – Cà Phê Chill.\nNhạc và hình ảnh có hỗ trợ AI.\n#NhacPhongTra #CaPheDangEmNgot #NhacViet #TinhYeu"
         }
       ]
     },
