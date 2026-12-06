@@ -44,7 +44,7 @@ Chốt lại ngày 30/11/2026 (Ông chủ).
 4. **Hình ảnh.** ChatGPT làm storyboard và ảnh, tải ảnh vào `NPT-xxxx/anh/`.
 5. **Dựng MV, S1, S2 và ảnh bìa (ChatGPT).** Có thể dùng công cụ dựng tự động: ChatGPT tạo GitHub Issue của bài theo mẫu "Bàn giao dựng video", ghi khối `ban-giao` (mã, phiên bản, storyboard, thư mục ảnh, MP3 đã duyệt) rồi gắn nhãn **Sẵn sàng dựng**. GitHub Actions kiểm tra đầu vào, dựng `NPT-xxxx/video/preview-v<phiên bản>.mp4`, bình luận link và gắn **Chờ duyệt** (hoặc **Cần xử lý** kèm danh sách mục cần sửa). Chi tiết: `docs/BAN-GIAO-TU-DONG.md`.
 6. **Duyệt phát hành.** Chủ kênh duyệt MV, hai Short, ảnh bìa và metadata.
-7. **Đăng (ChatGPT).** Tải lên, hẹn giờ hoặc xuất bản MV và hai Short trên YouTube, hai Short trên TikTok, theo lịch đã chốt; đưa vào danh sách phát của series.
+7. **Đăng (ChatGPT).** Sau mỗi MV hoặc Short lưu thành công trên YouTube Studio, cập nhật ngay metadata, URL và trạng thái hoặc lịch hẹn trong Kho, rồi mở lại tab YouTube để đối chiếu. Tải lên, hẹn giờ hoặc xuất bản MV và hai Short trên YouTube, hai Short trên TikTok, theo lịch đã chốt; đưa vào danh sách phát của series.
 8. **Đồng bộ (ChatGPT).** Ghi link, trạng thái, ngày phát hành, lịch đăng và lịch sử vào `data/kho-bai.json` và `data/ke-hoach.md`.
 
 **Chỉ đánh dấu "Đã đăng YouTube" khi đã xác minh video trên YouTube** (Studio hoặc trang xem), và ghi cách xác minh vào `lichSu`.
