@@ -4,7 +4,7 @@ Tí cập nhật lời biên tập và lịch phát dự kiến ngày 29/11/2026
 
 ## Ưu tiên phát hành cập nhật ngày 05/12/2026
 
-**Ưu tiên 1 — NPT-0015 · Cà Phê Đắng, Em Ngọt.** Mục tiêu phát hành MV ngày **06/12/2026 (giờ Việt Nam)**. Lời V3 chờ ông chủ duyệt. Cần chốt bản nhạc, dựng MV và duyệt bản phát hành trước khi hẹn giờ.
+**NPT-0015 · Cà Phê Đắng, Em Ngọt.** MV V2 đã công khai ngày **06/12/2026**. [Xem MV](https://youtu.be/OA2pYeFwBqU). YouTube Studio đã hẹn [S1](https://youtube.com/shorts/gsX-F5JB9aE) lúc **12:00 08/12** và [S2](https://youtube.com/shorts/bC9cblxxxAw) lúc **19:30 09/12**, giờ Việt Nam.
 
 ## 1. Tình hình và mốc quan trọng
 
@@ -69,7 +69,7 @@ Rà soát ngày **29/11/2026**. Kế hoạch giữ hai suất mỗi tuần trong
 | 4 | 14/12/2026 | Đừng Hẹn Em Kiếp Sau (NPT-0026) · Lời V3 · chờ duyệt · dự kiến 18/12/2026 | Noel Này Anh Bên Ai? (NPT-0011) · Lời V3 · chờ duyệt · dự kiến 20/12/2026 |
 | 5 | 21/12/2026 | Đêm Nay Còn Ai Thức? (NPT-0012) · Lời V3 · chờ duyệt · dự kiến 22/12/2026 | Đàn Ông Cũng Biết Khóc (NPT-0019) · Lời V3 · chờ duyệt · dự kiến 24/12/2026 |
 | 6 | 28/12/2026 | Còn Kịp Yêu Nhau (NPT-0013) · Lời V3 · chờ duyệt · dự kiến 31/12/2026 | Cho Tôi Buồn Một Lát (NPT-0014) · Lời V3 · chờ duyệt · dự kiến 03/01/2027 |
-| 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Lời V4 · chờ duyệt · dự kiến 08/01/2027 | NPT-0015 đã chuyển sang mục tiêu 06/12/2026 |
+| 7 | 04/01/2027 | Đi Thêm Một Đoạn (NPT-0006) · Lời V4 · chờ duyệt · dự kiến 08/01/2027 | NPT-0015 đã phát hành ngày 06/12/2026 |
 | 8 | 11/01/2027 | Em Không Cần Một Người Hoàn Hảo (NPT-0009) · Lời V2 · chờ duyệt · dự kiến 15/01/2027 | Thành Phố Thức Cùng Tôi (NPT-0020) · Lời V3 · chờ duyệt · dự kiến 17/01/2027 |
 | 9 | 18/01/2027 | Một Căn Phòng Có Nắng (NPT-0018) · Lời V2 · chờ duyệt · dự kiến 22/01/2027 | Hẹn Nhau Ở Tuổi Sáu Mươi (NPT-0023) · Lời V3 · chờ duyệt · dự kiến 24/01/2027 |
 | 10 | 25/01/2027 | Tết Này Con Về Sớm (NPT-0021) · Lời V3 · chờ duyệt · dự kiến 29/01/2027 | Tết Ở Phòng Trọ (NPT-0022) · Lời V3 · chờ duyệt · dự kiến 31/01/2027 |
